@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T11:42:13.759300+08:00",
-  "date": "2026-11-28",
+  "generatedAt": "2026-11-29T01:58:15.258110+08:00",
+  "date": "2026-11-29",
   "indices": {
     "TWII": {
       "volumeUnit": "shares",
@@ -128,7 +128,7 @@
       "open": 7262.61,
       "high": 7304.1,
       "low": 7211.46,
-      "volume": 1715427000,
+      "volume": 2936150000,
       "marketDate": "2026-11-27",
       "asOf": "2026-11-27T14:30:00+00:00",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC/",
@@ -215,7 +215,7 @@
       "open": 23958.46,
       "high": 24149.09,
       "low": 23690.6,
-      "volume": 4955552000,
+      "volume": 5545100000,
       "marketDate": "2026-11-27",
       "asOf": "2026-11-27T14:30:00+00:00",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EIXIC/",
@@ -302,7 +302,7 @@
       "open": 50458.86,
       "high": 50830.19,
       "low": 50398.29,
-      "volume": 365405114,
+      "volume": 365400000,
       "marketDate": "2026-11-27",
       "asOf": "2026-11-27T14:30:00+00:00",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EDJI/",
@@ -1883,6 +1883,18 @@
     ],
     "news": [
       {
+        "title": "Americans Have More Riding on the Stock Market Than Ever",
+        "url": "https://www.wsj.com/world/americans-have-more-riding-on-the-stock-market-than-ever-69846861?mod=rss_markets_main",
+        "source": "The Wall Street Journal",
+        "publishedAt": "2026-11-28T12:02:00+00:00"
+      },
+      {
+        "title": "Long-Term-Care Insurance Promised Them Peace of Mind. It Became a Nightmare.",
+        "url": "https://www.wsj.com/personal-finance/long-term-care-insurance-is-it-worth-it-d1e9f610?mod=rss_markets_main",
+        "source": "The Wall Street Journal",
+        "publishedAt": "2026-11-28T10:00:00+00:00"
+      },
+      {
         "title": "Americans Are More Exposed to the Stock Market Than Ever Before",
         "url": "https://www.wsj.com/finance/stocks/us-stock-market-wealth-0caf5bac?mod=rss_markets_main",
         "source": "The Wall Street Journal",
@@ -1917,21 +1929,9 @@
         "url": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-markets-track-mideast-developments-u-s-inventories-6daf3fb1?mod=rss_markets_main",
         "source": "The Wall Street Journal",
         "publishedAt": "2026-11-27T20:47:00+00:00"
-      },
-      {
-        "title": "U.S. Natural Gas Futures Fall on Milder Near-Term Weather Outlook",
-        "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-as-front-month-shifts-to-january-3b1ef621?mod=rss_markets_main",
-        "source": "The Wall Street Journal",
-        "publishedAt": "2026-11-27T20:44:00+00:00"
-      },
-      {
-        "title": "Precious Metals Rally as AI Trade Revives Risk Appetite",
-        "url": "https://www.wsj.com/finance/commodities-futures/precious-metals-rally-as-ai-trade-revives-risk-appetite-86477a98?mod=rss_markets_main",
-        "source": "The Wall Street Journal",
-        "publishedAt": "2026-11-27T20:20:00+00:00"
       }
     ],
-    "fetchedAt": "2026-11-28T03:42:03.398836+00:00",
+    "fetchedAt": "2026-11-28T17:58:07.249989+00:00",
     "newsSourceUrl": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
   },
   "technicals": [
@@ -2023,9 +2023,9 @@
       "symbol": "GC=F",
       "name": "黃金 Gold",
       "icon": "🥇",
-      "price": 3668.5,
-      "change": 132.7,
-      "pct": 3.75
+      "price": 3639.6,
+      "change": 103.8,
+      "pct": 2.94
     },
     {
       "symbol": "CL=F",
@@ -6216,7 +6216,7 @@
         ],
         "scope": "台美股資料快照",
         "horizon": "資料快照；非預測",
-        "asOf": "2026-11-28T11:42:13.759300+08:00",
+        "asOf": "2026-11-29T01:58:15.258110+08:00",
         "comment": "",
         "recommendation": "",
         "rationale": "",
@@ -6324,6 +6324,14 @@
         "dataSummary": "以 VIX 與近期新聞標題作觀察；尚未接通社群資料與逐篇情緒模型。",
         "sources": [
           {
+            "title": "Americans Have More Riding on the Stock Market Than Ever",
+            "url": "https://www.wsj.com/world/americans-have-more-riding-on-the-stock-market-than-ever-69846861?mod=rss_markets_main"
+          },
+          {
+            "title": "Long-Term-Care Insurance Promised Them Peace of Mind. It Became a Nightmare.",
+            "url": "https://www.wsj.com/personal-finance/long-term-care-insurance-is-it-worth-it-d1e9f610?mod=rss_markets_main"
+          },
+          {
             "title": "Americans Are More Exposed to the Stock Market Than Ever Before",
             "url": "https://www.wsj.com/finance/stocks/us-stock-market-wealth-0caf5bac?mod=rss_markets_main"
           },
@@ -6348,21 +6356,13 @@
             "url": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-markets-track-mideast-developments-u-s-inventories-6daf3fb1?mod=rss_markets_main"
           },
           {
-            "title": "U.S. Natural Gas Futures Fall on Milder Near-Term Weather Outlook",
-            "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-as-front-month-shifts-to-january-3b1ef621?mod=rss_markets_main"
-          },
-          {
-            "title": "Precious Metals Rally as AI Trade Revives Risk Appetite",
-            "url": "https://www.wsj.com/finance/commodities-futures/precious-metals-rally-as-ai-trade-revives-risk-appetite-86477a98?mod=rss_markets_main"
-          },
-          {
             "title": "Yahoo Finance · VIX",
             "url": "https://finance.yahoo.com/quote/%5EVIX/"
           }
         ],
         "scope": "美股波動與市場新聞",
         "horizon": "資料快照；非預測",
-        "asOf": "2026-11-28T03:42:03.398836+00:00",
+        "asOf": "2026-11-28T17:58:07.249989+00:00",
         "comment": "",
         "recommendation": "",
         "rationale": "",
@@ -6388,7 +6388,7 @@
       "sources": [],
       "scope": "跨來源整合",
       "horizon": "資料快照；非預測",
-      "asOf": "2026-11-28T11:42:13.759300+08:00",
+      "asOf": "2026-11-29T01:58:15.258110+08:00",
       "comment": "",
       "recommendation": "",
       "rationale": "",
