@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T07:08:42.431683+08:00",
+  "generatedAt": "2026-12-01T18:21:19.725033+08:00",
   "date": "2026-12-01",
   "indices": {
     "TWII": {
@@ -7,7 +7,6 @@
       "volumeSource": "TWSE FMTQIK",
       "volumeSourceUrl": "https://www.twse.com.tw/zh/trading/historical/fmtqik.html",
       "dateKeys": [
-        "2026-10-30",
         "2026-11-02",
         "2026-11-03",
         "2026-11-04",
@@ -27,18 +26,19 @@
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01"
       ],
-      "marketDate": "2026-11-27",
+      "marketDate": "2026-12-01",
       "label": "台灣加權指數",
       "market": "tw",
-      "price": 39308.08,
-      "change": 156.27,
-      "pct": 0.4,
-      "high": 39495.41,
-      "low": 38890.53,
+      "price": 41540.04,
+      "change": 420.49,
+      "pct": 1.02,
+      "high": 42291.2,
+      "low": 41118.57,
       "sparkline": [
-        45211.83,
         44920.14,
         43307.54,
         42948.91,
@@ -58,10 +58,11 @@
         40122.35,
         38195.43,
         39151.81,
-        39308.08
+        39308.08,
+        41119.55,
+        41540.04
       ],
       "volume_sparkline": [
-        13112939113,
         10422514115,
         15218510001,
         15601136570,
@@ -81,10 +82,11 @@
         13198964496,
         17132020810,
         11760283963,
-        8674737476
+        8674737476,
+        12258192143,
+        12604360605
       ],
       "dates": [
-        "10-30",
         "11-02",
         "11-03",
         "11-04",
@@ -104,7 +106,9 @@
         "11-24",
         "11-25",
         "11-26",
-        "11-27"
+        "11-27",
+        "11-30",
+        "12-01"
       ]
     },
     "GSPC": {
@@ -116,7 +120,7 @@
       "open": 7328.27,
       "high": 7372.7,
       "low": 7304.94,
-      "volume": 4565890000,
+      "volume": 6776830000,
       "marketDate": "2026-11-30",
       "asOf": "2026-11-30T14:30:00+00:00",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC/",
@@ -197,7 +201,7 @@
       "open": 24263.16,
       "high": 24573.59,
       "low": 24238.25,
-      "volume": 10990433000,
+      "volume": 11946120000,
       "marketDate": "2026-11-30",
       "asOf": "2026-11-30T14:30:00+00:00",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EIXIC/",
@@ -278,7 +282,7 @@
       "open": 51012.51,
       "high": 51073.18,
       "low": 50754.22,
-      "volume": 827387718,
+      "volume": 827380000,
       "marketDate": "2026-11-30",
       "asOf": "2026-11-30T14:30:00+00:00",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EDJI/",
@@ -353,18 +357,17 @@
     "VIX": {
       "symbol": "^VIX",
       "market": "us",
-      "price": 21.96,
-      "change": -1.85,
-      "pct": -7.77,
-      "open": 23.26,
-      "high": 24.08,
-      "low": 21.49,
+      "price": 21.14,
+      "change": -0.82,
+      "pct": -3.73,
+      "open": 21.37,
+      "high": 21.41,
+      "low": 21.12,
       "volume": 0,
-      "marketDate": "2026-11-30",
-      "asOf": "2026-11-30T08:00:00+00:00",
+      "marketDate": "2026-12-01",
+      "asOf": "2026-12-01T08:00:00+00:00",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EVIX/",
       "sparkline": [
-        19.42,
         21.15,
         20.83,
         16.61,
@@ -385,10 +388,10 @@
         28.29,
         26.8,
         23.81,
-        21.96
+        21.96,
+        21.14
       ],
       "dateKeys": [
-        "2026-10-30",
         "2026-11-02",
         "2026-11-03",
         "2026-11-04",
@@ -409,10 +412,10 @@
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-01"
       ],
       "dates": [
-        "10-30",
         "11-02",
         "11-03",
         "11-04",
@@ -433,7 +436,8 @@
         "11-25",
         "11-26",
         "11-27",
-        "11-30"
+        "11-30",
+        "12-01"
       ],
       "label": "VIX"
     }
@@ -448,8 +452,8 @@
         "pct": 1.06,
         "open": 161.48,
         "high": 163.37,
-        "low": 160.98,
-        "volume": 12427028,
+        "low": 160.95,
+        "volume": 12490100,
         "marketDate": "2026-11-30",
         "asOf": "2026-11-30T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/XLK/",
@@ -530,7 +534,7 @@
         "open": 184.53,
         "high": 185.06,
         "low": 182.16,
-        "volume": 10960882,
+        "volume": 10987300,
         "marketDate": "2026-11-30",
         "asOf": "2026-11-30T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/XLV/",
@@ -609,9 +613,9 @@
         "change": -0.29,
         "pct": -0.51,
         "open": 57.23,
-        "high": 57.31,
-        "low": 56.81,
-        "volume": 38100167,
+        "high": 57.32,
+        "low": 56.8,
+        "volume": 38757600,
         "marketDate": "2026-11-30",
         "asOf": "2026-11-30T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/XLF/",
@@ -692,7 +696,7 @@
         "open": 62.28,
         "high": 62.68,
         "low": 62.19,
-        "volume": 26212623,
+        "volume": 26293100,
         "marketDate": "2026-11-30",
         "asOf": "2026-11-30T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/XLE/",
@@ -773,7 +777,7 @@
         "open": 120.9,
         "high": 120.94,
         "low": 119.6,
-        "volume": 6287540,
+        "volume": 6296800,
         "marketDate": "2026-11-30",
         "asOf": "2026-11-30T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/XLY/",
@@ -854,7 +858,7 @@
         "open": 166.34,
         "high": 167.24,
         "low": 165.57,
-        "volume": 8374064,
+        "volume": 8411300,
         "marketDate": "2026-11-30",
         "asOf": "2026-11-30T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/XLI/",
@@ -935,7 +939,7 @@
         "open": 52.2,
         "high": 52.2,
         "low": 51.81,
-        "volume": 9842815,
+        "volume": 9847400,
         "marketDate": "2026-11-30",
         "asOf": "2026-11-30T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/XLB/",
@@ -1016,7 +1020,7 @@
         "open": 44.14,
         "high": 44.26,
         "low": 43.67,
-        "volume": 8870621,
+        "volume": 9190100,
         "marketDate": "2026-11-30",
         "asOf": "2026-11-30T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/XLRE/",
@@ -1097,7 +1101,7 @@
         "open": 43.87,
         "high": 43.88,
         "low": 43.34,
-        "volume": 15571227,
+        "volume": 16347100,
         "marketDate": "2026-11-30",
         "asOf": "2026-11-30T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/XLU/",
@@ -1176,9 +1180,9 @@
         "change": 1.78,
         "pct": 1.66,
         "open": 107.62,
-        "high": 109.54,
+        "high": 109.55,
         "low": 107.23,
-        "volume": 5055165,
+        "volume": 5059400,
         "marketDate": "2026-11-30",
         "asOf": "2026-11-30T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/XLC/",
@@ -1259,7 +1263,7 @@
         "open": 92.63,
         "high": 92.73,
         "low": 90.88,
-        "volume": 19084194,
+        "volume": 19104000,
         "marketDate": "2026-11-30",
         "asOf": "2026-11-30T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/XLP/",
@@ -1341,8 +1345,8 @@
         "pct": -1.27,
         "open": 359.05,
         "high": 359.44,
-        "low": 352.13,
-        "volume": 61179184,
+        "low": 352.11,
+        "volume": 62154800,
         "marketDate": "2026-11-30",
         "asOf": "2026-11-30T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/AAPL/",
@@ -1422,10 +1426,10 @@
         "price": 152.55,
         "change": 2.06,
         "pct": 1.37,
-        "open": 147.34,
+        "open": 147.32,
         "high": 153.47,
         "low": 146.88,
-        "volume": 279804220,
+        "volume": 281439000,
         "marketDate": "2026-11-30",
         "asOf": "2026-11-30T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/NVDA/",
@@ -1505,10 +1509,10 @@
         "price": 413.73,
         "change": 13.73,
         "pct": 3.43,
-        "open": 415.23,
+        "open": 415.02,
         "high": 417.0,
         "low": 404.11,
-        "volume": 45642813,
+        "volume": 46424800,
         "marketDate": "2026-11-30",
         "asOf": "2026-11-30T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/TSLA/",
@@ -1588,10 +1592,10 @@
         "price": 487.2,
         "change": -5.65,
         "pct": -1.15,
-        "open": 494.62,
-        "high": 495.87,
+        "open": 494.0,
+        "high": 495.9,
         "low": 485.79,
-        "volume": 39885762,
+        "volume": 40253000,
         "marketDate": "2026-11-30",
         "asOf": "2026-11-30T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/MSFT/",
@@ -1671,10 +1675,10 @@
         "price": 258.74,
         "change": 4.62,
         "pct": 1.82,
-        "open": 256.7,
-        "high": 261.18,
+        "open": 256.69,
+        "high": 261.19,
         "low": 255.63,
-        "volume": 45178723,
+        "volume": 45621600,
         "marketDate": "2026-11-30",
         "asOf": "2026-11-30T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/AMZN/",
@@ -1751,66 +1755,66 @@
     ],
     "news": [
       {
-        "title": "Opinion | Iran’s Currency Hits the Skids",
-        "url": "https://www.wsj.com/opinion/iran-rial-currency-falls-3-million-be8529fa?mod=rss_markets_main",
+        "title": "Stock Futures Hold on to Gains as Nvidia CEO Readies for Congress",
+        "url": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?mod=rss_markets_main",
         "source": "The Wall Street Journal",
-        "publishedAt": "2026-11-30T22:59:00+00:00"
+        "publishedAt": "2026-12-01T10:06:00+00:00"
       },
       {
-        "title": "Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped",
-        "url": "https://www.wsj.com/tech/ai/anthropic-research-suggests-quantum-proof-encryption-standards-are-less-robust-than-hoped-98dd3fd4?mod=rss_markets_main",
+        "title": "Euro Could Stage Gradual Recovery Next Year",
+        "url": "https://www.wsj.com/finance/currencies/asian-currencies-broadly-weaker-ahead-of-u-s-data-c718fdc8?mod=rss_markets_main",
         "source": "The Wall Street Journal",
-        "publishedAt": "2026-11-30T22:57:00+00:00"
+        "publishedAt": "2026-12-01T09:56:00+00:00"
       },
       {
-        "title": "Opinion | An Affordable Housing Credit Warning",
-        "url": "https://www.wsj.com/opinion/an-affordable-housing-debt-warning-united-fidelity-bank-failure-b762ed0a?mod=rss_markets_main",
+        "title": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate-Hike Expectations",
+        "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93?mod=rss_markets_main",
         "source": "The Wall Street Journal",
-        "publishedAt": "2026-11-30T22:57:00+00:00"
+        "publishedAt": "2026-12-01T09:31:00+00:00"
       },
       {
-        "title": "WSJ Dollar Index Rises 2.01% This Month to 99.03",
-        "url": "https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main",
+        "title": "Gold Futures Edge Higher Ahead of U.S. Jobs Data",
+        "url": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a?mod=rss_markets_main",
         "source": "The Wall Street Journal",
-        "publishedAt": "2026-11-30T22:28:00+00:00"
+        "publishedAt": "2026-12-01T09:02:00+00:00"
       },
       {
-        "title": "Tech, Media & Telecom Roundup: Market Talk",
-        "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-19f6bd7e?mod=rss_markets_main",
+        "title": "European Stock Indexes Higher as Industrials, Banks Gain",
+        "url": "https://www.wsj.com/finance/stocks/nikkei-rises-0-1-led-by-tech-stocks-e4e46cac?mod=rss_markets_main",
         "source": "The Wall Street Journal",
-        "publishedAt": "2026-11-30T22:04:00+00:00"
+        "publishedAt": "2026-12-01T08:53:00+00:00"
       },
       {
-        "title": "Financial Services Roundup: Market Talk",
-        "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-801854e9?mod=rss_markets_main",
+        "title": "Stock Market Today: Stock Futures Edge Up as Markets Continue to Stabilize",
+        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main",
         "source": "The Wall Street Journal",
-        "publishedAt": "2026-11-30T22:03:00+00:00"
+        "publishedAt": "2026-12-01T08:46:18+00:00"
       },
       {
-        "title": "Anthropic’s AI Finds Crack in Quantum-Proof Encryption Standards",
-        "url": "https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e?mod=rss_markets_main",
+        "title": "Gilt Yields Climb Due to Expectations of BOE Interest Rate Rises",
+        "url": "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main",
         "source": "The Wall Street Journal",
-        "publishedAt": "2026-11-30T21:59:00+00:00"
+        "publishedAt": "2026-12-01T08:40:00+00:00"
       },
       {
-        "title": "Basic Materials Roundup: Market Talk",
-        "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-2095c935?mod=rss_markets_main",
+        "title": "Oil Prices Rise as Middle East Supply Disruption Concerns Persist",
+        "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e78?mod=rss_markets_main",
         "source": "The Wall Street Journal",
-        "publishedAt": "2026-11-30T21:57:00+00:00"
+        "publishedAt": "2026-12-01T07:05:00+00:00"
       }
     ],
-    "fetchedAt": "2026-11-30T23:08:23.336077+00:00",
+    "fetchedAt": "2026-12-01T10:21:11.863828+00:00",
     "newsSourceUrl": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
   },
   "technicals": [
     {
       "symbol": "TWII",
       "name": "台股加權",
-      "price": 39308.08,
-      "ma5": 38717.91,
-      "ma20": 40861.38,
-      "ma60": 45136.23,
-      "rsi": 43.9,
+      "price": 41540.04,
+      "ma5": 39862.98,
+      "ma20": 40582.97,
+      "ma60": 44962.6,
+      "rsi": 42.8,
       "signal": "bear",
       "signalText": "空頭排列 ↓"
     },
@@ -1818,21 +1822,21 @@
       "symbol": "2330",
       "name": "台積電",
       "price": 2280.0,
-      "ma5": 2197.0,
-      "ma20": 2210.5,
-      "ma60": 2368.65,
-      "rsi": 49.7,
+      "ma5": 2207.0,
+      "ma20": 2209.75,
+      "ma60": 2367.02,
+      "rsi": 43.4,
       "signal": "bear",
       "signalText": "空頭排列 ↓"
     },
     {
       "symbol": "2317",
       "name": "鴻海",
-      "price": 227.5,
+      "price": 226.5,
       "ma5": 219.2,
-      "ma20": 226.97,
-      "ma60": 241.66,
-      "rsi": 43.3,
+      "ma20": 226.03,
+      "ma60": 241.25,
+      "rsi": 42.7,
       "signal": "bear",
       "signalText": "空頭排列 ↓"
     },
@@ -1875,9 +1879,9 @@
       "symbol": "DX-Y.NYB",
       "name": "美元指數 DXY",
       "icon": "💵",
-      "price": 104.43,
-      "change": 0.42,
-      "pct": 0.4
+      "price": 104.15,
+      "change": -0.24,
+      "pct": -0.23
     },
     {
       "symbol": "^TNX",
@@ -1891,17 +1895,17 @@
       "symbol": "GC=F",
       "name": "黃金 Gold",
       "icon": "🥇",
-      "price": 3653.2,
-      "change": 13.6,
-      "pct": 0.37
+      "price": 3676.5,
+      "change": 10.7,
+      "pct": 0.29
     },
     {
       "symbol": "CL=F",
       "name": "原油 WTI",
       "icon": "🛢️",
-      "price": 82.51,
-      "change": -0.57,
-      "pct": -0.69
+      "price": 83.5,
+      "change": 1.1,
+      "pct": 1.33
     }
   ],
   "sectors": [
@@ -2129,40 +2133,3912 @@
     }
   ],
   "institutional": {
-    "date": "",
-    "topBuy": [],
-    "topSell": [],
-    "sectorDetails": {}
+    "date": "20261201",
+    "topBuy": [
+      {
+        "code": "1802",
+        "name": "台玻",
+        "net_lots": 44590,
+        "foreign_lots": 44415,
+        "trust_lots": 715,
+        "dealer_lots": -539
+      },
+      {
+        "code": "2344",
+        "name": "華邦電",
+        "net_lots": 15325,
+        "foreign_lots": 12872,
+        "trust_lots": 3379,
+        "dealer_lots": -926
+      },
+      {
+        "code": "2408",
+        "name": "南亞科",
+        "net_lots": 13442,
+        "foreign_lots": 13391,
+        "trust_lots": 822,
+        "dealer_lots": -771
+      },
+      {
+        "code": "2890",
+        "name": "永豐金",
+        "net_lots": 11482,
+        "foreign_lots": -41533,
+        "trust_lots": 53748,
+        "dealer_lots": -733
+      },
+      {
+        "code": "2313",
+        "name": "華通",
+        "net_lots": 10539,
+        "foreign_lots": 5889,
+        "trust_lots": 3878,
+        "dealer_lots": 772
+      },
+      {
+        "code": "3231",
+        "name": "緯創",
+        "net_lots": 10141,
+        "foreign_lots": 6538,
+        "trust_lots": 3246,
+        "dealer_lots": 356
+      },
+      {
+        "code": "2892",
+        "name": "第一金",
+        "net_lots": 8653,
+        "foreign_lots": -44859,
+        "trust_lots": 53801,
+        "dealer_lots": -288
+      },
+      {
+        "code": "2615",
+        "name": "萬海",
+        "net_lots": 8055,
+        "foreign_lots": 8898,
+        "trust_lots": -1295,
+        "dealer_lots": 453
+      },
+      {
+        "code": "4916",
+        "name": "事欣科",
+        "net_lots": 8016,
+        "foreign_lots": 7985,
+        "trust_lots": 0,
+        "dealer_lots": 32
+      },
+      {
+        "code": "6770",
+        "name": "力積電",
+        "net_lots": 6189,
+        "foreign_lots": 5243,
+        "trust_lots": 87,
+        "dealer_lots": 860
+      }
+    ],
+    "topSell": [
+      {
+        "code": "2002",
+        "name": "中鋼",
+        "net_lots": -20035,
+        "foreign_lots": -19389,
+        "trust_lots": -49,
+        "dealer_lots": -597
+      },
+      {
+        "code": "2887",
+        "name": "台新新光金",
+        "net_lots": -17107,
+        "foreign_lots": -3012,
+        "trust_lots": -16241,
+        "dealer_lots": 2146
+      },
+      {
+        "code": "2880",
+        "name": "華南金",
+        "net_lots": -15378,
+        "foreign_lots": -2535,
+        "trust_lots": -13074,
+        "dealer_lots": 231
+      },
+      {
+        "code": "5871",
+        "name": "中租-KY",
+        "net_lots": -13315,
+        "foreign_lots": -1125,
+        "trust_lots": -12171,
+        "dealer_lots": -19
+      },
+      {
+        "code": "2610",
+        "name": "華航",
+        "net_lots": -11483,
+        "foreign_lots": -10165,
+        "trust_lots": 1107,
+        "dealer_lots": -2425
+      },
+      {
+        "code": "2618",
+        "name": "長榮航",
+        "net_lots": -11285,
+        "foreign_lots": -14845,
+        "trust_lots": 3385,
+        "dealer_lots": 175
+      },
+      {
+        "code": "2324",
+        "name": "仁寶",
+        "net_lots": -10491,
+        "foreign_lots": -10290,
+        "trust_lots": 0,
+        "dealer_lots": -200
+      },
+      {
+        "code": "2884",
+        "name": "玉山金",
+        "net_lots": -9521,
+        "foreign_lots": -8265,
+        "trust_lots": -1506,
+        "dealer_lots": 250
+      },
+      {
+        "code": "2891",
+        "name": "中信金",
+        "net_lots": -9209,
+        "foreign_lots": 5362,
+        "trust_lots": -15491,
+        "dealer_lots": 920
+      },
+      {
+        "code": "2834",
+        "name": "臺企銀",
+        "net_lots": -6935,
+        "foreign_lots": -6717,
+        "trust_lots": -30,
+        "dealer_lots": -188
+      }
+    ],
+    "sectorDetails": {
+      "玻璃陶瓷": {
+        "topBuy": [
+          {
+            "code": "1802",
+            "name": "台玻",
+            "net_lots": 44590,
+            "foreign_lots": 44415,
+            "trust_lots": 715,
+            "dealer_lots": -539,
+            "price": 62.0,
+            "change": 5.6,
+            "pct": 9.93
+          },
+          {
+            "code": "1809",
+            "name": "中釉",
+            "net_lots": 336,
+            "foreign_lots": 336,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 33.55,
+            "change": 2.35,
+            "pct": 7.53
+          },
+          {
+            "code": "1810",
+            "name": "和成",
+            "net_lots": 208,
+            "foreign_lots": 208,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 18.1,
+            "change": 0.6,
+            "pct": 3.43
+          }
+        ],
+        "topSell": [
+          {
+            "code": "1806",
+            "name": "冠軍",
+            "net_lots": -7,
+            "foreign_lots": -7,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 6.43,
+            "change": -0.01,
+            "pct": -0.16
+          },
+          {
+            "code": "1817",
+            "name": "凱撒衛",
+            "net_lots": -2,
+            "foreign_lots": -2,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 40.1,
+            "change": 0.0,
+            "pct": 0.0
+          }
+        ]
+      },
+      "半導體": {
+        "topBuy": [
+          {
+            "code": "2344",
+            "name": "華邦電",
+            "net_lots": 15325,
+            "foreign_lots": 12872,
+            "trust_lots": 3379,
+            "dealer_lots": -926,
+            "price": 114.0,
+            "change": 10.0,
+            "pct": 9.62
+          },
+          {
+            "code": "2408",
+            "name": "南亞科",
+            "net_lots": 13442,
+            "foreign_lots": 13391,
+            "trust_lots": 822,
+            "dealer_lots": -771,
+            "price": 338.5,
+            "change": 30.5,
+            "pct": 9.9
+          },
+          {
+            "code": "6770",
+            "name": "力積電",
+            "net_lots": 6189,
+            "foreign_lots": 5243,
+            "trust_lots": 87,
+            "dealer_lots": 860,
+            "price": 53.7,
+            "change": 3.2,
+            "pct": 6.34
+          },
+          {
+            "code": "3006",
+            "name": "晶豪科",
+            "net_lots": 3696,
+            "foreign_lots": 3519,
+            "trust_lots": -324,
+            "dealer_lots": 501,
+            "price": 202.5,
+            "change": 18.0,
+            "pct": 9.76
+          },
+          {
+            "code": "3711",
+            "name": "日月光投控",
+            "net_lots": 2362,
+            "foreign_lots": -4694,
+            "trust_lots": 8728,
+            "dealer_lots": -1672,
+            "price": 563.0,
+            "change": 49.0,
+            "pct": 9.53
+          }
+        ],
+        "topSell": [
+          {
+            "code": "2449",
+            "name": "京元電子",
+            "net_lots": -2967,
+            "foreign_lots": -1357,
+            "trust_lots": -1715,
+            "dealer_lots": 105,
+            "price": 194.5,
+            "change": 10.5,
+            "pct": 5.71
+          },
+          {
+            "code": "6257",
+            "name": "矽格",
+            "net_lots": -2361,
+            "foreign_lots": -2165,
+            "trust_lots": 0,
+            "dealer_lots": -197,
+            "price": 153.0,
+            "change": 8.5,
+            "pct": 5.88
+          },
+          {
+            "code": "3189",
+            "name": "景碩",
+            "net_lots": -1784,
+            "foreign_lots": -5291,
+            "trust_lots": 4184,
+            "dealer_lots": -678,
+            "price": 579.0,
+            "change": 51.0,
+            "pct": 9.66
+          },
+          {
+            "code": "2330",
+            "name": "台積電",
+            "net_lots": -1531,
+            "foreign_lots": -1149,
+            "trust_lots": -569,
+            "dealer_lots": 187,
+            "price": 2280.0,
+            "change": 100.0,
+            "pct": 4.59
+          },
+          {
+            "code": "2303",
+            "name": "聯電",
+            "net_lots": -1313,
+            "foreign_lots": -24608,
+            "trust_lots": 22254,
+            "dealer_lots": 1041,
+            "price": 91.6,
+            "change": 4.1,
+            "pct": 4.69
+          }
+        ]
+      },
+      "金融": {
+        "topBuy": [
+          {
+            "code": "2890",
+            "name": "永豐金",
+            "net_lots": 11482,
+            "foreign_lots": -41533,
+            "trust_lots": 53748,
+            "dealer_lots": -733,
+            "price": 35.2,
+            "change": 0.15,
+            "pct": 0.43
+          },
+          {
+            "code": "2892",
+            "name": "第一金",
+            "net_lots": 8653,
+            "foreign_lots": -44859,
+            "trust_lots": 53801,
+            "dealer_lots": -288,
+            "price": 35.75,
+            "change": 0.05,
+            "pct": 0.14
+          },
+          {
+            "code": "2886",
+            "name": "兆豐金",
+            "net_lots": 1333,
+            "foreign_lots": -41057,
+            "trust_lots": 43312,
+            "dealer_lots": -922,
+            "price": 47.9,
+            "change": 0.85,
+            "pct": 1.81
+          },
+          {
+            "code": "2881",
+            "name": "富邦金",
+            "net_lots": 1001,
+            "foreign_lots": 6773,
+            "trust_lots": -6035,
+            "dealer_lots": 264,
+            "price": 141.0,
+            "change": 1.0,
+            "pct": 0.71
+          },
+          {
+            "code": "2851",
+            "name": "中再保",
+            "net_lots": 609,
+            "foreign_lots": 548,
+            "trust_lots": 99,
+            "dealer_lots": -39,
+            "price": 41.8,
+            "change": 0.75,
+            "pct": 1.83
+          }
+        ],
+        "topSell": [
+          {
+            "code": "2887",
+            "name": "台新新光金",
+            "net_lots": -17107,
+            "foreign_lots": -3012,
+            "trust_lots": -16241,
+            "dealer_lots": 2146,
+            "price": 34.8,
+            "change": 0.1,
+            "pct": 0.29
+          },
+          {
+            "code": "2880",
+            "name": "華南金",
+            "net_lots": -15378,
+            "foreign_lots": -2535,
+            "trust_lots": -13074,
+            "dealer_lots": 231,
+            "price": 45.3,
+            "change": 3.15,
+            "pct": 7.47
+          },
+          {
+            "code": "2884",
+            "name": "玉山金",
+            "net_lots": -9521,
+            "foreign_lots": -8265,
+            "trust_lots": -1506,
+            "dealer_lots": 250,
+            "price": 39.55,
+            "change": -0.95,
+            "pct": -2.35
+          },
+          {
+            "code": "2891",
+            "name": "中信金",
+            "net_lots": -9209,
+            "foreign_lots": 5362,
+            "trust_lots": -15491,
+            "dealer_lots": 920,
+            "price": 68.8,
+            "change": -0.1,
+            "pct": -0.15
+          },
+          {
+            "code": "2834",
+            "name": "臺企銀",
+            "net_lots": -6935,
+            "foreign_lots": -6717,
+            "trust_lots": -30,
+            "dealer_lots": -188,
+            "price": 16.45,
+            "change": 0.1,
+            "pct": 0.61
+          }
+        ]
+      },
+      "太空股": {
+        "topBuy": [
+          {
+            "code": "2313",
+            "name": "華通",
+            "net_lots": 10539,
+            "foreign_lots": 5889,
+            "trust_lots": 3878,
+            "dealer_lots": 772,
+            "price": 202.5,
+            "change": 18.0,
+            "pct": 9.76
+          }
+        ],
+        "topSell": [
+          {
+            "code": "3037",
+            "name": "欣興",
+            "net_lots": -1776,
+            "foreign_lots": -1538,
+            "trust_lots": -177,
+            "dealer_lots": -61,
+            "price": 710.0,
+            "change": 64.0,
+            "pct": 9.91
+          },
+          {
+            "code": "2368",
+            "name": "金像電",
+            "net_lots": -762,
+            "foreign_lots": -1116,
+            "trust_lots": 505,
+            "dealer_lots": -151,
+            "price": 1020.0,
+            "change": 91.0,
+            "pct": 9.8
+          },
+          {
+            "code": "2314",
+            "name": "台揚",
+            "net_lots": -3,
+            "foreign_lots": -3,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 1.78,
+            "change": -0.13,
+            "pct": -6.81
+          }
+        ]
+      },
+      "電子零組件": {
+        "topBuy": [
+          {
+            "code": "2313",
+            "name": "華通",
+            "net_lots": 10539,
+            "foreign_lots": 5889,
+            "trust_lots": 3878,
+            "dealer_lots": 772,
+            "price": 202.5,
+            "change": 18.0,
+            "pct": 9.76
+          },
+          {
+            "code": "6269",
+            "name": "台郡",
+            "net_lots": 3554,
+            "foreign_lots": 3190,
+            "trust_lots": 0,
+            "dealer_lots": 364,
+            "price": 64.7,
+            "change": 1.6,
+            "pct": 2.54
+          },
+          {
+            "code": "3715",
+            "name": "定穎投控",
+            "net_lots": 3484,
+            "foreign_lots": 3494,
+            "trust_lots": 0,
+            "dealer_lots": -10,
+            "price": 153.0,
+            "change": 13.5,
+            "pct": 9.68
+          },
+          {
+            "code": "2355",
+            "name": "敬鵬",
+            "net_lots": 3036,
+            "foreign_lots": 561,
+            "trust_lots": -1,
+            "dealer_lots": 2477,
+            "price": 65.1,
+            "change": 5.9,
+            "pct": 9.97
+          },
+          {
+            "code": "4958",
+            "name": "臻鼎-KY",
+            "net_lots": 2560,
+            "foreign_lots": -58,
+            "trust_lots": 2596,
+            "dealer_lots": 22,
+            "price": 381.0,
+            "change": 34.5,
+            "pct": 9.96
+          }
+        ],
+        "topSell": [
+          {
+            "code": "2327",
+            "name": "國巨*",
+            "net_lots": -2845,
+            "foreign_lots": -2074,
+            "trust_lots": -1193,
+            "dealer_lots": 422,
+            "price": 373.0,
+            "change": 29.0,
+            "pct": 8.43
+          },
+          {
+            "code": "8039",
+            "name": "台虹",
+            "net_lots": -2395,
+            "foreign_lots": -2520,
+            "trust_lots": 14,
+            "dealer_lots": 111,
+            "price": 160.5,
+            "change": 14.5,
+            "pct": 9.93
+          },
+          {
+            "code": "6672",
+            "name": "騰輝電子-KY",
+            "net_lots": -2222,
+            "foreign_lots": -2441,
+            "trust_lots": 172,
+            "dealer_lots": 47,
+            "price": 424.0,
+            "change": 35.0,
+            "pct": 9.0
+          },
+          {
+            "code": "4927",
+            "name": "泰鼎-KY",
+            "net_lots": -1932,
+            "foreign_lots": -1927,
+            "trust_lots": 0,
+            "dealer_lots": -5,
+            "price": 45.75,
+            "change": 4.15,
+            "pct": 9.98
+          },
+          {
+            "code": "8046",
+            "name": "南電",
+            "net_lots": -1783,
+            "foreign_lots": -176,
+            "trust_lots": -1725,
+            "dealer_lots": 118,
+            "price": 747.0,
+            "change": 34.0,
+            "pct": 4.77
+          }
+        ]
+      },
+      "AI概念股": {
+        "topBuy": [
+          {
+            "code": "3231",
+            "name": "緯創",
+            "net_lots": 10141,
+            "foreign_lots": 6538,
+            "trust_lots": 3246,
+            "dealer_lots": 356,
+            "price": 167.0,
+            "change": 5.0,
+            "pct": 3.09
+          },
+          {
+            "code": "2317",
+            "name": "鴻海",
+            "net_lots": 4420,
+            "foreign_lots": 5270,
+            "trust_lots": 87,
+            "dealer_lots": -937,
+            "price": 227.5,
+            "change": 8.5,
+            "pct": 3.88
+          },
+          {
+            "code": "3515",
+            "name": "華擎",
+            "net_lots": 24,
+            "foreign_lots": 27,
+            "trust_lots": -1,
+            "dealer_lots": -2,
+            "price": 177.0,
+            "change": 7.0,
+            "pct": 4.12
+          }
+        ],
+        "topSell": [
+          {
+            "code": "2356",
+            "name": "英業達",
+            "net_lots": -4634,
+            "foreign_lots": 2461,
+            "trust_lots": -7102,
+            "dealer_lots": 7,
+            "price": 42.4,
+            "change": 0.5,
+            "pct": 1.19
+          },
+          {
+            "code": "2330",
+            "name": "台積電",
+            "net_lots": -1531,
+            "foreign_lots": -1149,
+            "trust_lots": -569,
+            "dealer_lots": 187,
+            "price": 2280.0,
+            "change": 100.0,
+            "pct": 4.59
+          },
+          {
+            "code": "2382",
+            "name": "廣達",
+            "net_lots": -655,
+            "foreign_lots": -2908,
+            "trust_lots": 1991,
+            "dealer_lots": 261,
+            "price": 277.5,
+            "change": -0.5,
+            "pct": -0.18
+          },
+          {
+            "code": "2376",
+            "name": "技嘉",
+            "net_lots": -413,
+            "foreign_lots": 1001,
+            "trust_lots": -1643,
+            "dealer_lots": 229,
+            "price": 270.5,
+            "change": -3.0,
+            "pct": -1.1
+          },
+          {
+            "code": "6669",
+            "name": "緯穎",
+            "net_lots": -227,
+            "foreign_lots": 524,
+            "trust_lots": -667,
+            "dealer_lots": -84,
+            "price": 1735.0,
+            "change": 65.0,
+            "pct": 3.89
+          }
+        ]
+      },
+      "電腦及週邊設備": {
+        "topBuy": [
+          {
+            "code": "3231",
+            "name": "緯創",
+            "net_lots": 10141,
+            "foreign_lots": 6538,
+            "trust_lots": 3246,
+            "dealer_lots": 356,
+            "price": 167.0,
+            "change": 5.0,
+            "pct": 3.09
+          },
+          {
+            "code": "4916",
+            "name": "事欣科",
+            "net_lots": 8016,
+            "foreign_lots": 7985,
+            "trust_lots": 0,
+            "dealer_lots": 32,
+            "price": 109.5,
+            "change": 9.6,
+            "pct": 9.61
+          },
+          {
+            "code": "3701",
+            "name": "大眾控",
+            "net_lots": 756,
+            "foreign_lots": 770,
+            "trust_lots": 0,
+            "dealer_lots": -14,
+            "price": 63.9,
+            "change": 5.8,
+            "pct": 9.98
+          },
+          {
+            "code": "3706",
+            "name": "神達",
+            "net_lots": 687,
+            "foreign_lots": 490,
+            "trust_lots": 164,
+            "dealer_lots": 33,
+            "price": 59.8,
+            "change": 0.8,
+            "pct": 1.36
+          },
+          {
+            "code": "2352",
+            "name": "佳世達",
+            "net_lots": 674,
+            "foreign_lots": 664,
+            "trust_lots": -4,
+            "dealer_lots": 14,
+            "price": 25.4,
+            "change": 0.8,
+            "pct": 3.25
+          }
+        ],
+        "topSell": [
+          {
+            "code": "2324",
+            "name": "仁寶",
+            "net_lots": -10491,
+            "foreign_lots": -10290,
+            "trust_lots": 0,
+            "dealer_lots": -200,
+            "price": 26.95,
+            "change": 0.1,
+            "pct": 0.37
+          },
+          {
+            "code": "2356",
+            "name": "英業達",
+            "net_lots": -4634,
+            "foreign_lots": 2461,
+            "trust_lots": -7102,
+            "dealer_lots": 7,
+            "price": 42.4,
+            "change": 0.5,
+            "pct": 1.19
+          },
+          {
+            "code": "2301",
+            "name": "光寶科",
+            "net_lots": -3779,
+            "foreign_lots": -8176,
+            "trust_lots": 4152,
+            "dealer_lots": 245,
+            "price": 210.5,
+            "change": 15.0,
+            "pct": 7.67
+          },
+          {
+            "code": "2305",
+            "name": "全友",
+            "net_lots": -1064,
+            "foreign_lots": -1031,
+            "trust_lots": 0,
+            "dealer_lots": -33,
+            "price": 33.05,
+            "change": 3.0,
+            "pct": 9.98
+          },
+          {
+            "code": "2465",
+            "name": "麗臺",
+            "net_lots": -731,
+            "foreign_lots": -759,
+            "trust_lots": 0,
+            "dealer_lots": 28,
+            "price": 121.0,
+            "change": 11.0,
+            "pct": 10.0
+          }
+        ]
+      },
+      "航運": {
+        "topBuy": [
+          {
+            "code": "2615",
+            "name": "萬海",
+            "net_lots": 8055,
+            "foreign_lots": 8898,
+            "trust_lots": -1295,
+            "dealer_lots": 453,
+            "price": 97.0,
+            "change": -2.0,
+            "pct": -2.02
+          },
+          {
+            "code": "2609",
+            "name": "陽明",
+            "net_lots": 1910,
+            "foreign_lots": -332,
+            "trust_lots": 2154,
+            "dealer_lots": 88,
+            "price": 55.7,
+            "change": 0.3,
+            "pct": 0.54
+          },
+          {
+            "code": "5608",
+            "name": "四維航",
+            "net_lots": 698,
+            "foreign_lots": 701,
+            "trust_lots": 0,
+            "dealer_lots": -3,
+            "price": 14.55,
+            "change": 0.3,
+            "pct": 2.11
+          },
+          {
+            "code": "2605",
+            "name": "新興",
+            "net_lots": 402,
+            "foreign_lots": 423,
+            "trust_lots": 0,
+            "dealer_lots": -21,
+            "price": 31.2,
+            "change": 0.7,
+            "pct": 2.3
+          },
+          {
+            "code": "2636",
+            "name": "台驊控股",
+            "net_lots": 170,
+            "foreign_lots": 170,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 69.9,
+            "change": 1.0,
+            "pct": 1.45
+          }
+        ],
+        "topSell": [
+          {
+            "code": "2610",
+            "name": "華航",
+            "net_lots": -11483,
+            "foreign_lots": -10165,
+            "trust_lots": 1107,
+            "dealer_lots": -2425,
+            "price": 22.85,
+            "change": 1.25,
+            "pct": 5.79
+          },
+          {
+            "code": "2618",
+            "name": "長榮航",
+            "net_lots": -11285,
+            "foreign_lots": -14845,
+            "trust_lots": 3385,
+            "dealer_lots": 175,
+            "price": 49.95,
+            "change": 4.5,
+            "pct": 9.9
+          },
+          {
+            "code": "2633",
+            "name": "台灣高鐵",
+            "net_lots": -2050,
+            "foreign_lots": -1891,
+            "trust_lots": -202,
+            "dealer_lots": 43,
+            "price": 25.35,
+            "change": -0.6,
+            "pct": -2.31
+          },
+          {
+            "code": "2634",
+            "name": "漢翔",
+            "net_lots": -1198,
+            "foreign_lots": -34,
+            "trust_lots": -1122,
+            "dealer_lots": -42,
+            "price": 49.05,
+            "change": 0.6,
+            "pct": 1.24
+          },
+          {
+            "code": "2603",
+            "name": "長榮",
+            "net_lots": -703,
+            "foreign_lots": 17311,
+            "trust_lots": -18421,
+            "dealer_lots": 407,
+            "price": 254.5,
+            "change": 5.5,
+            "pct": 2.21
+          }
+        ]
+      },
+      "通信網路": {
+        "topBuy": [
+          {
+            "code": "3045",
+            "name": "台灣大",
+            "net_lots": 5321,
+            "foreign_lots": 2629,
+            "trust_lots": 2465,
+            "dealer_lots": 227,
+            "price": 124.5,
+            "change": 1.0,
+            "pct": 0.81
+          },
+          {
+            "code": "2412",
+            "name": "中華電",
+            "net_lots": 2887,
+            "foreign_lots": 2393,
+            "trust_lots": 112,
+            "dealer_lots": 382,
+            "price": 165.0,
+            "change": -0.5,
+            "pct": -0.3
+          },
+          {
+            "code": "2345",
+            "name": "智邦",
+            "net_lots": 953,
+            "foreign_lots": 1040,
+            "trust_lots": -53,
+            "dealer_lots": -34,
+            "price": 1620.0,
+            "change": 65.0,
+            "pct": 4.18
+          },
+          {
+            "code": "2332",
+            "name": "友訊",
+            "net_lots": 874,
+            "foreign_lots": 871,
+            "trust_lots": 0,
+            "dealer_lots": 2,
+            "price": 16.9,
+            "change": 0.85,
+            "pct": 5.3
+          },
+          {
+            "code": "2455",
+            "name": "全新",
+            "net_lots": 479,
+            "foreign_lots": -845,
+            "trust_lots": 1567,
+            "dealer_lots": -243,
+            "price": 315.5,
+            "change": 28.5,
+            "pct": 9.93
+          }
+        ],
+        "topSell": [
+          {
+            "code": "4904",
+            "name": "遠傳",
+            "net_lots": -4397,
+            "foreign_lots": -4520,
+            "trust_lots": 1409,
+            "dealer_lots": -1286,
+            "price": 105.0,
+            "change": 1.0,
+            "pct": 0.96
+          },
+          {
+            "code": "6285",
+            "name": "啟碁",
+            "net_lots": -2164,
+            "foreign_lots": -2212,
+            "trust_lots": 908,
+            "dealer_lots": -859,
+            "price": 216.0,
+            "change": 15.0,
+            "pct": 7.46
+          },
+          {
+            "code": "3704",
+            "name": "合勤控",
+            "net_lots": -1007,
+            "foreign_lots": -1015,
+            "trust_lots": 0,
+            "dealer_lots": 8,
+            "price": 34.9,
+            "change": 1.9,
+            "pct": 5.76
+          },
+          {
+            "code": "6152",
+            "name": "百一",
+            "net_lots": -796,
+            "foreign_lots": -796,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 17.4,
+            "change": 0.75,
+            "pct": 4.5
+          },
+          {
+            "code": "2498",
+            "name": "宏達電",
+            "net_lots": -434,
+            "foreign_lots": -444,
+            "trust_lots": 0,
+            "dealer_lots": 11,
+            "price": 32.85,
+            "change": 1.05,
+            "pct": 3.3
+          }
+        ]
+      },
+      "光電": {
+        "topBuy": [
+          {
+            "code": "2323",
+            "name": "中環",
+            "net_lots": 4848,
+            "foreign_lots": 4553,
+            "trust_lots": 0,
+            "dealer_lots": 295,
+            "price": 11.65,
+            "change": 0.6,
+            "pct": 5.43
+          },
+          {
+            "code": "4960",
+            "name": "誠美材",
+            "net_lots": 3795,
+            "foreign_lots": 3749,
+            "trust_lots": 0,
+            "dealer_lots": 47,
+            "price": 24.85,
+            "change": 2.05,
+            "pct": 8.99
+          },
+          {
+            "code": "6116",
+            "name": "彩晶",
+            "net_lots": 1968,
+            "foreign_lots": 1868,
+            "trust_lots": 0,
+            "dealer_lots": 100,
+            "price": 11.7,
+            "change": 0.6,
+            "pct": 5.41
+          },
+          {
+            "code": "3673",
+            "name": "TPK-KY",
+            "net_lots": 966,
+            "foreign_lots": 947,
+            "trust_lots": 0,
+            "dealer_lots": 19,
+            "price": 53.2,
+            "change": 3.95,
+            "pct": 8.02
+          },
+          {
+            "code": "2406",
+            "name": "國碩",
+            "net_lots": 842,
+            "foreign_lots": 904,
+            "trust_lots": 0,
+            "dealer_lots": -62,
+            "price": 26.55,
+            "change": 1.6,
+            "pct": 6.41
+          }
+        ],
+        "topSell": [
+          {
+            "code": "3481",
+            "name": "群創",
+            "net_lots": -6481,
+            "foreign_lots": -13098,
+            "trust_lots": 4894,
+            "dealer_lots": 1723,
+            "price": 35.45,
+            "change": 2.9,
+            "pct": 8.91
+          },
+          {
+            "code": "2409",
+            "name": "友達",
+            "net_lots": -1490,
+            "foreign_lots": -3507,
+            "trust_lots": -16,
+            "dealer_lots": 2033,
+            "price": 26.2,
+            "change": 1.3,
+            "pct": 5.22
+          },
+          {
+            "code": "3576",
+            "name": "聯合再生",
+            "net_lots": -1133,
+            "foreign_lots": -1140,
+            "trust_lots": 0,
+            "dealer_lots": 7,
+            "price": 15.75,
+            "change": 1.3,
+            "pct": 9.0
+          },
+          {
+            "code": "6278",
+            "name": "台表科",
+            "net_lots": -765,
+            "foreign_lots": -508,
+            "trust_lots": -425,
+            "dealer_lots": 168,
+            "price": 184.0,
+            "change": 16.5,
+            "pct": 9.85
+          },
+          {
+            "code": "4934",
+            "name": "太極",
+            "net_lots": -654,
+            "foreign_lots": -651,
+            "trust_lots": 0,
+            "dealer_lots": -3,
+            "price": 12.55,
+            "change": 1.1,
+            "pct": 9.61
+          }
+        ]
+      },
+      "其他電子": {
+        "topBuy": [
+          {
+            "code": "2317",
+            "name": "鴻海",
+            "net_lots": 4420,
+            "foreign_lots": 5270,
+            "trust_lots": 87,
+            "dealer_lots": -937,
+            "price": 227.5,
+            "change": 8.5,
+            "pct": 3.88
+          },
+          {
+            "code": "2312",
+            "name": "金寶",
+            "net_lots": 1825,
+            "foreign_lots": 1793,
+            "trust_lots": -5,
+            "dealer_lots": 37,
+            "price": 24.15,
+            "change": 1.5,
+            "pct": 6.62
+          },
+          {
+            "code": "3305",
+            "name": "昇貿",
+            "net_lots": 739,
+            "foreign_lots": 730,
+            "trust_lots": 0,
+            "dealer_lots": 10,
+            "price": 105.5,
+            "change": 9.3,
+            "pct": 9.67
+          },
+          {
+            "code": "2464",
+            "name": "盟立",
+            "net_lots": 626,
+            "foreign_lots": 622,
+            "trust_lots": -31,
+            "dealer_lots": 35,
+            "price": 148.5,
+            "change": 13.5,
+            "pct": 10.0
+          },
+          {
+            "code": "6438",
+            "name": "迅得",
+            "net_lots": 243,
+            "foreign_lots": 225,
+            "trust_lots": 0,
+            "dealer_lots": 18,
+            "price": 142.0,
+            "change": 8.0,
+            "pct": 5.97
+          }
+        ],
+        "topSell": [
+          {
+            "code": "2354",
+            "name": "鴻準",
+            "net_lots": -758,
+            "foreign_lots": -745,
+            "trust_lots": -8,
+            "dealer_lots": -5,
+            "price": 47.15,
+            "change": 0.85,
+            "pct": 1.84
+          },
+          {
+            "code": "2359",
+            "name": "所羅門",
+            "net_lots": -625,
+            "foreign_lots": -626,
+            "trust_lots": 0,
+            "dealer_lots": 1,
+            "price": 82.6,
+            "change": 7.5,
+            "pct": 9.99
+          },
+          {
+            "code": "2474",
+            "name": "可成",
+            "net_lots": -428,
+            "foreign_lots": -168,
+            "trust_lots": -222,
+            "dealer_lots": -38,
+            "price": 199.0,
+            "change": -0.5,
+            "pct": -0.25
+          },
+          {
+            "code": "8021",
+            "name": "尖點",
+            "net_lots": -379,
+            "foreign_lots": -189,
+            "trust_lots": -183,
+            "dealer_lots": -7,
+            "price": 283.0,
+            "change": 25.5,
+            "pct": 9.9
+          },
+          {
+            "code": "3665",
+            "name": "貿聯-KY",
+            "net_lots": -344,
+            "foreign_lots": -642,
+            "trust_lots": 345,
+            "dealer_lots": -47,
+            "price": 1825.0,
+            "change": 145.0,
+            "pct": 8.63
+          }
+        ]
+      },
+      "塑膠": {
+        "topBuy": [
+          {
+            "code": "1301",
+            "name": "台塑",
+            "net_lots": 3683,
+            "foreign_lots": 4768,
+            "trust_lots": -1206,
+            "dealer_lots": 121,
+            "price": 62.5,
+            "change": 2.4,
+            "pct": 3.99
+          },
+          {
+            "code": "1326",
+            "name": "台化",
+            "net_lots": 3439,
+            "foreign_lots": 3318,
+            "trust_lots": 0,
+            "dealer_lots": 120,
+            "price": 65.6,
+            "change": 3.3,
+            "pct": 5.3
+          },
+          {
+            "code": "1314",
+            "name": "中石化",
+            "net_lots": 2493,
+            "foreign_lots": 2470,
+            "trust_lots": 0,
+            "dealer_lots": 23,
+            "price": 6.79,
+            "change": 0.01,
+            "pct": 0.15
+          },
+          {
+            "code": "1308",
+            "name": "亞聚",
+            "net_lots": 500,
+            "foreign_lots": 509,
+            "trust_lots": 0,
+            "dealer_lots": -9,
+            "price": 11.25,
+            "change": 0.05,
+            "pct": 0.45
+          },
+          {
+            "code": "1305",
+            "name": "華夏",
+            "net_lots": 419,
+            "foreign_lots": 419,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 10.3,
+            "change": 0.36,
+            "pct": 3.62
+          }
+        ],
+        "topSell": [
+          {
+            "code": "1303",
+            "name": "南亞",
+            "net_lots": -436,
+            "foreign_lots": -2043,
+            "trust_lots": 2146,
+            "dealer_lots": -538,
+            "price": 259.0,
+            "change": 18.0,
+            "pct": 7.47
+          },
+          {
+            "code": "4306",
+            "name": "炎洲",
+            "net_lots": -213,
+            "foreign_lots": -214,
+            "trust_lots": 0,
+            "dealer_lots": 1,
+            "price": 12.4,
+            "change": -0.05,
+            "pct": -0.4
+          },
+          {
+            "code": "1307",
+            "name": "三芳",
+            "net_lots": -73,
+            "foreign_lots": -73,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 25.7,
+            "change": 0.15,
+            "pct": 0.59
+          },
+          {
+            "code": "1321",
+            "name": "大洋",
+            "net_lots": -57,
+            "foreign_lots": -57,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 32.25,
+            "change": 0.35,
+            "pct": 1.1
+          },
+          {
+            "code": "1337",
+            "name": "再生-KY",
+            "net_lots": -25,
+            "foreign_lots": -28,
+            "trust_lots": 0,
+            "dealer_lots": 3,
+            "price": 3.55,
+            "change": 0.0,
+            "pct": 0.0
+          }
+        ]
+      },
+      "其他": {
+        "topBuy": [
+          {
+            "code": "9933",
+            "name": "中鼎",
+            "net_lots": 2798,
+            "foreign_lots": 1418,
+            "trust_lots": 1656,
+            "dealer_lots": -276,
+            "price": 58.3,
+            "change": 4.2,
+            "pct": 7.76
+          },
+          {
+            "code": "8033",
+            "name": "雷虎",
+            "net_lots": 442,
+            "foreign_lots": 442,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 117.5,
+            "change": 1.5,
+            "pct": 1.29
+          },
+          {
+            "code": "9941",
+            "name": "裕融",
+            "net_lots": 266,
+            "foreign_lots": -204,
+            "trust_lots": 484,
+            "dealer_lots": -14,
+            "price": 68.1,
+            "change": -0.7,
+            "pct": -1.02
+          },
+          {
+            "code": "9938",
+            "name": "百和",
+            "net_lots": 265,
+            "foreign_lots": 280,
+            "trust_lots": -13,
+            "dealer_lots": -2,
+            "price": 30.5,
+            "change": 0.25,
+            "pct": 0.83
+          },
+          {
+            "code": "6901",
+            "name": "鑽石投資",
+            "net_lots": 228,
+            "foreign_lots": 228,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 12.0,
+            "change": 0.05,
+            "pct": 0.42
+          }
+        ],
+        "topSell": [
+          {
+            "code": "5871",
+            "name": "中租-KY",
+            "net_lots": -13315,
+            "foreign_lots": -1125,
+            "trust_lots": -12171,
+            "dealer_lots": -19,
+            "price": 98.5,
+            "change": -1.2,
+            "pct": -1.2
+          },
+          {
+            "code": "9945",
+            "name": "潤泰新",
+            "net_lots": -1117,
+            "foreign_lots": -1174,
+            "trust_lots": 94,
+            "dealer_lots": -37,
+            "price": 25.7,
+            "change": 0.0,
+            "pct": 0.0
+          },
+          {
+            "code": "9907",
+            "name": "統一實",
+            "net_lots": -507,
+            "foreign_lots": -477,
+            "trust_lots": -31,
+            "dealer_lots": 1,
+            "price": 13.25,
+            "change": -0.2,
+            "pct": -1.49
+          },
+          {
+            "code": "2614",
+            "name": "東森",
+            "net_lots": -328,
+            "foreign_lots": -319,
+            "trust_lots": 0,
+            "dealer_lots": -9,
+            "price": 11.4,
+            "change": 0.0,
+            "pct": 0.0
+          },
+          {
+            "code": "1416",
+            "name": "廣豐",
+            "net_lots": -205,
+            "foreign_lots": -211,
+            "trust_lots": 0,
+            "dealer_lots": 6,
+            "price": 14.55,
+            "change": 0.55,
+            "pct": 3.93
+          }
+        ]
+      },
+      "建材營造": {
+        "topBuy": [
+          {
+            "code": "1808",
+            "name": "潤隆",
+            "net_lots": 2122,
+            "foreign_lots": 2122,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 39.5,
+            "change": 3.0,
+            "pct": 8.22
+          },
+          {
+            "code": "2542",
+            "name": "興富發",
+            "net_lots": 1548,
+            "foreign_lots": 645,
+            "trust_lots": 922,
+            "dealer_lots": -19,
+            "price": 37.75,
+            "change": 0.4,
+            "pct": 1.07
+          },
+          {
+            "code": "2597",
+            "name": "潤弘",
+            "net_lots": 768,
+            "foreign_lots": 212,
+            "trust_lots": 563,
+            "dealer_lots": -7,
+            "price": 192.0,
+            "change": 0.0,
+            "pct": 0.0
+          },
+          {
+            "code": "2548",
+            "name": "華固",
+            "net_lots": 248,
+            "foreign_lots": 198,
+            "trust_lots": 52,
+            "dealer_lots": -2,
+            "price": 94.5,
+            "change": 0.8,
+            "pct": 0.85
+          },
+          {
+            "code": "2501",
+            "name": "國建",
+            "net_lots": 192,
+            "foreign_lots": 249,
+            "trust_lots": 0,
+            "dealer_lots": -57,
+            "price": 21.25,
+            "change": -0.3,
+            "pct": -1.39
+          }
+        ],
+        "topSell": [
+          {
+            "code": "2515",
+            "name": "中工",
+            "net_lots": -1129,
+            "foreign_lots": -1131,
+            "trust_lots": 0,
+            "dealer_lots": 2,
+            "price": 9.71,
+            "change": -0.01,
+            "pct": -0.1
+          },
+          {
+            "code": "2547",
+            "name": "日勝生",
+            "net_lots": -632,
+            "foreign_lots": -668,
+            "trust_lots": -24,
+            "dealer_lots": 60,
+            "price": 9.01,
+            "change": 0.12,
+            "pct": 1.35
+          },
+          {
+            "code": "3056",
+            "name": "富華新",
+            "net_lots": -615,
+            "foreign_lots": -584,
+            "trust_lots": 0,
+            "dealer_lots": -32,
+            "price": 12.1,
+            "change": 0.1,
+            "pct": 0.83
+          },
+          {
+            "code": "2543",
+            "name": "皇昌",
+            "net_lots": -560,
+            "foreign_lots": -573,
+            "trust_lots": 0,
+            "dealer_lots": 13,
+            "price": 25.7,
+            "change": 0.0,
+            "pct": 0.0
+          },
+          {
+            "code": "2534",
+            "name": "宏盛",
+            "net_lots": -361,
+            "foreign_lots": -359,
+            "trust_lots": 0,
+            "dealer_lots": -2,
+            "price": 14.85,
+            "change": -0.2,
+            "pct": -1.33
+          }
+        ]
+      },
+      "資訊服務": {
+        "topBuy": [
+          {
+            "code": "3029",
+            "name": "零壹",
+            "net_lots": 2098,
+            "foreign_lots": 1819,
+            "trust_lots": 157,
+            "dealer_lots": 122,
+            "price": 123.0,
+            "change": 11.0,
+            "pct": 9.82
+          },
+          {
+            "code": "6112",
+            "name": "邁達特",
+            "net_lots": 2082,
+            "foreign_lots": 2065,
+            "trust_lots": 0,
+            "dealer_lots": 17,
+            "price": 44.6,
+            "change": 2.45,
+            "pct": 5.81
+          },
+          {
+            "code": "2453",
+            "name": "凌群",
+            "net_lots": 978,
+            "foreign_lots": 969,
+            "trust_lots": 0,
+            "dealer_lots": 9,
+            "price": 61.0,
+            "change": 4.5,
+            "pct": 7.96
+          },
+          {
+            "code": "2480",
+            "name": "敦陽科",
+            "net_lots": 396,
+            "foreign_lots": 396,
+            "trust_lots": -2,
+            "dealer_lots": 2,
+            "price": 178.0,
+            "change": 3.0,
+            "pct": 1.71
+          },
+          {
+            "code": "2427",
+            "name": "三商電",
+            "net_lots": 179,
+            "foreign_lots": 179,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 17.85,
+            "change": 0.55,
+            "pct": 3.18
+          }
+        ],
+        "topSell": [
+          {
+            "code": "2468",
+            "name": "華經",
+            "net_lots": -1995,
+            "foreign_lots": -1995,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 66.8,
+            "change": 4.9,
+            "pct": 7.92
+          },
+          {
+            "code": "2471",
+            "name": "資通",
+            "net_lots": -15,
+            "foreign_lots": -38,
+            "trust_lots": 0,
+            "dealer_lots": 23,
+            "price": 65.9,
+            "change": 1.9,
+            "pct": 2.97
+          },
+          {
+            "code": "6183",
+            "name": "關貿",
+            "net_lots": -14,
+            "foreign_lots": -14,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 88.8,
+            "change": -0.2,
+            "pct": -0.22
+          }
+        ]
+      },
+      "紡織纖維": {
+        "topBuy": [
+          {
+            "code": "1409",
+            "name": "新纖",
+            "net_lots": 2031,
+            "foreign_lots": -1244,
+            "trust_lots": 3308,
+            "dealer_lots": -34,
+            "price": 21.15,
+            "change": 0.3,
+            "pct": 1.44
+          },
+          {
+            "code": "1477",
+            "name": "聚陽",
+            "net_lots": 971,
+            "foreign_lots": 532,
+            "trust_lots": 489,
+            "dealer_lots": -51,
+            "price": 236.5,
+            "change": 1.5,
+            "pct": 0.64
+          },
+          {
+            "code": "1476",
+            "name": "儒鴻",
+            "net_lots": 235,
+            "foreign_lots": -6,
+            "trust_lots": 214,
+            "dealer_lots": 27,
+            "price": 376.0,
+            "change": 7.0,
+            "pct": 1.9
+          },
+          {
+            "code": "1467",
+            "name": "南緯",
+            "net_lots": 95,
+            "foreign_lots": 95,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 7.25,
+            "change": 0.13,
+            "pct": 1.83
+          },
+          {
+            "code": "1451",
+            "name": "年興",
+            "net_lots": 14,
+            "foreign_lots": 14,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 16.85,
+            "change": 0.1,
+            "pct": 0.6
+          }
+        ],
+        "topSell": [
+          {
+            "code": "1402",
+            "name": "遠東新",
+            "net_lots": -3593,
+            "foreign_lots": -5531,
+            "trust_lots": 2004,
+            "dealer_lots": -65,
+            "price": 26.2,
+            "change": -0.15,
+            "pct": -0.57
+          },
+          {
+            "code": "1440",
+            "name": "南紡",
+            "net_lots": -214,
+            "foreign_lots": -214,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 11.3,
+            "change": 0.1,
+            "pct": 0.89
+          },
+          {
+            "code": "1444",
+            "name": "力麗",
+            "net_lots": -146,
+            "foreign_lots": -146,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 6.18,
+            "change": 0.15,
+            "pct": 2.49
+          },
+          {
+            "code": "1473",
+            "name": "台南",
+            "net_lots": -130,
+            "foreign_lots": -130,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 15.25,
+            "change": -0.2,
+            "pct": -1.29
+          },
+          {
+            "code": "1464",
+            "name": "得力",
+            "net_lots": -124,
+            "foreign_lots": -125,
+            "trust_lots": 0,
+            "dealer_lots": 1,
+            "price": 9.7,
+            "change": 0.04,
+            "pct": 0.41
+          }
+        ]
+      },
+      "食品": {
+        "topBuy": [
+          {
+            "code": "1216",
+            "name": "統一",
+            "net_lots": 1992,
+            "foreign_lots": -5852,
+            "trust_lots": 7785,
+            "dealer_lots": 59,
+            "price": 77.6,
+            "change": -0.3,
+            "pct": -0.39
+          },
+          {
+            "code": "1210",
+            "name": "大成",
+            "net_lots": 19,
+            "foreign_lots": -314,
+            "trust_lots": 360,
+            "dealer_lots": -28,
+            "price": 50.7,
+            "change": -0.5,
+            "pct": -0.98
+          },
+          {
+            "code": "1232",
+            "name": "大統益",
+            "net_lots": 7,
+            "foreign_lots": 11,
+            "trust_lots": 0,
+            "dealer_lots": -4,
+            "price": 160.5,
+            "change": -1.0,
+            "pct": -0.62
+          },
+          {
+            "code": "1233",
+            "name": "天仁",
+            "net_lots": 1,
+            "foreign_lots": 1,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 28.35,
+            "change": 0.0,
+            "pct": 0.0
+          },
+          {
+            "code": "1236",
+            "name": "宏亞",
+            "net_lots": 1,
+            "foreign_lots": 1,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 26.3,
+            "change": 0.55,
+            "pct": 2.14
+          }
+        ],
+        "topSell": [
+          {
+            "code": "1217",
+            "name": "愛之味",
+            "net_lots": -335,
+            "foreign_lots": -336,
+            "trust_lots": 0,
+            "dealer_lots": 1,
+            "price": 9.17,
+            "change": -0.18,
+            "pct": -1.93
+          },
+          {
+            "code": "1201",
+            "name": "味全",
+            "net_lots": -277,
+            "foreign_lots": -277,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 11.15,
+            "change": -0.1,
+            "pct": -0.89
+          },
+          {
+            "code": "1227",
+            "name": "佳格",
+            "net_lots": -271,
+            "foreign_lots": -271,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 23.4,
+            "change": -0.15,
+            "pct": -0.64
+          },
+          {
+            "code": "1218",
+            "name": "泰山",
+            "net_lots": -256,
+            "foreign_lots": -256,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 11.45,
+            "change": -0.25,
+            "pct": -2.14
+          },
+          {
+            "code": "1229",
+            "name": "聯華",
+            "net_lots": -221,
+            "foreign_lots": -202,
+            "trust_lots": 4,
+            "dealer_lots": -23,
+            "price": 40.15,
+            "change": 0.0,
+            "pct": 0.0
+          }
+        ]
+      },
+      "電機機械": {
+        "topBuy": [
+          {
+            "code": "2049",
+            "name": "上銀",
+            "net_lots": 1606,
+            "foreign_lots": 1555,
+            "trust_lots": -10,
+            "dealer_lots": 60,
+            "price": 301.0,
+            "change": 27.0,
+            "pct": 9.85
+          },
+          {
+            "code": "4576",
+            "name": "大銀微系統",
+            "net_lots": 915,
+            "foreign_lots": 499,
+            "trust_lots": 357,
+            "dealer_lots": 59,
+            "price": 191.0,
+            "change": 17.0,
+            "pct": 9.77
+          },
+          {
+            "code": "1504",
+            "name": "東元",
+            "net_lots": 898,
+            "foreign_lots": 949,
+            "trust_lots": -2,
+            "dealer_lots": -49,
+            "price": 59.9,
+            "change": 2.0,
+            "pct": 3.45
+          },
+          {
+            "code": "3167",
+            "name": "大量",
+            "net_lots": 616,
+            "foreign_lots": 490,
+            "trust_lots": 109,
+            "dealer_lots": 18,
+            "price": 644.0,
+            "change": 54.0,
+            "pct": 9.15
+          },
+          {
+            "code": "2371",
+            "name": "大同",
+            "net_lots": 581,
+            "foreign_lots": 534,
+            "trust_lots": 0,
+            "dealer_lots": 48,
+            "price": 25.75,
+            "change": 0.8,
+            "pct": 3.21
+          }
+        ],
+        "topSell": [
+          {
+            "code": "4526",
+            "name": "東台",
+            "net_lots": -568,
+            "foreign_lots": -575,
+            "trust_lots": 0,
+            "dealer_lots": 7,
+            "price": 35.3,
+            "change": 3.2,
+            "pct": 9.97
+          },
+          {
+            "code": "1560",
+            "name": "中砂",
+            "net_lots": -554,
+            "foreign_lots": -1409,
+            "trust_lots": 868,
+            "dealer_lots": -13,
+            "price": 720.0,
+            "change": 65.0,
+            "pct": 9.92
+          },
+          {
+            "code": "8996",
+            "name": "高力",
+            "net_lots": -329,
+            "foreign_lots": -259,
+            "trust_lots": -66,
+            "dealer_lots": -4,
+            "price": 1010.0,
+            "change": 89.0,
+            "pct": 9.66
+          },
+          {
+            "code": "4540",
+            "name": "全球傳動",
+            "net_lots": -154,
+            "foreign_lots": -152,
+            "trust_lots": 0,
+            "dealer_lots": -2,
+            "price": 48.1,
+            "change": 4.35,
+            "pct": 9.94
+          },
+          {
+            "code": "1517",
+            "name": "利奇",
+            "net_lots": -147,
+            "foreign_lots": -148,
+            "trust_lots": 0,
+            "dealer_lots": 1,
+            "price": 9.6,
+            "change": 0.02,
+            "pct": 0.21
+          }
+        ]
+      },
+      "化學": {
+        "topBuy": [
+          {
+            "code": "1710",
+            "name": "東聯",
+            "net_lots": 1284,
+            "foreign_lots": 1248,
+            "trust_lots": 0,
+            "dealer_lots": 36,
+            "price": 15.0,
+            "change": 0.25,
+            "pct": 1.69
+          },
+          {
+            "code": "4763",
+            "name": "材料*-KY",
+            "net_lots": 1047,
+            "foreign_lots": 1020,
+            "trust_lots": -26,
+            "dealer_lots": 53,
+            "price": 34.55,
+            "change": 0.15,
+            "pct": 0.44
+          },
+          {
+            "code": "1718",
+            "name": "中纖",
+            "net_lots": 898,
+            "foreign_lots": 827,
+            "trust_lots": 0,
+            "dealer_lots": 71,
+            "price": 8.0,
+            "change": 0.19,
+            "pct": 2.43
+          },
+          {
+            "code": "1711",
+            "name": "永光",
+            "net_lots": 589,
+            "foreign_lots": 538,
+            "trust_lots": 0,
+            "dealer_lots": 51,
+            "price": 30.8,
+            "change": 2.15,
+            "pct": 7.5
+          },
+          {
+            "code": "1722",
+            "name": "台肥",
+            "net_lots": 319,
+            "foreign_lots": 328,
+            "trust_lots": 0,
+            "dealer_lots": -9,
+            "price": 36.9,
+            "change": -1.1,
+            "pct": -2.89
+          }
+        ],
+        "topSell": [
+          {
+            "code": "1709",
+            "name": "和益",
+            "net_lots": -1916,
+            "foreign_lots": -1934,
+            "trust_lots": 0,
+            "dealer_lots": 19,
+            "price": 41.1,
+            "change": 3.4,
+            "pct": 9.02
+          },
+          {
+            "code": "1714",
+            "name": "和桐",
+            "net_lots": -1016,
+            "foreign_lots": -1044,
+            "trust_lots": 0,
+            "dealer_lots": 28,
+            "price": 13.25,
+            "change": 0.4,
+            "pct": 3.11
+          },
+          {
+            "code": "1708",
+            "name": "東鹼",
+            "net_lots": -370,
+            "foreign_lots": -371,
+            "trust_lots": 0,
+            "dealer_lots": 1,
+            "price": 46.8,
+            "change": 1.8,
+            "pct": 4.0
+          },
+          {
+            "code": "1723",
+            "name": "中碳",
+            "net_lots": -228,
+            "foreign_lots": -201,
+            "trust_lots": 0,
+            "dealer_lots": -27,
+            "price": 66.8,
+            "change": -1.0,
+            "pct": -1.47
+          },
+          {
+            "code": "4722",
+            "name": "國精化",
+            "net_lots": -197,
+            "foreign_lots": -224,
+            "trust_lots": 0,
+            "dealer_lots": 26,
+            "price": 97.0,
+            "change": 2.4,
+            "pct": 2.54
+          }
+        ]
+      },
+      "油電燃氣": {
+        "topBuy": [
+          {
+            "code": "6505",
+            "name": "台塑化",
+            "net_lots": 1254,
+            "foreign_lots": 1625,
+            "trust_lots": -155,
+            "dealer_lots": -216,
+            "price": 90.1,
+            "change": 3.8,
+            "pct": 4.4
+          },
+          {
+            "code": "8926",
+            "name": "台汽電",
+            "net_lots": 710,
+            "foreign_lots": 715,
+            "trust_lots": 0,
+            "dealer_lots": -5,
+            "price": 44.55,
+            "change": -0.35,
+            "pct": -0.78
+          },
+          {
+            "code": "2616",
+            "name": "山隆",
+            "net_lots": 44,
+            "foreign_lots": 43,
+            "trust_lots": 0,
+            "dealer_lots": 1,
+            "price": 10.65,
+            "change": -0.05,
+            "pct": -0.47
+          }
+        ],
+        "topSell": [
+          {
+            "code": "9908",
+            "name": "大台北",
+            "net_lots": -106,
+            "foreign_lots": -106,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 28.6,
+            "change": -0.15,
+            "pct": -0.52
+          },
+          {
+            "code": "9937",
+            "name": "全國",
+            "net_lots": -13,
+            "foreign_lots": -12,
+            "trust_lots": 0,
+            "dealer_lots": -1,
+            "price": 54.1,
+            "change": -0.3,
+            "pct": -0.55
+          },
+          {
+            "code": "9918",
+            "name": "欣天然",
+            "net_lots": -5,
+            "foreign_lots": -5,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 40.8,
+            "change": -0.45,
+            "pct": -1.09
+          },
+          {
+            "code": "9931",
+            "name": "欣高",
+            "net_lots": -4,
+            "foreign_lots": -4,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 35.05,
+            "change": 0.35,
+            "pct": 1.01
+          },
+          {
+            "code": "9926",
+            "name": "新海",
+            "net_lots": -2,
+            "foreign_lots": -2,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 49.55,
+            "change": -0.1,
+            "pct": -0.2
+          }
+        ]
+      },
+      "電子通路": {
+        "topBuy": [
+          {
+            "code": "8112",
+            "name": "至上",
+            "net_lots": 927,
+            "foreign_lots": 747,
+            "trust_lots": 190,
+            "dealer_lots": -9,
+            "price": 79.0,
+            "change": 0.5,
+            "pct": 0.64
+          },
+          {
+            "code": "3048",
+            "name": "益登",
+            "net_lots": 449,
+            "foreign_lots": 422,
+            "trust_lots": 0,
+            "dealer_lots": 27,
+            "price": 40.65,
+            "change": 2.25,
+            "pct": 5.86
+          },
+          {
+            "code": "3209",
+            "name": "全科",
+            "net_lots": 224,
+            "foreign_lots": 232,
+            "trust_lots": 0,
+            "dealer_lots": -8,
+            "price": 43.4,
+            "change": 1.75,
+            "pct": 4.2
+          },
+          {
+            "code": "8070",
+            "name": "長華*",
+            "net_lots": 170,
+            "foreign_lots": 155,
+            "trust_lots": -4,
+            "dealer_lots": 19,
+            "price": 44.3,
+            "change": 1.75,
+            "pct": 4.11
+          },
+          {
+            "code": "3028",
+            "name": "增你強",
+            "net_lots": 96,
+            "foreign_lots": 116,
+            "trust_lots": -3,
+            "dealer_lots": -17,
+            "price": 54.9,
+            "change": 1.8,
+            "pct": 3.39
+          }
+        ],
+        "topSell": [
+          {
+            "code": "2347",
+            "name": "聯強",
+            "net_lots": -2397,
+            "foreign_lots": -4694,
+            "trust_lots": 2198,
+            "dealer_lots": 100,
+            "price": 73.7,
+            "change": 1.1,
+            "pct": 1.52
+          },
+          {
+            "code": "3702",
+            "name": "大聯大",
+            "net_lots": -1218,
+            "foreign_lots": -3041,
+            "trust_lots": 1864,
+            "dealer_lots": -41,
+            "price": 80.3,
+            "change": 1.6,
+            "pct": 2.03
+          },
+          {
+            "code": "3055",
+            "name": "蔚華科",
+            "net_lots": -102,
+            "foreign_lots": -102,
+            "trust_lots": 0,
+            "dealer_lots": -1,
+            "price": 113.5,
+            "change": 10.0,
+            "pct": 9.66
+          },
+          {
+            "code": "3033",
+            "name": "威健",
+            "net_lots": -61,
+            "foreign_lots": -735,
+            "trust_lots": 635,
+            "dealer_lots": 40,
+            "price": 35.9,
+            "change": 1.1,
+            "pct": 3.16
+          },
+          {
+            "code": "6189",
+            "name": "豐藝",
+            "net_lots": -59,
+            "foreign_lots": -61,
+            "trust_lots": -4,
+            "dealer_lots": 6,
+            "price": 40.25,
+            "change": 1.05,
+            "pct": 2.68
+          }
+        ]
+      },
+      "重電概念": {
+        "topBuy": [
+          {
+            "code": "1504",
+            "name": "東元",
+            "net_lots": 898,
+            "foreign_lots": 949,
+            "trust_lots": -2,
+            "dealer_lots": -49,
+            "price": 59.9,
+            "change": 2.0,
+            "pct": 3.45
+          },
+          {
+            "code": "1519",
+            "name": "華城",
+            "net_lots": 427,
+            "foreign_lots": 463,
+            "trust_lots": -1,
+            "dealer_lots": -35,
+            "price": 532.0,
+            "change": 48.0,
+            "pct": 9.92
+          },
+          {
+            "code": "1609",
+            "name": "大亞",
+            "net_lots": 246,
+            "foreign_lots": 353,
+            "trust_lots": 0,
+            "dealer_lots": -106,
+            "price": 27.85,
+            "change": 0.85,
+            "pct": 3.15
+          },
+          {
+            "code": "1503",
+            "name": "士電",
+            "net_lots": 106,
+            "foreign_lots": 111,
+            "trust_lots": -2,
+            "dealer_lots": -2,
+            "price": 168.0,
+            "change": 7.5,
+            "pct": 4.67
+          },
+          {
+            "code": "1514",
+            "name": "亞力",
+            "net_lots": 45,
+            "foreign_lots": 47,
+            "trust_lots": -1,
+            "dealer_lots": -2,
+            "price": 81.7,
+            "change": 5.5,
+            "pct": 7.22
+          }
+        ],
+        "topSell": [
+          {
+            "code": "1608",
+            "name": "華榮",
+            "net_lots": -51,
+            "foreign_lots": -43,
+            "trust_lots": 0,
+            "dealer_lots": -8,
+            "price": 27.5,
+            "change": 0.65,
+            "pct": 2.42
+          },
+          {
+            "code": "1513",
+            "name": "中興電",
+            "net_lots": -45,
+            "foreign_lots": -35,
+            "trust_lots": -12,
+            "dealer_lots": 2,
+            "price": 144.0,
+            "change": 7.0,
+            "pct": 5.11
+          }
+        ]
+      },
+      "綠能環保": {
+        "topBuy": [
+          {
+            "code": "6443",
+            "name": "元晶",
+            "net_lots": 731,
+            "foreign_lots": 749,
+            "trust_lots": 0,
+            "dealer_lots": -18,
+            "price": 27.45,
+            "change": 1.75,
+            "pct": 6.81
+          },
+          {
+            "code": "8422",
+            "name": "可寧衛*",
+            "net_lots": 595,
+            "foreign_lots": 601,
+            "trust_lots": 0,
+            "dealer_lots": -6,
+            "price": 21.45,
+            "change": 0.05,
+            "pct": 0.23
+          },
+          {
+            "code": "2072",
+            "name": "世紀能源",
+            "net_lots": 305,
+            "foreign_lots": 323,
+            "trust_lots": -4,
+            "dealer_lots": -14,
+            "price": 72.5,
+            "change": -0.1,
+            "pct": -0.14
+          },
+          {
+            "code": "9941",
+            "name": "裕融",
+            "net_lots": 266,
+            "foreign_lots": -204,
+            "trust_lots": 484,
+            "dealer_lots": -14,
+            "price": 68.1,
+            "change": -0.7,
+            "pct": -1.02
+          },
+          {
+            "code": "6477",
+            "name": "安集",
+            "net_lots": 86,
+            "foreign_lots": 86,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 24.7,
+            "change": 0.85,
+            "pct": 3.56
+          }
+        ],
+        "topSell": [
+          {
+            "code": "6873",
+            "name": "泓德能源",
+            "net_lots": -127,
+            "foreign_lots": -124,
+            "trust_lots": 0,
+            "dealer_lots": -4,
+            "price": 39.35,
+            "change": -0.35,
+            "pct": -0.88
+          },
+          {
+            "code": "3708",
+            "name": "上緯投控",
+            "net_lots": -119,
+            "foreign_lots": -119,
+            "trust_lots": 0,
+            "dealer_lots": 1,
+            "price": 89.6,
+            "change": 5.6,
+            "pct": 6.67
+          },
+          {
+            "code": "3708",
+            "name": "上緯投控",
+            "net_lots": -119,
+            "foreign_lots": -119,
+            "trust_lots": 0,
+            "dealer_lots": 1,
+            "price": 89.6,
+            "change": 5.6,
+            "pct": 6.67
+          },
+          {
+            "code": "6994",
+            "name": "富威電力",
+            "net_lots": -116,
+            "foreign_lots": -116,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 15.75,
+            "change": -0.4,
+            "pct": -2.48
+          },
+          {
+            "code": "7786",
+            "name": "東方風能",
+            "net_lots": -105,
+            "foreign_lots": -111,
+            "trust_lots": 0,
+            "dealer_lots": 6,
+            "price": 103.5,
+            "change": 3.5,
+            "pct": 3.5
+          }
+        ]
+      },
+      "橡膠": {
+        "topBuy": [
+          {
+            "code": "2104",
+            "name": "國際中橡",
+            "net_lots": 687,
+            "foreign_lots": 688,
+            "trust_lots": 0,
+            "dealer_lots": -2,
+            "price": 8.97,
+            "change": 0.01,
+            "pct": 0.11
+          },
+          {
+            "code": "2105",
+            "name": "正新",
+            "net_lots": 257,
+            "foreign_lots": -1425,
+            "trust_lots": 1747,
+            "dealer_lots": -64,
+            "price": 29.65,
+            "change": 0.3,
+            "pct": 1.02
+          },
+          {
+            "code": "2103",
+            "name": "台橡",
+            "net_lots": 138,
+            "foreign_lots": 161,
+            "trust_lots": 0,
+            "dealer_lots": -23,
+            "price": 20.0,
+            "change": 0.15,
+            "pct": 0.76
+          },
+          {
+            "code": "2101",
+            "name": "南港",
+            "net_lots": 81,
+            "foreign_lots": 91,
+            "trust_lots": 0,
+            "dealer_lots": -9,
+            "price": 26.75,
+            "change": 0.45,
+            "pct": 1.71
+          }
+        ],
+        "topSell": [
+          {
+            "code": "2106",
+            "name": "建大",
+            "net_lots": -416,
+            "foreign_lots": -412,
+            "trust_lots": 0,
+            "dealer_lots": -4,
+            "price": 13.5,
+            "change": -0.15,
+            "pct": -1.1
+          },
+          {
+            "code": "2102",
+            "name": "泰豐",
+            "net_lots": -186,
+            "foreign_lots": -186,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 14.15,
+            "change": 0.0,
+            "pct": 0.0
+          },
+          {
+            "code": "2107",
+            "name": "厚生",
+            "net_lots": -116,
+            "foreign_lots": -99,
+            "trust_lots": 0,
+            "dealer_lots": -17,
+            "price": 27.05,
+            "change": 0.5,
+            "pct": 1.88
+          },
+          {
+            "code": "2108",
+            "name": "南帝",
+            "net_lots": -105,
+            "foreign_lots": -106,
+            "trust_lots": 0,
+            "dealer_lots": 1,
+            "price": 24.4,
+            "change": 0.1,
+            "pct": 0.41
+          },
+          {
+            "code": "2109",
+            "name": "華豐",
+            "net_lots": -15,
+            "foreign_lots": -15,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 13.85,
+            "change": 0.05,
+            "pct": 0.36
+          }
+        ]
+      },
+      "生技醫療": {
+        "topBuy": [
+          {
+            "code": "6446",
+            "name": "藥華藥",
+            "net_lots": 587,
+            "foreign_lots": 663,
+            "trust_lots": -82,
+            "dealer_lots": 5,
+            "price": 1220.0,
+            "change": 60.0,
+            "pct": 5.17
+          },
+          {
+            "code": "6782",
+            "name": "視陽",
+            "net_lots": 206,
+            "foreign_lots": -50,
+            "trust_lots": 219,
+            "dealer_lots": 37,
+            "price": 310.0,
+            "change": 3.5,
+            "pct": 1.14
+          },
+          {
+            "code": "6949",
+            "name": "沛爾*-創",
+            "net_lots": 190,
+            "foreign_lots": 1235,
+            "trust_lots": 0,
+            "dealer_lots": -1045,
+            "price": 35.6,
+            "change": 3.2,
+            "pct": 9.88
+          },
+          {
+            "code": "6550",
+            "name": "北極星藥業-KY",
+            "net_lots": 180,
+            "foreign_lots": 180,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 11.05,
+            "change": 0.4,
+            "pct": 3.76
+          },
+          {
+            "code": "6589",
+            "name": "台康生技",
+            "net_lots": 174,
+            "foreign_lots": 177,
+            "trust_lots": 0,
+            "dealer_lots": -3,
+            "price": 43.85,
+            "change": -0.1,
+            "pct": -0.23
+          }
+        ],
+        "topSell": [
+          {
+            "code": "1795",
+            "name": "美時",
+            "net_lots": -340,
+            "foreign_lots": -367,
+            "trust_lots": 0,
+            "dealer_lots": 27,
+            "price": 106.5,
+            "change": 3.5,
+            "pct": 3.4
+          },
+          {
+            "code": "6919",
+            "name": "康霈*",
+            "net_lots": -209,
+            "foreign_lots": -213,
+            "trust_lots": 0,
+            "dealer_lots": 4,
+            "price": 63.5,
+            "change": 3.0,
+            "pct": 4.96
+          },
+          {
+            "code": "4142",
+            "name": "國光生",
+            "net_lots": -187,
+            "foreign_lots": -187,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 15.7,
+            "change": 0.25,
+            "pct": 1.62
+          },
+          {
+            "code": "1760",
+            "name": "寶齡富錦",
+            "net_lots": -186,
+            "foreign_lots": -184,
+            "trust_lots": 0,
+            "dealer_lots": -2,
+            "price": 44.3,
+            "change": 4.0,
+            "pct": 9.93
+          },
+          {
+            "code": "3716",
+            "name": "中化控股",
+            "net_lots": -169,
+            "foreign_lots": -169,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 30.0,
+            "change": -0.05,
+            "pct": -0.17
+          }
+        ]
+      },
+      "貿易百貨": {
+        "topBuy": [
+          {
+            "code": "2903",
+            "name": "遠百",
+            "net_lots": 415,
+            "foreign_lots": 415,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 20.0,
+            "change": -0.15,
+            "pct": -0.74
+          },
+          {
+            "code": "4807",
+            "name": "日成-KY",
+            "net_lots": 28,
+            "foreign_lots": 28,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 32.4,
+            "change": -0.4,
+            "pct": -1.22
+          },
+          {
+            "code": "8429",
+            "name": "金麗-KY",
+            "net_lots": 21,
+            "foreign_lots": 21,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 4.75,
+            "change": -0.04,
+            "pct": -0.84
+          },
+          {
+            "code": "2929",
+            "name": "淘帝-KY",
+            "net_lots": 12,
+            "foreign_lots": 12,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 5.37,
+            "change": 0.09,
+            "pct": 1.7
+          },
+          {
+            "code": "2945",
+            "name": "三商家購",
+            "net_lots": 6,
+            "foreign_lots": 1,
+            "trust_lots": 0,
+            "dealer_lots": 5,
+            "price": 35.4,
+            "change": 0.0,
+            "pct": 0.0
+          }
+        ],
+        "topSell": [
+          {
+            "code": "2912",
+            "name": "統一超",
+            "net_lots": -1487,
+            "foreign_lots": -719,
+            "trust_lots": -779,
+            "dealer_lots": 11,
+            "price": 208.0,
+            "change": 0.5,
+            "pct": 0.24
+          },
+          {
+            "code": "2905",
+            "name": "三商",
+            "net_lots": -443,
+            "foreign_lots": -543,
+            "trust_lots": 0,
+            "dealer_lots": 100,
+            "price": 13.0,
+            "change": -0.15,
+            "pct": -1.14
+          },
+          {
+            "code": "2913",
+            "name": "農林",
+            "net_lots": -396,
+            "foreign_lots": -400,
+            "trust_lots": 0,
+            "dealer_lots": 4,
+            "price": 9.03,
+            "change": -0.02,
+            "pct": -0.22
+          },
+          {
+            "code": "2915",
+            "name": "潤泰全",
+            "net_lots": -124,
+            "foreign_lots": -120,
+            "trust_lots": 0,
+            "dealer_lots": -4,
+            "price": 51.0,
+            "change": -0.1,
+            "pct": -0.2
+          },
+          {
+            "code": "2908",
+            "name": "特力",
+            "net_lots": -77,
+            "foreign_lots": -76,
+            "trust_lots": 0,
+            "dealer_lots": -1,
+            "price": 21.95,
+            "change": 0.0,
+            "pct": 0.0
+          }
+        ]
+      },
+      "數位雲端": {
+        "topBuy": [
+          {
+            "code": "6689",
+            "name": "伊雲谷",
+            "net_lots": 372,
+            "foreign_lots": 371,
+            "trust_lots": 0,
+            "dealer_lots": 1,
+            "price": 60.5,
+            "change": 2.7,
+            "pct": 4.67
+          },
+          {
+            "code": "6902",
+            "name": "GOGOLOOK",
+            "net_lots": 109,
+            "foreign_lots": 109,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 125.0,
+            "change": 11.0,
+            "pct": 9.65
+          },
+          {
+            "code": "8454",
+            "name": "富邦媒",
+            "net_lots": 18,
+            "foreign_lots": 16,
+            "trust_lots": 0,
+            "dealer_lots": 3,
+            "price": 209.0,
+            "change": 4.0,
+            "pct": 1.95
+          },
+          {
+            "code": "7823",
+            "name": "奧義賽博-KY創",
+            "net_lots": 3,
+            "foreign_lots": 6,
+            "trust_lots": 0,
+            "dealer_lots": -3,
+            "price": 64.2,
+            "change": 2.7,
+            "pct": 4.39
+          },
+          {
+            "code": "6906",
+            "name": "現觀科",
+            "net_lots": 2,
+            "foreign_lots": 1,
+            "trust_lots": 0,
+            "dealer_lots": 1,
+            "price": 61.5,
+            "change": -0.2,
+            "pct": -0.32
+          }
+        ],
+        "topSell": [
+          {
+            "code": "6165",
+            "name": "浪凡",
+            "net_lots": -187,
+            "foreign_lots": -100,
+            "trust_lots": 0,
+            "dealer_lots": -87,
+            "price": 34.95,
+            "change": 0.15,
+            "pct": 0.43
+          },
+          {
+            "code": "6614",
+            "name": "資拓宏宇",
+            "net_lots": -70,
+            "foreign_lots": -59,
+            "trust_lots": 0,
+            "dealer_lots": -11,
+            "price": 48.6,
+            "change": 4.4,
+            "pct": 9.95
+          },
+          {
+            "code": "7765",
+            "name": "中華資安",
+            "net_lots": -47,
+            "foreign_lots": -306,
+            "trust_lots": 225,
+            "dealer_lots": 34,
+            "price": 308.0,
+            "change": 16.5,
+            "pct": 5.66
+          },
+          {
+            "code": "3130",
+            "name": "一零四",
+            "net_lots": -19,
+            "foreign_lots": -19,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 202.5,
+            "change": -1.5,
+            "pct": -0.74
+          },
+          {
+            "code": "7722",
+            "name": "LINEPAY",
+            "net_lots": -4,
+            "foreign_lots": -4,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 236.5,
+            "change": 5.0,
+            "pct": 2.16
+          }
+        ]
+      },
+      "電器電纜": {
+        "topBuy": [
+          {
+            "code": "1605",
+            "name": "華新",
+            "net_lots": 367,
+            "foreign_lots": 2732,
+            "trust_lots": -2434,
+            "dealer_lots": 70,
+            "price": 30.3,
+            "change": 1.35,
+            "pct": 4.66
+          },
+          {
+            "code": "1609",
+            "name": "大亞",
+            "net_lots": 246,
+            "foreign_lots": 353,
+            "trust_lots": 0,
+            "dealer_lots": -106,
+            "price": 27.85,
+            "change": 0.85,
+            "pct": 3.15
+          },
+          {
+            "code": "1623",
+            "name": "大東電",
+            "net_lots": 18,
+            "foreign_lots": 17,
+            "trust_lots": 0,
+            "dealer_lots": 1,
+            "price": 135.0,
+            "change": 8.5,
+            "pct": 6.72
+          },
+          {
+            "code": "1604",
+            "name": "聲寶",
+            "net_lots": 8,
+            "foreign_lots": 7,
+            "trust_lots": 0,
+            "dealer_lots": 1,
+            "price": 21.1,
+            "change": -0.1,
+            "pct": -0.47
+          },
+          {
+            "code": "1626",
+            "name": "艾美特-KY",
+            "net_lots": 6,
+            "foreign_lots": 6,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 9.13,
+            "change": -0.22,
+            "pct": -2.35
+          }
+        ],
+        "topSell": [
+          {
+            "code": "1612",
+            "name": "宏泰",
+            "net_lots": -231,
+            "foreign_lots": -227,
+            "trust_lots": 0,
+            "dealer_lots": -4,
+            "price": 28.5,
+            "change": 0.35,
+            "pct": 1.24
+          },
+          {
+            "code": "1611",
+            "name": "中電",
+            "net_lots": -194,
+            "foreign_lots": -194,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 9.75,
+            "change": 0.05,
+            "pct": 0.52
+          },
+          {
+            "code": "5283",
+            "name": "禾聯碩",
+            "net_lots": -68,
+            "foreign_lots": -68,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 51.3,
+            "change": 0.8,
+            "pct": 1.58
+          },
+          {
+            "code": "1608",
+            "name": "華榮",
+            "net_lots": -51,
+            "foreign_lots": -43,
+            "trust_lots": 0,
+            "dealer_lots": -8,
+            "price": 27.5,
+            "change": 0.65,
+            "pct": 2.42
+          },
+          {
+            "code": "1615",
+            "name": "大山",
+            "net_lots": -43,
+            "foreign_lots": -42,
+            "trust_lots": 0,
+            "dealer_lots": -1,
+            "price": 40.45,
+            "change": 0.15,
+            "pct": 0.37
+          }
+        ]
+      },
+      "鋼鐵": {
+        "topBuy": [
+          {
+            "code": "2034",
+            "name": "允強",
+            "net_lots": 334,
+            "foreign_lots": 369,
+            "trust_lots": 0,
+            "dealer_lots": -36,
+            "price": 21.65,
+            "change": 0.95,
+            "pct": 4.59
+          },
+          {
+            "code": "2006",
+            "name": "東和鋼鐵",
+            "net_lots": 241,
+            "foreign_lots": -697,
+            "trust_lots": 874,
+            "dealer_lots": 65,
+            "price": 81.8,
+            "change": -0.2,
+            "pct": -0.24
+          },
+          {
+            "code": "2033",
+            "name": "佳大",
+            "net_lots": 173,
+            "foreign_lots": 173,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 66.5,
+            "change": 0.3,
+            "pct": 0.45
+          },
+          {
+            "code": "3004",
+            "name": "豐達科",
+            "net_lots": 117,
+            "foreign_lots": 88,
+            "trust_lots": 0,
+            "dealer_lots": 29,
+            "price": 130.0,
+            "change": 5.5,
+            "pct": 4.42
+          },
+          {
+            "code": "2015",
+            "name": "豐興",
+            "net_lots": 71,
+            "foreign_lots": 56,
+            "trust_lots": 0,
+            "dealer_lots": 15,
+            "price": 61.6,
+            "change": -1.7,
+            "pct": -2.69
+          }
+        ],
+        "topSell": [
+          {
+            "code": "2002",
+            "name": "中鋼",
+            "net_lots": -20035,
+            "foreign_lots": -19389,
+            "trust_lots": -49,
+            "dealer_lots": -597,
+            "price": 18.45,
+            "change": 1.2,
+            "pct": 6.96
+          },
+          {
+            "code": "2027",
+            "name": "大成鋼",
+            "net_lots": -686,
+            "foreign_lots": 690,
+            "trust_lots": -1096,
+            "dealer_lots": -279,
+            "price": 45.0,
+            "change": 1.05,
+            "pct": 2.39
+          },
+          {
+            "code": "2030",
+            "name": "彰源",
+            "net_lots": -415,
+            "foreign_lots": -416,
+            "trust_lots": 0,
+            "dealer_lots": 1,
+            "price": 23.0,
+            "change": 2.05,
+            "pct": 9.79
+          },
+          {
+            "code": "9958",
+            "name": "世紀鋼",
+            "net_lots": -341,
+            "foreign_lots": -313,
+            "trust_lots": 0,
+            "dealer_lots": -28,
+            "price": 54.1,
+            "change": 0.9,
+            "pct": 1.69
+          },
+          {
+            "code": "2014",
+            "name": "中鴻",
+            "net_lots": -226,
+            "foreign_lots": -226,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 13.3,
+            "change": 0.2,
+            "pct": 1.53
+          }
+        ]
+      },
+      "汽車": {
+        "topBuy": [
+          {
+            "code": "1563",
+            "name": "巧新",
+            "net_lots": 324,
+            "foreign_lots": 322,
+            "trust_lots": 0,
+            "dealer_lots": 2,
+            "price": 50.9,
+            "change": 2.0,
+            "pct": 4.09
+          },
+          {
+            "code": "2254",
+            "name": "巨鎧精密-創",
+            "net_lots": 293,
+            "foreign_lots": 296,
+            "trust_lots": 0,
+            "dealer_lots": -3,
+            "price": 111.5,
+            "change": 0.5,
+            "pct": 0.45
+          },
+          {
+            "code": "1319",
+            "name": "東陽",
+            "net_lots": 122,
+            "foreign_lots": -280,
+            "trust_lots": 402,
+            "dealer_lots": 0,
+            "price": 67.0,
+            "change": -0.2,
+            "pct": -0.3
+          },
+          {
+            "code": "4551",
+            "name": "智伸科",
+            "net_lots": 102,
+            "foreign_lots": 91,
+            "trust_lots": 0,
+            "dealer_lots": 11,
+            "price": 129.0,
+            "change": 7.0,
+            "pct": 5.74
+          },
+          {
+            "code": "1587",
+            "name": "吉茂",
+            "net_lots": 61,
+            "foreign_lots": 61,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 16.35,
+            "change": 0.15,
+            "pct": 0.93
+          }
+        ],
+        "topSell": [
+          {
+            "code": "2206",
+            "name": "三陽工業",
+            "net_lots": -498,
+            "foreign_lots": -498,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 62.1,
+            "change": -0.8,
+            "pct": -1.27
+          },
+          {
+            "code": "3717",
+            "name": "聯嘉投控",
+            "net_lots": -354,
+            "foreign_lots": -298,
+            "trust_lots": 0,
+            "dealer_lots": -56,
+            "price": 19.8,
+            "change": 0.95,
+            "pct": 5.04
+          },
+          {
+            "code": "2207",
+            "name": "和泰車",
+            "net_lots": -318,
+            "foreign_lots": -373,
+            "trust_lots": 74,
+            "dealer_lots": -19,
+            "price": 562.0,
+            "change": 29.0,
+            "pct": 5.44
+          },
+          {
+            "code": "1536",
+            "name": "和大",
+            "net_lots": -291,
+            "foreign_lots": -287,
+            "trust_lots": 0,
+            "dealer_lots": -4,
+            "price": 34.95,
+            "change": 3.15,
+            "pct": 9.91
+          },
+          {
+            "code": "2204",
+            "name": "中華",
+            "net_lots": -200,
+            "foreign_lots": -185,
+            "trust_lots": -11,
+            "dealer_lots": -4,
+            "price": 49.35,
+            "change": -0.1,
+            "pct": -0.2
+          }
+        ]
+      },
+      "運動休閒": {
+        "topBuy": [
+          {
+            "code": "6670",
+            "name": "復盛應用",
+            "net_lots": 189,
+            "foreign_lots": -64,
+            "trust_lots": 250,
+            "dealer_lots": 2,
+            "price": 267.5,
+            "change": 0.5,
+            "pct": 0.19
+          },
+          {
+            "code": "6890",
+            "name": "來億-KY",
+            "net_lots": 41,
+            "foreign_lots": 41,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 142.0,
+            "change": 1.0,
+            "pct": 0.71
+          },
+          {
+            "code": "4536",
+            "name": "拓凱",
+            "net_lots": 31,
+            "foreign_lots": 22,
+            "trust_lots": 0,
+            "dealer_lots": 9,
+            "price": 130.0,
+            "change": -1.5,
+            "pct": -1.14
+          },
+          {
+            "code": "9802",
+            "name": "鈺齊-KY",
+            "net_lots": 21,
+            "foreign_lots": 21,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 54.5,
+            "change": 1.7,
+            "pct": 3.22
+          },
+          {
+            "code": "1736",
+            "name": "喬山",
+            "net_lots": 20,
+            "foreign_lots": 20,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 103.0,
+            "change": -1.5,
+            "pct": -1.44
+          }
+        ],
+        "topSell": [
+          {
+            "code": "9904",
+            "name": "寶成",
+            "net_lots": -1647,
+            "foreign_lots": -1484,
+            "trust_lots": -108,
+            "dealer_lots": -55,
+            "price": 25.1,
+            "change": 0.0,
+            "pct": 0.0
+          },
+          {
+            "code": "9914",
+            "name": "美利達",
+            "net_lots": -381,
+            "foreign_lots": -378,
+            "trust_lots": 0,
+            "dealer_lots": -3,
+            "price": 56.9,
+            "change": 0.0,
+            "pct": 0.0
+          },
+          {
+            "code": "9910",
+            "name": "豐泰",
+            "net_lots": -218,
+            "foreign_lots": -2417,
+            "trust_lots": 2192,
+            "dealer_lots": 8,
+            "price": 54.7,
+            "change": -0.7,
+            "pct": -1.26
+          },
+          {
+            "code": "9921",
+            "name": "巨大",
+            "net_lots": -78,
+            "foreign_lots": -86,
+            "trust_lots": 0,
+            "dealer_lots": 8,
+            "price": 77.5,
+            "change": 0.4,
+            "pct": 0.52
+          },
+          {
+            "code": "1598",
+            "name": "岱宇",
+            "net_lots": -62,
+            "foreign_lots": -63,
+            "trust_lots": 0,
+            "dealer_lots": 1,
+            "price": 19.8,
+            "change": 0.1,
+            "pct": 0.51
+          }
+        ]
+      },
+      "觀光餐旅": {
+        "topBuy": [
+          {
+            "code": "2723",
+            "name": "美食-KY",
+            "net_lots": 80,
+            "foreign_lots": 81,
+            "trust_lots": 0,
+            "dealer_lots": -1,
+            "price": 64.3,
+            "change": 0.4,
+            "pct": 0.63
+          },
+          {
+            "code": "2727",
+            "name": "王品",
+            "net_lots": 70,
+            "foreign_lots": 74,
+            "trust_lots": 0,
+            "dealer_lots": -4,
+            "price": 228.0,
+            "change": -1.5,
+            "pct": -0.65
+          },
+          {
+            "code": "2707",
+            "name": "晶華",
+            "net_lots": 13,
+            "foreign_lots": 14,
+            "trust_lots": 0,
+            "dealer_lots": -1,
+            "price": 166.0,
+            "change": -1.5,
+            "pct": -0.9
+          },
+          {
+            "code": "2701",
+            "name": "萬企",
+            "net_lots": 9,
+            "foreign_lots": 9,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 10.05,
+            "change": 0.0,
+            "pct": 0.0
+          },
+          {
+            "code": "8940",
+            "name": "新天地",
+            "net_lots": 3,
+            "foreign_lots": 3,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 13.55,
+            "change": 0.4,
+            "pct": 3.04
+          }
+        ],
+        "topSell": [
+          {
+            "code": "2706",
+            "name": "第一店",
+            "net_lots": -78,
+            "foreign_lots": -80,
+            "trust_lots": 0,
+            "dealer_lots": 2,
+            "price": 11.75,
+            "change": 0.0,
+            "pct": 0.0
+          },
+          {
+            "code": "2731",
+            "name": "雄獅",
+            "net_lots": -55,
+            "foreign_lots": -55,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 130.0,
+            "change": 2.0,
+            "pct": 1.56
+          },
+          {
+            "code": "2748",
+            "name": "雲品",
+            "net_lots": -38,
+            "foreign_lots": -38,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 32.25,
+            "change": -0.5,
+            "pct": -1.53
+          },
+          {
+            "code": "5706",
+            "name": "鳳凰",
+            "net_lots": -31,
+            "foreign_lots": -31,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 39.2,
+            "change": -0.15,
+            "pct": -0.38
+          },
+          {
+            "code": "2704",
+            "name": "國賓",
+            "net_lots": -30,
+            "foreign_lots": -30,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 41.0,
+            "change": 0.15,
+            "pct": 0.37
+          }
+        ]
+      },
+      "造紙": {
+        "topBuy": [
+          {
+            "code": "1906",
+            "name": "寶隆",
+            "net_lots": 12,
+            "foreign_lots": 11,
+            "trust_lots": 0,
+            "dealer_lots": 1,
+            "price": 9.26,
+            "change": -0.11,
+            "pct": -1.17
+          }
+        ],
+        "topSell": [
+          {
+            "code": "1909",
+            "name": "榮成",
+            "net_lots": -1252,
+            "foreign_lots": -1223,
+            "trust_lots": 0,
+            "dealer_lots": -29,
+            "price": 8.22,
+            "change": 0.0,
+            "pct": 0.0
+          },
+          {
+            "code": "1905",
+            "name": "華紙",
+            "net_lots": -382,
+            "foreign_lots": -382,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 10.15,
+            "change": 0.05,
+            "pct": 0.5
+          },
+          {
+            "code": "1904",
+            "name": "正隆",
+            "net_lots": -367,
+            "foreign_lots": -359,
+            "trust_lots": 0,
+            "dealer_lots": -8,
+            "price": 20.05,
+            "change": 0.1,
+            "pct": 0.5
+          },
+          {
+            "code": "1907",
+            "name": "永豐餘",
+            "net_lots": -302,
+            "foreign_lots": -288,
+            "trust_lots": 0,
+            "dealer_lots": -14,
+            "price": 24.95,
+            "change": -0.65,
+            "pct": -2.54
+          },
+          {
+            "code": "6790",
+            "name": "永豐實",
+            "net_lots": -36,
+            "foreign_lots": -36,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 35.7,
+            "change": -0.2,
+            "pct": -0.56
+          }
+        ]
+      },
+      "居家生活": {
+        "topBuy": [
+          {
+            "code": "8464",
+            "name": "億豐",
+            "net_lots": 3,
+            "foreign_lots": -156,
+            "trust_lots": 149,
+            "dealer_lots": 10,
+            "price": 358.5,
+            "change": 5.5,
+            "pct": 1.56
+          },
+          {
+            "code": "6807",
+            "name": "峰源-KY",
+            "net_lots": 1,
+            "foreign_lots": 1,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 34.3,
+            "change": -0.25,
+            "pct": -0.72
+          },
+          {
+            "code": "6671",
+            "name": "三能-KY",
+            "net_lots": 0,
+            "foreign_lots": 0,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 23.0,
+            "change": 0.1,
+            "pct": 0.44
+          }
+        ],
+        "topSell": [
+          {
+            "code": "9934",
+            "name": "成霖",
+            "net_lots": -176,
+            "foreign_lots": -176,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 8.85,
+            "change": -0.03,
+            "pct": -0.34
+          },
+          {
+            "code": "9911",
+            "name": "櫻花",
+            "net_lots": -113,
+            "foreign_lots": -101,
+            "trust_lots": 0,
+            "dealer_lots": -12,
+            "price": 76.0,
+            "change": 0.6,
+            "pct": 0.8
+          },
+          {
+            "code": "2062",
+            "name": "橋椿",
+            "net_lots": -57,
+            "foreign_lots": -56,
+            "trust_lots": 0,
+            "dealer_lots": -1,
+            "price": 15.6,
+            "change": -0.15,
+            "pct": -0.95
+          },
+          {
+            "code": "9935",
+            "name": "慶豐富",
+            "net_lots": -53,
+            "foreign_lots": -50,
+            "trust_lots": -4,
+            "dealer_lots": 1,
+            "price": 20.15,
+            "change": -0.2,
+            "pct": -0.98
+          },
+          {
+            "code": "9924",
+            "name": "福興",
+            "net_lots": -17,
+            "foreign_lots": -20,
+            "trust_lots": 0,
+            "dealer_lots": 3,
+            "price": 36.7,
+            "change": -0.3,
+            "pct": -0.81
+          }
+        ]
+      },
+      "水泥": {
+        "topBuy": [],
+        "topSell": [
+          {
+            "code": "1101",
+            "name": "台泥",
+            "net_lots": -4331,
+            "foreign_lots": -4361,
+            "trust_lots": -30,
+            "dealer_lots": 60,
+            "price": 25.55,
+            "change": 0.5,
+            "pct": 2.0
+          },
+          {
+            "code": "1102",
+            "name": "亞泥",
+            "net_lots": -2019,
+            "foreign_lots": -1772,
+            "trust_lots": -251,
+            "dealer_lots": 4,
+            "price": 32.8,
+            "change": -0.4,
+            "pct": -1.2
+          },
+          {
+            "code": "1103",
+            "name": "嘉泥",
+            "net_lots": -508,
+            "foreign_lots": -510,
+            "trust_lots": 0,
+            "dealer_lots": 2,
+            "price": 12.4,
+            "change": 0.0,
+            "pct": 0.0
+          },
+          {
+            "code": "1104",
+            "name": "環泥",
+            "net_lots": -293,
+            "foreign_lots": -279,
+            "trust_lots": 0,
+            "dealer_lots": -14,
+            "price": 25.25,
+            "change": 0.0,
+            "pct": 0.0
+          },
+          {
+            "code": "1108",
+            "name": "幸福",
+            "net_lots": -83,
+            "foreign_lots": -83,
+            "trust_lots": 0,
+            "dealer_lots": 0,
+            "price": 10.3,
+            "change": 0.1,
+            "pct": 0.98
+          }
+        ]
+      }
+    }
   },
   "institutional_flow": {
-    "date": "20261130",
-    "foreign": 342.55,
-    "trust": 124.37,
-    "dealer": 69.93,
-    "total": 536.85
+    "date": "20261201",
+    "foreign": 16.98,
+    "trust": 238.33,
+    "dealer": 2.0,
+    "total": 257.31
   },
   "channels": [
     {
-      "videoId": "YykbXSl_7A0",
-      "videoTitle": "2026/11/30(一)台韓國家隊大護盤 誰能擋外資?恐慌退潮!低點已浮現?【早晨財經速解讀】",
-      "publishedAt": "2026-11-30T01:03:55+00:00",
-      "date": "2026-11-30",
-      "videoUrl": "https://www.youtube.com/watch?v=YykbXSl_7A0",
+      "videoId": "acf1fFhWSkQ",
+      "videoTitle": "2026/12/1(二)美股止跌了!12月能解套嗎?老黃闖國會 AI能翻身?【早晨財經速解讀】",
+      "publishedAt": "2026-12-01T01:05:17+00:00",
+      "date": "2026-12-01",
+      "videoUrl": "https://www.youtube.com/watch?v=acf1fFhWSkQ",
       "name": "游庭皓的財經皓角",
       "avatar": "游",
       "market": "us",
       "analysisStatus": "pending",
       "stance": "neutral",
       "stanceText": "待分析",
-      "summary": "標題線索：市場觀察。尚未完成逐字稿分析，不代表講者的多空建議。",
+      "summary": "標題線索：AI 基建與投資需求。尚未完成逐字稿分析，不代表講者的多空建議。",
       "summaryType": "title_only",
       "analysisProvider": null,
       "transcriptLanguage": null,
-      "titleTopics": [],
+      "titleTopics": [
+        "AI 基建與投資需求"
+      ],
       "keyPoints": [],
       "mentionedStocks": [],
       "riskWarnings": [],
-      "loadedAt": "2026-11-30T03:06:45.726031+00:00"
+      "loadedAt": "2026-12-01T10:21:08.658496+00:00"
     },
     {
       "videoId": "Y2da-k-m_Y4",
@@ -2196,11 +6072,11 @@
         "metrics": [
           {
             "label": "TAIEX",
-            "value": "39,308.08"
+            "value": "41,540.04"
           },
           {
             "label": "漲跌幅",
-            "value": "+0.40%"
+            "value": "+1.02%"
           },
           {
             "label": "有效技術指標",
@@ -2220,11 +6096,11 @@
         ],
         "scope": "台美股資料快照",
         "horizon": "資料快照；非預測",
-        "asOf": "2026-12-01T07:08:42.431683+08:00",
+        "asOf": "2026-12-01T18:21:19.725033+08:00",
         "comment": "",
         "recommendation": "",
         "rationale": "",
-        "observation": "加權指數位於 20 日均線下方 3.80%，RSI(14) 為 43.9，短線動能位於中間區間。這是技術面快照；尚無 EPS、毛利率與營收成長資料，因此無法確認基本面估值。",
+        "observation": "加權指數位於 20 日均線上方 2.36%，RSI(14) 為 42.8，短線動能位於中間區間。這是技術面快照；尚無 EPS、毛利率與營收成長資料，因此無法確認基本面估值。",
         "watchpoints": "觀察能否站回並守住 20 日均線，以及成交量是否同步增加；RSI 偏低本身不代表趨勢已反轉。"
       },
       "expert": {
@@ -2248,8 +6124,8 @@
         "dataSummary": "已載入官方頻道節目；標題線索與逐字稿分析分開標示，影片日期以發布時間為準。",
         "sources": [
           {
-            "title": "游庭皓的財經皓角 · 2026/11/30(一)台韓國家隊大護盤 誰能擋外資?恐慌退潮!低點已浮現?【早晨財經速解讀】",
-            "url": "https://www.youtube.com/watch?v=YykbXSl_7A0"
+            "title": "游庭皓的財經皓角 · 2026/12/1(二)美股止跌了!12月能解套嗎?老黃闖國會 AI能翻身?【早晨財經速解讀】",
+            "url": "https://www.youtube.com/watch?v=acf1fFhWSkQ"
           },
           {
             "title": "財女珍妮 · 2026/11/26(四)  落底訊號出現了嗎？",
@@ -2258,32 +6134,34 @@
         ],
         "scope": "專家節目來源與觀點",
         "horizon": "資料快照；非預測",
-        "asOf": "2026-11-30T03:06:45.726031+00:00",
+        "asOf": "2026-12-01T10:21:08.658496+00:00",
         "comment": "",
         "recommendation": "",
         "rationale": "",
         "episodes": [
           {
-            "videoId": "YykbXSl_7A0",
-            "videoTitle": "2026/11/30(一)台韓國家隊大護盤 誰能擋外資?恐慌退潮!低點已浮現?【早晨財經速解讀】",
-            "publishedAt": "2026-11-30T01:03:55+00:00",
-            "date": "2026-11-30",
-            "videoUrl": "https://www.youtube.com/watch?v=YykbXSl_7A0",
+            "videoId": "acf1fFhWSkQ",
+            "videoTitle": "2026/12/1(二)美股止跌了!12月能解套嗎?老黃闖國會 AI能翻身?【早晨財經速解讀】",
+            "publishedAt": "2026-12-01T01:05:17+00:00",
+            "date": "2026-12-01",
+            "videoUrl": "https://www.youtube.com/watch?v=acf1fFhWSkQ",
             "name": "游庭皓的財經皓角",
             "avatar": "游",
             "market": "us",
             "analysisStatus": "pending",
             "stance": "neutral",
             "stanceText": "待分析",
-            "summary": "標題線索：市場觀察。尚未完成逐字稿分析，不代表講者的多空建議。",
+            "summary": "標題線索：AI 基建與投資需求。尚未完成逐字稿分析，不代表講者的多空建議。",
             "summaryType": "title_only",
             "analysisProvider": null,
             "transcriptLanguage": null,
-            "titleTopics": [],
+            "titleTopics": [
+              "AI 基建與投資需求"
+            ],
             "keyPoints": [],
             "mentionedStocks": [],
             "riskWarnings": [],
-            "loadedAt": "2026-11-30T03:06:45.726031+00:00"
+            "loadedAt": "2026-12-01T10:21:08.658496+00:00"
           },
           {
             "videoId": "Y2da-k-m_Y4",
@@ -2308,7 +6186,7 @@
             "loadedAt": "2026-11-26T03:55:05.497178+00:00"
           }
         ],
-        "observation": "已載入：游庭皓的財經皓角（2026-11-30）、財女珍妮（2026-11-26）。其中 0 則已完成逐字稿分析；其餘僅整理節目標題主題，不推定講者立場。",
+        "observation": "已載入：游庭皓的財經皓角（2026-12-01）、財女珍妮（2026-11-26）。其中 0 則已完成逐字稿分析；其餘僅整理節目標題主題，不推定講者立場。",
         "watchpoints": "對照原始節目脈絡，追蹤資料中心政策、建設時程與實際訂單；講者觀點不等於本系統的交易訊號。"
       },
       "sentiment": {
@@ -2318,7 +6196,7 @@
         "metrics": [
           {
             "label": "VIX（市場指標）",
-            "value": "21.96"
+            "value": "21.14"
           },
           {
             "label": "新聞／社群來源",
@@ -2328,36 +6206,36 @@
         "dataSummary": "以 VIX 與近期新聞標題作觀察；尚未接通社群資料與逐篇情緒模型。",
         "sources": [
           {
-            "title": "Opinion | Iran’s Currency Hits the Skids",
-            "url": "https://www.wsj.com/opinion/iran-rial-currency-falls-3-million-be8529fa?mod=rss_markets_main"
+            "title": "Stock Futures Hold on to Gains as Nvidia CEO Readies for Congress",
+            "url": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?mod=rss_markets_main"
           },
           {
-            "title": "Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped",
-            "url": "https://www.wsj.com/tech/ai/anthropic-research-suggests-quantum-proof-encryption-standards-are-less-robust-than-hoped-98dd3fd4?mod=rss_markets_main"
+            "title": "Euro Could Stage Gradual Recovery Next Year",
+            "url": "https://www.wsj.com/finance/currencies/asian-currencies-broadly-weaker-ahead-of-u-s-data-c718fdc8?mod=rss_markets_main"
           },
           {
-            "title": "Opinion | An Affordable Housing Credit Warning",
-            "url": "https://www.wsj.com/opinion/an-affordable-housing-debt-warning-united-fidelity-bank-failure-b762ed0a?mod=rss_markets_main"
+            "title": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate-Hike Expectations",
+            "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93?mod=rss_markets_main"
           },
           {
-            "title": "WSJ Dollar Index Rises 2.01% This Month to 99.03",
-            "url": "https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main"
+            "title": "Gold Futures Edge Higher Ahead of U.S. Jobs Data",
+            "url": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a?mod=rss_markets_main"
           },
           {
-            "title": "Tech, Media & Telecom Roundup: Market Talk",
-            "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-19f6bd7e?mod=rss_markets_main"
+            "title": "European Stock Indexes Higher as Industrials, Banks Gain",
+            "url": "https://www.wsj.com/finance/stocks/nikkei-rises-0-1-led-by-tech-stocks-e4e46cac?mod=rss_markets_main"
           },
           {
-            "title": "Financial Services Roundup: Market Talk",
-            "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-801854e9?mod=rss_markets_main"
+            "title": "Stock Market Today: Stock Futures Edge Up as Markets Continue to Stabilize",
+            "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main"
           },
           {
-            "title": "Anthropic’s AI Finds Crack in Quantum-Proof Encryption Standards",
-            "url": "https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e?mod=rss_markets_main"
+            "title": "Gilt Yields Climb Due to Expectations of BOE Interest Rate Rises",
+            "url": "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main"
           },
           {
-            "title": "Basic Materials Roundup: Market Talk",
-            "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-2095c935?mod=rss_markets_main"
+            "title": "Oil Prices Rise as Middle East Supply Disruption Concerns Persist",
+            "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e78?mod=rss_markets_main"
           },
           {
             "title": "Yahoo Finance · VIX",
@@ -2366,11 +6244,11 @@
         ],
         "scope": "美股波動與市場新聞",
         "horizon": "資料快照；非預測",
-        "asOf": "2026-11-30T23:08:23.336077+00:00",
+        "asOf": "2026-12-01T10:21:11.863828+00:00",
         "comment": "",
         "recommendation": "",
         "rationale": "",
-        "observation": "VIX 為 21.96，較前一交易日 -7.77%，依本頁規則屬於波動預期升高（20 以下／20–30／30 以上）。目前有 8 則近期市場新聞標題；尚未進行逐篇情緒評分。VIX 只反映波動預期，不能直接推導股市漲跌。",
+        "observation": "VIX 為 21.14，較前一交易日 -3.73%，依本頁規則屬於波動預期升高（20 以下／20–30／30 以上）。目前有 8 則近期市場新聞標題；尚未進行逐篇情緒評分。VIX 只反映波動預期，不能直接推導股市漲跌。",
         "watchpoints": "比較 VIX 是否持續上升、主要指數是否同步轉弱；選舉相關新聞需區分盤前、盤中與收盤，避免把短暫波動當成全天結論。"
       }
     },
@@ -2392,7 +6270,7 @@
       "sources": [],
       "scope": "跨來源整合",
       "horizon": "資料快照；非預測",
-      "asOf": "2026-12-01T07:08:42.431683+08:00",
+      "asOf": "2026-12-01T18:21:19.725033+08:00",
       "comment": "",
       "recommendation": "",
       "rationale": "",
