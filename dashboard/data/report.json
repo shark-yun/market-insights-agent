@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T19:41:26.449363+08:00",
-  "date": "2026-12-12",
+  "generatedAt": "2026-12-13T09:49:54.930763+08:00",
+  "date": "2026-12-13",
   "indices": {
     "TWII": {
       "volumeUnit": "shares",
@@ -1819,6 +1819,24 @@
     ],
     "news": [
       {
+        "title": "AI Fears Push Bitcoin’s Rebels Into an Unlikely Alliance With Wall Street",
+        "url": "https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947?mod=rss_markets_main",
+        "source": "The Wall Street Journal",
+        "publishedAt": "2026-12-13T01:00:00+00:00"
+      },
+      {
+        "title": "Value Stocks Are Outperforming High-Growth Firms by Widest Margin Since 2000",
+        "url": "https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e?mod=rss_markets_main",
+        "source": "The Wall Street Journal",
+        "publishedAt": "2026-12-13T00:00:00+00:00"
+      },
+      {
+        "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
+        "url": "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors?mod=rss_markets_main",
+        "source": "The Wall Street Journal",
+        "publishedAt": "2026-12-12T20:17:00+00:00"
+      },
+      {
         "title": "The WSJ Dollar Index Rises 0.46% This Week to 99.96",
         "url": "https://www.wsj.com/finance/currencies/japan-might-tap-fed-facility-to-defend-yen-e9c942d6?mod=rss_markets_main",
         "source": "The Wall Street Journal",
@@ -1847,27 +1865,9 @@
         "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-60fff3c9?mod=rss_markets_main",
         "source": "The Wall Street Journal",
         "publishedAt": "2026-12-11T21:53:00+00:00"
-      },
-      {
-        "title": "Energy & Utilities Roundup: Market Talk",
-        "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-802a1ad7?mod=rss_markets_main",
-        "source": "The Wall Street Journal",
-        "publishedAt": "2026-12-11T21:53:00+00:00"
-      },
-      {
-        "title": "Treasury Yields Bounce Back Up as Stocks Recover",
-        "url": "https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a?mod=rss_markets_main",
-        "source": "The Wall Street Journal",
-        "publishedAt": "2026-12-11T21:40:00+00:00"
-      },
-      {
-        "title": "Stocks Stabilize After Big Drop",
-        "url": "https://www.wsj.com/finance/stocks/stocks-stabilize-after-big-drop-3bda7056?mod=rss_markets_main",
-        "source": "The Wall Street Journal",
-        "publishedAt": "2026-12-11T21:37:00+00:00"
       }
     ],
-    "fetchedAt": "2026-12-12T11:41:22.145435+00:00",
+    "fetchedAt": "2026-12-13T01:49:45.265061+00:00",
     "newsSourceUrl": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
   },
   "technicals": [
@@ -5899,9 +5899,9 @@
   "strategy": {
     "agents": {
       "fundamental": {
-        "status": "pending",
-        "reason": "model_unavailable",
-        "score": null,
+        "status": "partial",
+        "reason": "partial_sources",
+        "score": 35,
         "metrics": [
           {
             "label": "TAIEX",
@@ -5929,10 +5929,10 @@
         ],
         "scope": "台美股資料快照",
         "horizon": "資料快照；非預測",
-        "asOf": "2026-12-12T19:41:26.449363+08:00",
-        "comment": "",
-        "recommendation": "",
-        "rationale": "",
+        "asOf": "2026-12-13T09:49:54.930763+08:00",
+        "comment": "資料截至 2026-12-13T09:49:54+08:00（行情資料日期為 2026-12-11）。目前嚴重缺失核心基本面數據，包括各標的之 EPS、本益比、營收成長率、毛利率及財報細節，無法進行實質基本面估值分析。台股方面，加權指數單日重挫 5.31%，且三大法人於 2026-12-11 合計賣超達 707.54 億元（外資賣超 501.88 億元），資金面呈現顯著流出；美股方面，指數漲跌互見（S&P 500 上漲 0.28%、NASDAQ 上漲 1.09%、道瓊下跌 0.31%），但缺乏美股個別企業的基本面財務數據支撐。",
+        "recommendation": "後續觀察台股上市櫃公司最新營收公告與季報獲利數據是否接入；追蹤三大法人資金是否持續呈現淨流出；美股方面則需持續追蹤企業獲利預期與後續財報表現。",
+        "rationale": "台股受法人大額提款與指數大幅修正影響，短期偏弱；美股雖有微幅反彈但同樣缺乏基本面估值數據支撐，整體給予偏保守的方向評分。",
         "observation": "加權指數位於 20 日均線下方 6.62%，RSI(14) 為 50.0，短線動能位於中間區間。這是技術面快照；尚無 EPS、毛利率與營收成長資料，因此無法確認基本面估值。",
         "watchpoints": "觀察能否站回並守住 20 日均線，以及成交量是否同步增加；RSI 偏低本身不代表趨勢已反轉。"
       },
@@ -6025,9 +6025,9 @@
         "watchpoints": "對照原始節目脈絡，追蹤資料中心政策、建設時程與實際訂單；講者觀點不等於本系統的交易訊號。"
       },
       "sentiment": {
-        "status": "pending",
-        "reason": "model_unavailable",
-        "score": null,
+        "status": "partial",
+        "reason": "partial_sources",
+        "score": 42,
         "metrics": [
           {
             "label": "VIX（市場指標）",
@@ -6040,6 +6040,18 @@
         ],
         "dataSummary": "以 VIX 與近期新聞標題作觀察；尚未接通社群資料與逐篇情緒模型。",
         "sources": [
+          {
+            "title": "AI Fears Push Bitcoin’s Rebels Into an Unlikely Alliance With Wall Street",
+            "url": "https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947?mod=rss_markets_main"
+          },
+          {
+            "title": "Value Stocks Are Outperforming High-Growth Firms by Widest Margin Since 2000",
+            "url": "https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e?mod=rss_markets_main"
+          },
+          {
+            "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
+            "url": "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors?mod=rss_markets_main"
+          },
           {
             "title": "The WSJ Dollar Index Rises 0.46% This Week to 99.96",
             "url": "https://www.wsj.com/finance/currencies/japan-might-tap-fed-facility-to-defend-yen-e9c942d6?mod=rss_markets_main"
@@ -6061,28 +6073,16 @@
             "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-60fff3c9?mod=rss_markets_main"
           },
           {
-            "title": "Energy & Utilities Roundup: Market Talk",
-            "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-802a1ad7?mod=rss_markets_main"
-          },
-          {
-            "title": "Treasury Yields Bounce Back Up as Stocks Recover",
-            "url": "https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a?mod=rss_markets_main"
-          },
-          {
-            "title": "Stocks Stabilize After Big Drop",
-            "url": "https://www.wsj.com/finance/stocks/stocks-stabilize-after-big-drop-3bda7056?mod=rss_markets_main"
-          },
-          {
             "title": "Yahoo Finance · VIX",
             "url": "https://finance.yahoo.com/quote/%5EVIX/"
           }
         ],
         "scope": "美股波動與市場新聞",
         "horizon": "資料快照；非預測",
-        "asOf": "2026-12-12T11:41:22.145435+00:00",
-        "comment": "",
-        "recommendation": "",
-        "rationale": "",
+        "asOf": "2026-12-13T01:49:45.265061+00:00",
+        "comment": "資料截至 2026-12-13T01:49:45+00:00（VIX 指標日期為 2026-12-11）。評語指出目前缺失社群媒體即時輿情數據及逐篇新聞的情緒量化模型評分。市場指標方面，美股 VIX 波動率指數為 23.25，雖單日回落 11.36%，但仍處於 20 至 30 之間的波動預期升高區間；新聞面方面，美股新聞顯示週線下滑、價值股與成長股分歧擴大，整體市場情緒偏向謹慎與震盪。",
+        "recommendation": "後續觀察 VIX 能否有效降至 20 以下常態區間；觀察新聞輿情對科技巨頭與整體經濟展望的變化；台股部分則需持續觀察融資融券變化與市場追價意願。",
+        "rationale": "VIX 位於 23.25 反映美股市場波動預期偏高，新聞情緒偏向謹慎震盪；台股大跌亦可能壓抑散戶與市場信心，整體情緒面偏向中性偏弱。",
         "observation": "VIX 為 23.25，較前一交易日 -11.36%，依本頁規則屬於波動預期升高（20 以下／20–30／30 以上）。目前有 8 則近期市場新聞標題；尚未進行逐篇情緒評分。VIX 只反映波動預期，不能直接推導股市漲跌。",
         "watchpoints": "比較 VIX 是否持續上升、主要指數是否同步轉弱；選舉相關新聞需區分盤前、盤中與收盤，避免把短暫波動當成全天結論。"
       }
@@ -6098,14 +6098,14 @@
         },
         {
           "label": "已有 AI 評語",
-          "value": "0 / 3"
+          "value": "2 / 3"
         }
       ],
       "dataSummary": "先保留各角色的資料與缺口；不以缺失資料當成中性分數，也不直接平均不同期間的觀點。",
       "sources": [],
       "scope": "跨來源整合",
       "horizon": "資料快照；非預測",
-      "asOf": "2026-12-12T19:41:26.449363+08:00",
+      "asOf": "2026-12-13T09:49:54.930763+08:00",
       "comment": "",
       "recommendation": "",
       "rationale": "",
