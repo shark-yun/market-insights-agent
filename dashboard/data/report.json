@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T09:49:54.930763+08:00",
+  "generatedAt": "2026-12-13T17:25:00.596749+08:00",
   "date": "2026-12-13",
   "indices": {
     "TWII": {
@@ -1819,6 +1819,12 @@
     ],
     "news": [
       {
+        "title": "Wall Street Crusader Carl Icahn Is Fighting to Save His Crumbling Empire",
+        "url": "https://www.wsj.com/articles/wall-street-crusader-carl-icahn-is-fighting-to-save-his-crumbling-empire-d545cfa1?mod=rss_markets_main",
+        "source": "The Wall Street Journal",
+        "publishedAt": "2026-12-13T02:00:00+00:00"
+      },
+      {
         "title": "AI Fears Push Bitcoin’s Rebels Into an Unlikely Alliance With Wall Street",
         "url": "https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947?mod=rss_markets_main",
         "source": "The Wall Street Journal",
@@ -1859,15 +1865,9 @@
         "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-ee361b00?mod=rss_markets_main",
         "source": "The Wall Street Journal",
         "publishedAt": "2026-12-11T22:00:00+00:00"
-      },
-      {
-        "title": "Tech, Media & Telecom Roundup: Market Talk",
-        "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-60fff3c9?mod=rss_markets_main",
-        "source": "The Wall Street Journal",
-        "publishedAt": "2026-12-11T21:53:00+00:00"
       }
     ],
-    "fetchedAt": "2026-12-13T01:49:45.265061+00:00",
+    "fetchedAt": "2026-12-13T09:24:56.107666+00:00",
     "newsSourceUrl": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
   },
   "technicals": [
@@ -5901,7 +5901,7 @@
       "fundamental": {
         "status": "partial",
         "reason": "partial_sources",
-        "score": 35,
+        "score": 32,
         "metrics": [
           {
             "label": "TAIEX",
@@ -5929,10 +5929,10 @@
         ],
         "scope": "台美股資料快照",
         "horizon": "資料快照；非預測",
-        "asOf": "2026-12-13T09:49:54.930763+08:00",
-        "comment": "資料截至 2026-12-13T09:49:54+08:00（行情資料日期為 2026-12-11）。目前嚴重缺失核心基本面數據，包括各標的之 EPS、本益比、營收成長率、毛利率及財報細節，無法進行實質基本面估值分析。台股方面，加權指數單日重挫 5.31%，且三大法人於 2026-12-11 合計賣超達 707.54 億元（外資賣超 501.88 億元），資金面呈現顯著流出；美股方面，指數漲跌互見（S&P 500 上漲 0.28%、NASDAQ 上漲 1.09%、道瓊下跌 0.31%），但缺乏美股個別企業的基本面財務數據支撐。",
-        "recommendation": "後續觀察台股上市櫃公司最新營收公告與季報獲利數據是否接入；追蹤三大法人資金是否持續呈現淨流出；美股方面則需持續追蹤企業獲利預期與後續財報表現。",
-        "rationale": "台股受法人大額提款與指數大幅修正影響，短期偏弱；美股雖有微幅反彈但同樣缺乏基本面估值數據支撐，整體給予偏保守的方向評分。",
+        "asOf": "2026-12-13T17:25:00.596749+08:00",
+        "comment": "資料日期截至 2026-12-11（資料快照時間為 2026-12-13）。目前資料嚴重缺失企業獲利能力指標，包括 EPS、毛利率與營收成長率，無法進行實質基本面估值。市場分開描述：【台股市場】2026-12-11 加權指數重挫 5.31% 至 36,814.39 點，跌破 20 日均線 6.62%，三大法人合計賣超 707.54 億元，但在缺乏財務數據下難以判斷估值是否合理；【美股市場】2026-12-11 標普 500 上漲 0.28%、那斯達克上漲 1.09%、道瓊下跌 0.31%，指數表現分歧，同樣缺乏成分股基本面獲利與財報數據支援。",
+        "recommendation": "後續觀察事項：【台股】觀察指數能否縮小與 20 日均線負乖離並止跌，以及未來是否接入營收與財報數據以評估估值支持度；【美股】觀察主要指數在缺乏財報支撐下的橫盤整理表現，並等待後續實際財報揭露。",
+        "rationale": "現有資料僅包含量價與技術均線指標，尚未接入任何基本面財務數據。在台股單日重挫且三大法人同步賣超、美股指數漲跌互見的情形下，因缺乏 EPS 與營收支撐，基本面方向評估偏向保守。",
         "observation": "加權指數位於 20 日均線下方 6.62%，RSI(14) 為 50.0，短線動能位於中間區間。這是技術面快照；尚無 EPS、毛利率與營收成長資料，因此無法確認基本面估值。",
         "watchpoints": "觀察能否站回並守住 20 日均線，以及成交量是否同步增加；RSI 偏低本身不代表趨勢已反轉。"
       },
@@ -6027,7 +6027,7 @@
       "sentiment": {
         "status": "partial",
         "reason": "partial_sources",
-        "score": 42,
+        "score": 40,
         "metrics": [
           {
             "label": "VIX（市場指標）",
@@ -6040,6 +6040,10 @@
         ],
         "dataSummary": "以 VIX 與近期新聞標題作觀察；尚未接通社群資料與逐篇情緒模型。",
         "sources": [
+          {
+            "title": "Wall Street Crusader Carl Icahn Is Fighting to Save His Crumbling Empire",
+            "url": "https://www.wsj.com/articles/wall-street-crusader-carl-icahn-is-fighting-to-save-his-crumbling-empire-d545cfa1?mod=rss_markets_main"
+          },
           {
             "title": "AI Fears Push Bitcoin’s Rebels Into an Unlikely Alliance With Wall Street",
             "url": "https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947?mod=rss_markets_main"
@@ -6069,20 +6073,16 @@
             "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-ee361b00?mod=rss_markets_main"
           },
           {
-            "title": "Tech, Media & Telecom Roundup: Market Talk",
-            "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-60fff3c9?mod=rss_markets_main"
-          },
-          {
             "title": "Yahoo Finance · VIX",
             "url": "https://finance.yahoo.com/quote/%5EVIX/"
           }
         ],
         "scope": "美股波動與市場新聞",
         "horizon": "資料快照；非預測",
-        "asOf": "2026-12-13T01:49:45.265061+00:00",
-        "comment": "資料截至 2026-12-13T01:49:45+00:00（VIX 指標日期為 2026-12-11）。評語指出目前缺失社群媒體即時輿情數據及逐篇新聞的情緒量化模型評分。市場指標方面，美股 VIX 波動率指數為 23.25，雖單日回落 11.36%，但仍處於 20 至 30 之間的波動預期升高區間；新聞面方面，美股新聞顯示週線下滑、價值股與成長股分歧擴大，整體市場情緒偏向謹慎與震盪。",
-        "recommendation": "後續觀察 VIX 能否有效降至 20 以下常態區間；觀察新聞輿情對科技巨頭與整體經濟展望的變化；台股部分則需持續觀察融資融券變化與市場追價意願。",
-        "rationale": "VIX 位於 23.25 反映美股市場波動預期偏高，新聞情緒偏向謹慎震盪；台股大跌亦可能壓抑散戶與市場信心，整體情緒面偏向中性偏弱。",
+        "asOf": "2026-12-13T09:24:56.107666+00:00",
+        "comment": "資料日期截至 2026-12-11，新聞標題日期涵蓋至 2026-12-13（快照時間 2026-12-13）。目前缺失社群討論數據及逐篇新聞的情緒量化評分模型。市場分開描述：【美股市場】VIX 指數為 23.25，雖較前一交易日回落 11.36%，但仍處於 20 至 30 之間的波動偏高區間，且近期新聞標題顯示市場聚焦於指數單週走低、價值股相對高成長股走強等防禦心態；【台股市場】2026-12-11 三大法人同步大幅賣超達 707.54 億元，市場短期避險氛圍顯著提升。",
+        "recommendation": "後續觀察事項：【美股】觀察 VIX 是否能進一步降至 20 以下的安全區間，或向上突破 30 導致市場避險情緒升溫；【台股】觀察三大法人大額賣超動向是否出現減緩或轉向，並注意市場情緒對技術面破線後的承接意願。",
+        "rationale": "美股 VIX 位於 23.25 顯示市場預期波動偏高，新聞主題亦反映資金轉向價值型與防禦端；台股則面臨法人集中提款的籌碼面情緒壓力。在欠缺量化社群與細部新聞情緒分析下，整體市場情緒評分偏低。",
         "observation": "VIX 為 23.25，較前一交易日 -11.36%，依本頁規則屬於波動預期升高（20 以下／20–30／30 以上）。目前有 8 則近期市場新聞標題；尚未進行逐篇情緒評分。VIX 只反映波動預期，不能直接推導股市漲跌。",
         "watchpoints": "比較 VIX 是否持續上升、主要指數是否同步轉弱；選舉相關新聞需區分盤前、盤中與收盤，避免把短暫波動當成全天結論。"
       }
@@ -6105,7 +6105,7 @@
       "sources": [],
       "scope": "跨來源整合",
       "horizon": "資料快照；非預測",
-      "asOf": "2026-12-13T09:49:54.930763+08:00",
+      "asOf": "2026-12-13T17:25:00.596749+08:00",
       "comment": "",
       "recommendation": "",
       "rationale": "",
