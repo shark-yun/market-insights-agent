@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:02:43.231180+08:00",
+  "generatedAt": "2026-12-24T10:11:46.689020+08:00",
   "date": "2026-12-24",
   "indices": {
     "TWII": {
@@ -7,7 +7,6 @@
       "volumeSource": "TWSE FMTQIK",
       "volumeSourceUrl": "https://www.twse.com.tw/zh/trading/historical/fmtqik.html",
       "dateKeys": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
@@ -27,18 +26,19 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-24"
       ],
-      "marketDate": "2026-12-21",
+      "marketDate": "2026-12-24",
       "label": "台灣加權指數",
       "market": "tw",
-      "price": 39520.69,
-      "change": 1083.31,
-      "pct": 2.82,
-      "high": 39621.2,
-      "low": 38759.42,
+      "price": 37954.56,
+      "change": -712.93,
+      "pct": -1.84,
+      "high": 38010.32,
+      "low": 37460.48,
       "sparkline": [
-        36811.89,
         40122.35,
         38195.43,
         39151.81,
@@ -58,10 +58,11 @@
         36866.52,
         38267.23,
         38437.38,
-        39520.69
+        39520.69,
+        38667.49,
+        37954.56
       ],
       "volume_sparkline": [
-        15947613387,
         13198964496,
         17132020810,
         11760283963,
@@ -81,10 +82,11 @@
         14726584662,
         10547114614,
         12910292120,
-        9893014311
+        9893014311,
+        9861485569,
+        null
       ],
       "dates": [
-        "11-23",
         "11-24",
         "11-25",
         "11-26",
@@ -104,24 +106,25 @@
         "12-16",
         "12-17",
         "12-18",
-        "12-21"
+        "12-21",
+        "12-22",
+        "12-24"
       ]
     },
     "GSPC": {
       "symbol": "^GSPC",
       "market": "us",
-      "price": 7333.35,
-      "change": -15.81,
-      "pct": -0.22,
+      "price": 7378.44,
+      "change": 60.37,
+      "pct": 0.82,
       "open": 7316.93,
-      "high": 7347.93,
+      "high": 7380.31,
       "low": 7301.82,
-      "volume": 640221682,
+      "volume": 2125244000,
       "marketDate": "2026-12-23",
       "asOf": "2026-12-23T14:30:00+00:00",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC/",
       "sparkline": [
-        7237.17,
         7201.09,
         7182.78,
         7297.49,
@@ -141,10 +144,10 @@
         7196.6,
         7301.33,
         7349.16,
-        7333.35
+        7318.07,
+        7378.44
       ],
       "dateKeys": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-27",
@@ -164,10 +167,10 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-21",
+        "2026-12-22",
         "2026-12-23"
       ],
       "dates": [
-        "11-23",
         "11-24",
         "11-25",
         "11-27",
@@ -187,6 +190,7 @@
         "12-17",
         "12-18",
         "12-21",
+        "12-22",
         "12-23"
       ],
       "label": "S&P 500"
@@ -194,18 +198,17 @@
     "IXIC": {
       "symbol": "^IXIC",
       "market": "us",
-      "price": 24831.39,
-      "change": -185.89,
-      "pct": -0.74,
+      "price": 25028.96,
+      "change": 282.98,
+      "pct": 1.14,
       "open": 24721.83,
-      "high": 24899.41,
+      "high": 25039.29,
       "low": 24659.3,
-      "volume": 2949962000,
+      "volume": 6637260000,
       "marketDate": "2026-12-23",
       "asOf": "2026-12-23T14:30:00+00:00",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EIXIC/",
       "sparkline": [
-        24089.56,
         23733.54,
         23585.8,
         24129.5,
@@ -225,10 +228,10 @@
         24420.18,
         24888.18,
         25017.28,
-        24831.39
+        24745.98,
+        25028.96
       ],
       "dateKeys": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-27",
@@ -248,10 +251,10 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-21",
+        "2026-12-22",
         "2026-12-23"
       ],
       "dates": [
-        "11-23",
         "11-24",
         "11-25",
         "11-27",
@@ -271,6 +274,7 @@
         "12-17",
         "12-18",
         "12-21",
+        "12-22",
         "12-23"
       ],
       "label": "NASDAQ"
@@ -278,18 +282,17 @@
     "DJI": {
       "symbol": "^DJI",
       "market": "us",
-      "price": 49884.59,
-      "change": 84.76,
-      "pct": 0.17,
+      "price": 50106.46,
+      "change": 325.23,
+      "pct": 0.65,
       "open": 49840.13,
-      "high": 49997.87,
+      "high": 50118.84,
       "low": 49794.08,
-      "volume": 139372629,
+      "volume": 436793872,
       "marketDate": "2026-12-23",
       "asOf": "2026-12-23T14:30:00+00:00",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EDJI/",
       "sparkline": [
-        49595.31,
         50018.7,
         50182.95,
         50774.94,
@@ -309,10 +312,10 @@
         48973.79,
         49574.63,
         49799.83,
-        49884.59
+        49781.23,
+        50106.46
       ],
       "dateKeys": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-27",
@@ -332,10 +335,10 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-21",
+        "2026-12-22",
         "2026-12-23"
       ],
       "dates": [
-        "11-23",
         "11-24",
         "11-25",
         "11-27",
@@ -355,6 +358,7 @@
         "12-17",
         "12-18",
         "12-21",
+        "12-22",
         "12-23"
       ],
       "label": "DOW JONES"
@@ -362,12 +366,12 @@
     "VIX": {
       "symbol": "^VIX",
       "market": "us",
-      "price": 16.38,
-      "change": -0.62,
-      "pct": -3.65,
+      "price": 15.68,
+      "change": -1.67,
+      "pct": -9.63,
       "open": 17.26,
       "high": 17.5,
-      "low": 16.3,
+      "low": 15.68,
       "volume": 0,
       "marketDate": "2026-12-23",
       "asOf": "2026-12-23T08:00:00+00:00",
@@ -394,7 +398,8 @@
         20.38,
         17.39,
         17.0,
-        16.38
+        17.35,
+        15.68
       ],
       "dateKeys": [
         "2026-11-23",
@@ -418,6 +423,7 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-21",
+        "2026-12-22",
         "2026-12-23"
       ],
       "dates": [
@@ -442,6 +448,7 @@
         "12-17",
         "12-18",
         "12-21",
+        "12-22",
         "12-23"
       ],
       "label": "VIX"
@@ -452,18 +459,17 @@
       {
         "symbol": "XLK",
         "market": "us",
-        "price": 164.89,
-        "change": -3.7,
-        "pct": -2.19,
-        "open": 163.88,
-        "high": 165.63,
-        "low": 163.25,
-        "volume": 2679406,
-        "marketDate": "2026-12-23",
-        "asOf": "2026-12-23T14:30:00+00:00",
+        "price": 164.74,
+        "change": -3.85,
+        "pct": -2.28,
+        "open": 164.99,
+        "high": 165.02,
+        "low": 163.16,
+        "volume": 11243500,
+        "marketDate": "2026-12-22",
+        "asOf": "2026-12-22T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/XLK/",
         "sparkline": [
-          162.38,
           157.09,
           155.79,
           160.15,
@@ -483,10 +489,9 @@
           165.48,
           168.27,
           168.59,
-          164.89
+          164.74
         ],
         "dateKeys": [
-          "2026-11-23",
           "2026-11-24",
           "2026-11-25",
           "2026-11-27",
@@ -506,10 +511,9 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-23"
+          "2026-12-22"
         ],
         "dates": [
-          "11-23",
           "11-24",
           "11-25",
           "11-27",
@@ -529,25 +533,24 @@
           "12-17",
           "12-18",
           "12-21",
-          "12-23"
+          "12-22"
         ],
         "name": "Technology"
       },
       {
         "symbol": "XLV",
         "market": "us",
-        "price": 179.68,
-        "change": 1.62,
-        "pct": 0.91,
-        "open": 179.52,
-        "high": 180.11,
-        "low": 178.88,
-        "volume": 3894894,
-        "marketDate": "2026-12-23",
-        "asOf": "2026-12-23T14:30:00+00:00",
+        "price": 178.54,
+        "change": 0.48,
+        "pct": 0.27,
+        "open": 179.98,
+        "high": 180.88,
+        "low": 178.33,
+        "volume": 8744500,
+        "marketDate": "2026-12-22",
+        "asOf": "2026-12-22T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/XLV/",
         "sparkline": [
-          179.42,
           184.72,
           183.68,
           184.2,
@@ -567,10 +570,9 @@
           177.8,
           178.04,
           178.06,
-          179.68
+          178.54
         ],
         "dateKeys": [
-          "2026-11-23",
           "2026-11-24",
           "2026-11-25",
           "2026-11-27",
@@ -590,10 +592,9 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-23"
+          "2026-12-22"
         ],
         "dates": [
-          "11-23",
           "11-24",
           "11-25",
           "11-27",
@@ -613,25 +614,24 @@
           "12-17",
           "12-18",
           "12-21",
-          "12-23"
+          "12-22"
         ],
         "name": "Healthcare"
       },
       {
         "symbol": "XLF",
         "market": "us",
-        "price": 55.42,
-        "change": 0.47,
-        "pct": 0.86,
-        "open": 55.53,
-        "high": 55.56,
-        "low": 55.29,
-        "volume": 7671372,
-        "marketDate": "2026-12-23",
-        "asOf": "2026-12-23T14:30:00+00:00",
+        "price": 55.25,
+        "change": 0.3,
+        "pct": 0.55,
+        "open": 55.22,
+        "high": 55.29,
+        "low": 54.99,
+        "volume": 24958800,
+        "marketDate": "2026-12-22",
+        "asOf": "2026-12-22T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/XLF/",
         "sparkline": [
-          55.65,
           56.11,
           56.51,
           57.16,
@@ -651,10 +651,9 @@
           54.25,
           54.91,
           54.95,
-          55.42
+          55.25
         ],
         "dateKeys": [
-          "2026-11-23",
           "2026-11-24",
           "2026-11-25",
           "2026-11-27",
@@ -674,10 +673,9 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-23"
+          "2026-12-22"
         ],
         "dates": [
-          "11-23",
           "11-24",
           "11-25",
           "11-27",
@@ -697,25 +695,24 @@
           "12-17",
           "12-18",
           "12-21",
-          "12-23"
+          "12-22"
         ],
         "name": "Financials"
       },
       {
         "symbol": "XLE",
         "market": "us",
-        "price": 61.63,
-        "change": 1.08,
-        "pct": 1.78,
-        "open": 60.97,
-        "high": 61.67,
-        "low": 60.89,
-        "volume": 10659732,
-        "marketDate": "2026-12-23",
-        "asOf": "2026-12-23T14:30:00+00:00",
+        "price": 61.45,
+        "change": 0.9,
+        "pct": 1.49,
+        "open": 61.47,
+        "high": 61.77,
+        "low": 61.13,
+        "volume": 33088900,
+        "marketDate": "2026-12-22",
+        "asOf": "2026-12-22T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/XLE/",
         "sparkline": [
-          59.87,
           60.45,
           60.9,
           61.67,
@@ -735,10 +732,9 @@
           58.69,
           60.05,
           60.55,
-          61.63
+          61.45
         ],
         "dateKeys": [
-          "2026-11-23",
           "2026-11-24",
           "2026-11-25",
           "2026-11-27",
@@ -758,10 +754,9 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-23"
+          "2026-12-22"
         ],
         "dates": [
-          "11-23",
           "11-24",
           "11-25",
           "11-27",
@@ -781,25 +776,24 @@
           "12-17",
           "12-18",
           "12-21",
-          "12-23"
+          "12-22"
         ],
         "name": "Energy"
       },
       {
         "symbol": "XLY",
         "market": "us",
-        "price": 117.89,
-        "change": 0.35,
-        "pct": 0.3,
-        "open": 118.32,
-        "high": 118.37,
-        "low": 117.54,
-        "volume": 2154382,
-        "marketDate": "2026-12-23",
-        "asOf": "2026-12-23T14:30:00+00:00",
+        "price": 118.08,
+        "change": 0.54,
+        "pct": 0.46,
+        "open": 117.94,
+        "high": 118.1,
+        "low": 117.39,
+        "volume": 4337300,
+        "marketDate": "2026-12-22",
+        "asOf": "2026-12-22T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/XLY/",
         "sparkline": [
-          116.93,
           117.72,
           117.49,
           119.97,
@@ -819,10 +813,9 @@
           115.36,
           117.67,
           117.54,
-          117.89
+          118.08
         ],
         "dateKeys": [
-          "2026-11-23",
           "2026-11-24",
           "2026-11-25",
           "2026-11-27",
@@ -842,10 +835,9 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-23"
+          "2026-12-22"
         ],
         "dates": [
-          "11-23",
           "11-24",
           "11-25",
           "11-27",
@@ -865,25 +857,24 @@
           "12-17",
           "12-18",
           "12-21",
-          "12-23"
+          "12-22"
         ],
         "name": "Consumer"
       },
       {
         "symbol": "XLI",
         "market": "us",
-        "price": 167.35,
-        "change": 0.6,
-        "pct": 0.36,
-        "open": 166.56,
-        "high": 167.54,
-        "low": 166.52,
-        "volume": 3020613,
-        "marketDate": "2026-12-23",
-        "asOf": "2026-12-23T14:30:00+00:00",
+        "price": 166.44,
+        "change": -0.31,
+        "pct": -0.19,
+        "open": 165.95,
+        "high": 166.55,
+        "low": 165.62,
+        "volume": 5746600,
+        "marketDate": "2026-12-22",
+        "asOf": "2026-12-22T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/XLI/",
         "sparkline": [
-          162.47,
           161.61,
           162.95,
           165.56,
@@ -903,10 +894,9 @@
           163.64,
           165.98,
           166.75,
-          167.35
+          166.44
         ],
         "dateKeys": [
-          "2026-11-23",
           "2026-11-24",
           "2026-11-25",
           "2026-11-27",
@@ -926,10 +916,9 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-23"
+          "2026-12-22"
         ],
         "dates": [
-          "11-23",
           "11-24",
           "11-25",
           "11-27",
@@ -949,25 +938,24 @@
           "12-17",
           "12-18",
           "12-21",
-          "12-23"
+          "12-22"
         ],
         "name": "Industrials"
       },
       {
         "symbol": "XLB",
         "market": "us",
-        "price": 49.05,
-        "change": 0.2,
-        "pct": 0.41,
-        "open": 49.1,
-        "high": 49.36,
-        "low": 48.88,
-        "volume": 3476845,
-        "marketDate": "2026-12-23",
-        "asOf": "2026-12-23T14:30:00+00:00",
+        "price": 48.89,
+        "change": 0.04,
+        "pct": 0.08,
+        "open": 48.97,
+        "high": 49.12,
+        "low": 48.76,
+        "volume": 10137700,
+        "marketDate": "2026-12-22",
+        "asOf": "2026-12-22T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/XLB/",
         "sparkline": [
-          49.9,
           50.17,
           51.21,
           52.15,
@@ -987,10 +975,9 @@
           48.47,
           48.96,
           48.85,
-          49.05
+          48.89
         ],
         "dateKeys": [
-          "2026-11-23",
           "2026-11-24",
           "2026-11-25",
           "2026-11-27",
@@ -1010,10 +997,9 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-23"
+          "2026-12-22"
         ],
         "dates": [
-          "11-23",
           "11-24",
           "11-25",
           "11-27",
@@ -1033,25 +1019,24 @@
           "12-17",
           "12-18",
           "12-21",
-          "12-23"
+          "12-22"
         ],
         "name": "Materials"
       },
       {
         "symbol": "XLRE",
         "market": "us",
-        "price": 44.51,
-        "change": 0.57,
-        "pct": 1.29,
-        "open": 44.37,
-        "high": 44.58,
-        "low": 44.29,
-        "volume": 2386742,
-        "marketDate": "2026-12-23",
-        "asOf": "2026-12-23T14:30:00+00:00",
+        "price": 44.24,
+        "change": 0.3,
+        "pct": 0.68,
+        "open": 44.16,
+        "high": 44.3,
+        "low": 44.03,
+        "volume": 4333500,
+        "marketDate": "2026-12-22",
+        "asOf": "2026-12-22T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/XLRE/",
         "sparkline": [
-          42.9,
           43.46,
           43.86,
           44.14,
@@ -1071,10 +1056,9 @@
           44.21,
           44.3,
           43.94,
-          44.51
+          44.24
         ],
         "dateKeys": [
-          "2026-11-23",
           "2026-11-24",
           "2026-11-25",
           "2026-11-27",
@@ -1094,10 +1078,9 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-23"
+          "2026-12-22"
         ],
         "dates": [
-          "11-23",
           "11-24",
           "11-25",
           "11-27",
@@ -1117,25 +1100,24 @@
           "12-17",
           "12-18",
           "12-21",
-          "12-23"
+          "12-22"
         ],
         "name": "Real Estate"
       },
       {
         "symbol": "XLU",
         "market": "us",
-        "price": 43.28,
-        "change": 0.44,
-        "pct": 1.02,
-        "open": 43.28,
-        "high": 43.43,
-        "low": 43.16,
-        "volume": 5228277,
-        "marketDate": "2026-12-23",
-        "asOf": "2026-12-23T14:30:00+00:00",
+        "price": 43.09,
+        "change": 0.25,
+        "pct": 0.58,
+        "open": 43.02,
+        "high": 43.19,
+        "low": 42.9,
+        "volume": 14400700,
+        "marketDate": "2026-12-22",
+        "asOf": "2026-12-22T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/XLU/",
         "sparkline": [
-          43.32,
           43.4,
           43.61,
           43.73,
@@ -1155,10 +1137,9 @@
           42.72,
           42.97,
           42.84,
-          43.28
+          43.09
         ],
         "dateKeys": [
-          "2026-11-23",
           "2026-11-24",
           "2026-11-25",
           "2026-11-27",
@@ -1178,10 +1159,9 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-23"
+          "2026-12-22"
         ],
         "dates": [
-          "11-23",
           "11-24",
           "11-25",
           "11-27",
@@ -1201,25 +1181,24 @@
           "12-17",
           "12-18",
           "12-21",
-          "12-23"
+          "12-22"
         ],
         "name": "Utilities"
       },
       {
         "symbol": "XLC",
         "market": "us",
-        "price": 116.33,
-        "change": 1.1,
-        "pct": 0.95,
-        "open": 116.58,
-        "high": 116.81,
-        "low": 115.96,
-        "volume": 1374184,
-        "marketDate": "2026-12-23",
-        "asOf": "2026-12-23T14:30:00+00:00",
+        "price": 116.23,
+        "change": 1.0,
+        "pct": 0.87,
+        "open": 115.59,
+        "high": 116.3,
+        "low": 115.34,
+        "volume": 5007100,
+        "marketDate": "2026-12-22",
+        "asOf": "2026-12-22T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/XLC/",
         "sparkline": [
-          103.6,
           104.45,
           105.38,
           107.48,
@@ -1239,10 +1218,9 @@
           111.12,
           113.99,
           115.23,
-          116.33
+          116.23
         ],
         "dateKeys": [
-          "2026-11-23",
           "2026-11-24",
           "2026-11-25",
           "2026-11-27",
@@ -1262,10 +1240,9 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-23"
+          "2026-12-22"
         ],
         "dates": [
-          "11-23",
           "11-24",
           "11-25",
           "11-27",
@@ -1285,25 +1262,24 @@
           "12-17",
           "12-18",
           "12-21",
-          "12-23"
+          "12-22"
         ],
         "name": "Comm Svc"
       },
       {
         "symbol": "XLP",
         "market": "us",
-        "price": 88.37,
-        "change": 1.11,
-        "pct": 1.27,
-        "open": 88.42,
-        "high": 88.46,
-        "low": 88.16,
-        "volume": 3687289,
-        "marketDate": "2026-12-23",
-        "asOf": "2026-12-23T14:30:00+00:00",
+        "price": 87.96,
+        "change": 0.7,
+        "pct": 0.8,
+        "open": 88.29,
+        "high": 88.55,
+        "low": 87.65,
+        "volume": 11443700,
+        "marketDate": "2026-12-22",
+        "asOf": "2026-12-22T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/XLP/",
         "sparkline": [
-          90.38,
           91.88,
           92.3,
           92.68,
@@ -1323,10 +1299,9 @@
           88.02,
           89.14,
           87.26,
-          88.37
+          87.96
         ],
         "dateKeys": [
-          "2026-11-23",
           "2026-11-24",
           "2026-11-25",
           "2026-11-27",
@@ -1346,10 +1321,9 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-23"
+          "2026-12-22"
         ],
         "dates": [
-          "11-23",
           "11-24",
           "11-25",
           "11-27",
@@ -1369,7 +1343,7 @@
           "12-17",
           "12-18",
           "12-21",
-          "12-23"
+          "12-22"
         ],
         "name": "Consumer Staples"
       }
@@ -1378,18 +1352,17 @@
       {
         "symbol": "AAPL",
         "market": "us",
-        "price": 341.66,
-        "change": -0.35,
-        "pct": -0.1,
-        "open": 342.46,
-        "high": 342.96,
-        "low": 340.38,
-        "volume": 5915820,
-        "marketDate": "2026-12-23",
-        "asOf": "2026-12-23T14:30:00+00:00",
+        "price": 341.54,
+        "change": -0.47,
+        "pct": -0.14,
+        "open": 345.03,
+        "high": 345.62,
+        "low": 340.72,
+        "volume": 32541400,
+        "marketDate": "2026-12-22",
+        "asOf": "2026-12-22T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/AAPL/",
         "sparkline": [
-          349.08,
           354.07,
           355.58,
           358.54,
@@ -1409,10 +1382,9 @@
           328.73,
           337.76,
           342.01,
-          341.66
+          341.54
         ],
         "dateKeys": [
-          "2026-11-23",
           "2026-11-24",
           "2026-11-25",
           "2026-11-27",
@@ -1432,10 +1404,9 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-23"
+          "2026-12-22"
         ],
         "dates": [
-          "11-23",
           "11-24",
           "11-25",
           "11-27",
@@ -1455,7 +1426,7 @@
           "12-17",
           "12-18",
           "12-21",
-          "12-23"
+          "12-22"
         ],
         "ticker": "AAPL",
         "name": "Apple Inc.",
@@ -1464,18 +1435,17 @@
       {
         "symbol": "NVDA",
         "market": "us",
-        "price": 135.73,
-        "change": -5.71,
-        "pct": -4.04,
-        "open": 133.91,
-        "high": 136.58,
-        "low": 133.61,
-        "volume": 75462013,
-        "marketDate": "2026-12-23",
-        "asOf": "2026-12-23T14:30:00+00:00",
+        "price": 134.93,
+        "change": -6.51,
+        "pct": -4.6,
+        "open": 134.9,
+        "high": 136.45,
+        "low": 133.89,
+        "volume": 206874000,
+        "marketDate": "2026-12-22",
+        "asOf": "2026-12-22T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/NVDA/",
         "sparkline": [
-          165.05,
           155.38,
           149.3,
           150.49,
@@ -1495,10 +1465,9 @@
           137.77,
           141.22,
           141.44,
-          135.73
+          134.93
         ],
         "dateKeys": [
-          "2026-11-23",
           "2026-11-24",
           "2026-11-25",
           "2026-11-27",
@@ -1518,10 +1487,9 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-23"
+          "2026-12-22"
         ],
         "dates": [
-          "11-23",
           "11-24",
           "11-25",
           "11-27",
@@ -1541,7 +1509,7 @@
           "12-17",
           "12-18",
           "12-21",
-          "12-23"
+          "12-22"
         ],
         "ticker": "NVDA",
         "name": "NVIDIA Corp.",
@@ -1550,18 +1518,17 @@
       {
         "symbol": "TSLA",
         "market": "us",
-        "price": 391.32,
-        "change": -0.22,
-        "pct": -0.06,
-        "open": 391.62,
-        "high": 393.1,
-        "low": 385.18,
-        "volume": 11173241,
-        "marketDate": "2026-12-23",
-        "asOf": "2026-12-23T14:30:00+00:00",
+        "price": 392.16,
+        "change": 0.62,
+        "pct": 0.16,
+        "open": 387.29,
+        "high": 393.13,
+        "low": 382.68,
+        "volume": 18430300,
+        "marketDate": "2026-12-22",
+        "asOf": "2026-12-22T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/TSLA/",
         "sparkline": [
-          385.46,
           384.68,
           380.14,
           400.0,
@@ -1581,10 +1548,9 @@
           376.03,
           393.33,
           391.54,
-          391.32
+          392.16
         ],
         "dateKeys": [
-          "2026-11-23",
           "2026-11-24",
           "2026-11-25",
           "2026-11-27",
@@ -1604,10 +1570,9 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-23"
+          "2026-12-22"
         ],
         "dates": [
-          "11-23",
           "11-24",
           "11-25",
           "11-27",
@@ -1627,7 +1592,7 @@
           "12-17",
           "12-18",
           "12-21",
-          "12-23"
+          "12-22"
         ],
         "ticker": "TSLA",
         "name": "Tesla Inc.",
@@ -1636,18 +1601,17 @@
       {
         "symbol": "MSFT",
         "market": "us",
-        "price": 457.61,
-        "change": -1.15,
-        "pct": -0.25,
-        "open": 458.28,
-        "high": 460.32,
-        "low": 454.6,
-        "volume": 4004411,
-        "marketDate": "2026-12-23",
-        "asOf": "2026-12-23T14:30:00+00:00",
+        "price": 458.91,
+        "change": 0.15,
+        "pct": 0.03,
+        "open": 460.5,
+        "high": 462.65,
+        "low": 455.35,
+        "volume": 18197500,
+        "marketDate": "2026-12-22",
+        "asOf": "2026-12-22T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/MSFT/",
         "sparkline": [
-          492.5,
           496.13,
           489.93,
           492.85,
@@ -1667,10 +1631,9 @@
           439.2,
           452.15,
           458.76,
-          457.61
+          458.91
         ],
         "dateKeys": [
-          "2026-11-23",
           "2026-11-24",
           "2026-11-25",
           "2026-11-27",
@@ -1690,10 +1653,9 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-23"
+          "2026-12-22"
         ],
         "dates": [
-          "11-23",
           "11-24",
           "11-25",
           "11-27",
@@ -1713,7 +1675,7 @@
           "12-17",
           "12-18",
           "12-21",
-          "12-23"
+          "12-22"
         ],
         "ticker": "MSFT",
         "name": "Microsoft Corp.",
@@ -1722,18 +1684,17 @@
       {
         "symbol": "AMZN",
         "market": "us",
-        "price": 270.91,
-        "change": 1.29,
-        "pct": 0.48,
-        "open": 273.1,
-        "high": 273.2,
-        "low": 270.01,
-        "volume": 8054170,
-        "marketDate": "2026-12-23",
-        "asOf": "2026-12-23T14:30:00+00:00",
+        "price": 272.83,
+        "change": 3.21,
+        "pct": 1.19,
+        "open": 270.8,
+        "high": 273.02,
+        "low": 269.88,
+        "volume": 40069000,
+        "marketDate": "2026-12-22",
+        "asOf": "2026-12-22T14:30:00+00:00",
         "sourceUrl": "https://finance.yahoo.com/quote/AMZN/",
         "sparkline": [
-          255.39,
           252.29,
           244.43,
           254.12,
@@ -1753,10 +1714,9 @@
           259.43,
           264.38,
           269.62,
-          270.91
+          272.83
         ],
         "dateKeys": [
-          "2026-11-23",
           "2026-11-24",
           "2026-11-25",
           "2026-11-27",
@@ -1776,10 +1736,9 @@
           "2026-12-17",
           "2026-12-18",
           "2026-12-21",
-          "2026-12-23"
+          "2026-12-22"
         ],
         "dates": [
-          "11-23",
           "11-24",
           "11-25",
           "11-27",
@@ -1799,7 +1758,7 @@
           "12-17",
           "12-18",
           "12-21",
-          "12-23"
+          "12-22"
         ],
         "ticker": "AMZN",
         "name": "Amazon.com",
@@ -1808,121 +1767,121 @@
     ],
     "news": [
       {
-        "title": "U.S. Crude Oil Supplies Post Weekly Increase",
-        "url": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-supplies-post-weekly-increase-c4ad62f8?mod=rss_markets_main",
+        "title": "Oil Mixed as U.S. Signals No Immediate Action on Iran",
+        "url": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main",
         "source": "The Wall Street Journal",
-        "publishedAt": "2026-12-23T16:18:00+00:00"
+        "publishedAt": "2026-12-24T01:58:00+00:00"
       },
       {
-        "title": "Treasury, European Bond Yields Climb After U.S. PCE Data",
-        "url": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a?mod=rss_markets_main",
+        "title": "Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill",
+        "url": "https://www.wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7?mod=rss_markets_main",
         "source": "The Wall Street Journal",
-        "publishedAt": "2026-12-23T15:03:00+00:00"
+        "publishedAt": "2026-12-24T01:48:00+00:00"
       },
       {
-        "title": "Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill",
-        "url": "https://www.wsj.com/finance/stocks/stock-futures-largely-steady-ahead-of-u-s-inflation-data-4beba572?mod=rss_markets_main",
+        "title": "Asian Currencies Consolidate, But Fed-Rate Hike Prospects May Weigh",
+        "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
         "source": "The Wall Street Journal",
-        "publishedAt": "2026-12-23T14:49:00+00:00"
+        "publishedAt": "2026-12-24T01:07:00+00:00"
       },
       {
-        "title": "Oil Returns Gains as Trump Says No Imminent Plans to Attack Iran",
+        "title": "Nikkei Rises 1.1%, Led by Chip-Related Stocks",
+        "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-1-led-by-chip-related-stocks-d43a1f8a?mod=rss_markets_main",
+        "source": "The Wall Street Journal",
+        "publishedAt": "2026-12-24T00:58:00+00:00"
+      },
+      {
+        "title": "Basic Materials Roundup: Market Talk",
+        "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-26f0a423?mod=rss_markets_main",
+        "source": "The Wall Street Journal",
+        "publishedAt": "2026-12-23T22:00:00+00:00"
+      },
+      {
+        "title": "U.S. Stocks Rise as AI Optimism Returns",
+        "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd?mod=rss_markets_main",
+        "source": "The Wall Street Journal",
+        "publishedAt": "2026-12-23T21:56:00+00:00"
+      },
+      {
+        "title": "Chip Stocks Swing On Trump Question",
+        "url": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main",
+        "source": "The Wall Street Journal",
+        "publishedAt": "2026-12-23T21:26:00+00:00"
+      },
+      {
+        "title": "Oil Futures Retreat on Trump Comments, U.S. Stock Build",
         "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-supply-surplus-likely-to-limit-gains-in-2027-d4f9f77a?mod=rss_markets_main",
         "source": "The Wall Street Journal",
-        "publishedAt": "2026-12-23T14:37:00+00:00"
-      },
-      {
-        "title": "Dollar Rises After U.S. Inflation Data",
-        "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a?mod=rss_markets_main",
-        "source": "The Wall Street Journal",
-        "publishedAt": "2026-12-23T14:34:00+00:00"
-      },
-      {
-        "title": "Gold Slips as PCE Inflation Lands Above Expectations",
-        "url": "https://www.wsj.com/finance/commodities-futures/gold-ticks-higher-as-key-u-s-data-loom-bcade0ae?mod=rss_markets_main",
-        "source": "The Wall Street Journal",
-        "publishedAt": "2026-12-23T14:25:00+00:00"
-      },
-      {
-        "title": "U.S. Natural Gas Futures Lower Ahead of Storage Data",
-        "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-ahead-of-storage-data-bc93c82e?mod=rss_markets_main",
-        "source": "The Wall Street Journal",
-        "publishedAt": "2026-12-23T14:20:00+00:00"
-      },
-      {
-        "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
-        "url": "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors?mod=rss_markets_main",
-        "source": "The Wall Street Journal",
-        "publishedAt": "2026-12-23T14:13:00+00:00"
+        "publishedAt": "2026-12-23T20:38:00+00:00"
       }
     ],
-    "fetchedAt": "2026-12-23T17:02:31.978428+00:00",
+    "fetchedAt": "2026-12-24T02:11:39.355654+00:00",
     "newsSourceUrl": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
   },
   "technicals": [
     {
       "symbol": "TWII",
       "name": "台股加權",
-      "price": 39520.69,
-      "ma5": 37838.78,
-      "ma20": 39105.44,
-      "ma60": 43066.15,
-      "rsi": 41.3,
+      "price": 37954.56,
+      "ma5": 38569.47,
+      "ma20": 39020.65,
+      "ma60": 42822.79,
+      "rsi": 33.0,
       "signal": "bear",
       "signalText": "空頭排列 ↓"
     },
     {
       "symbol": "2330",
       "name": "台積電",
-      "price": null,
-      "ma5": null,
-      "ma20": null,
-      "ma60": null,
-      "rsi": 37.2,
-      "signal": "neutral",
-      "signalText": "整理中 ↔"
+      "price": 2120.0,
+      "ma5": 2130.0,
+      "ma20": 2143.95,
+      "ma60": 2273.98,
+      "rsi": 40.7,
+      "signal": "bear",
+      "signalText": "空頭排列 ↓"
     },
     {
       "symbol": "2317",
       "name": "鴻海",
-      "price": null,
-      "ma5": null,
-      "ma20": null,
-      "ma60": null,
-      "rsi": 47.9,
+      "price": 221.5,
+      "ma5": 223.4,
+      "ma20": 218.68,
+      "ma60": 231.82,
+      "rsi": 48.8,
       "signal": "neutral",
       "signalText": "整理中 ↔"
     },
     {
       "symbol": "AAPL",
       "name": "Apple",
-      "price": 341.66,
-      "ma5": 335.35,
-      "ma20": 344.5,
-      "ma60": 343.67,
-      "rsi": 41.8,
+      "price": null,
+      "ma5": null,
+      "ma20": null,
+      "ma60": null,
+      "rsi": 44.9,
       "signal": "neutral",
       "signalText": "整理中 ↔"
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 135.72,
-      "ma5": 135.89,
-      "ma20": 138.66,
-      "ma60": 180.61,
-      "rsi": 38.6,
-      "signal": "bear",
-      "signalText": "空頭排列 ↓"
+      "price": null,
+      "ma5": null,
+      "ma20": null,
+      "ma60": null,
+      "rsi": 38.8,
+      "signal": "neutral",
+      "signalText": "整理中 ↔"
     },
     {
       "symbol": "TSLA",
       "name": "Tesla",
-      "price": 391.3,
-      "ma5": 383.15,
-      "ma20": 384.32,
-      "ma60": 380.13,
-      "rsi": 37.2,
+      "price": null,
+      "ma5": null,
+      "ma20": null,
+      "ma60": null,
+      "rsi": 37.5,
       "signal": "neutral",
       "signalText": "整理中 ↔"
     }
@@ -1932,251 +1891,257 @@
       "symbol": "DX-Y.NYB",
       "name": "美元指數 DXY",
       "icon": "💵",
-      "price": 106.41,
-      "change": 0.25,
-      "pct": 0.24
+      "price": 106.2,
+      "change": 0.09,
+      "pct": 0.08
     },
     {
       "symbol": "^TNX",
       "name": "美國10年期公債",
       "icon": "🏦",
-      "price": 5.04,
-      "change": 0.03,
-      "pct": 0.6
+      "price": 5.03,
+      "change": 0.02,
+      "pct": 0.38
     },
     {
       "symbol": "GC=F",
       "name": "黃金 Gold",
       "icon": "🥇",
-      "price": 3603.2,
-      "change": -4.1,
-      "pct": -0.11
+      "price": 3639.2,
+      "change": 31.9,
+      "pct": 0.88
     },
     {
       "symbol": "CL=F",
       "name": "原油 WTI",
       "icon": "🛢️",
-      "price": 81.4,
-      "change": -2.94,
-      "pct": -3.49
+      "price": 81.29,
+      "change": -3.05,
+      "pct": -3.62
     }
   ],
   "sectors": [
     {
       "name": "水泥窯製",
       "fullName": "水泥窯製類指數",
-      "pct": -1.14,
-      "close": "578.33"
+      "pct": -2.32,
+      "close": "564.93"
     },
     {
       "name": "塑膠化工",
       "fullName": "塑膠化工類指數",
-      "pct": -2.17,
-      "close": "997.14"
+      "pct": -0.39,
+      "close": "993.30"
     },
     {
       "name": "機電",
       "fullName": "機電類指數",
-      "pct": -2.4,
-      "close": "13279.70"
+      "pct": -4.28,
+      "close": "12711.24"
     },
     {
       "name": "水泥",
       "fullName": "水泥類指數",
-      "pct": -0.86,
-      "close": "115.39"
+      "pct": -0.73,
+      "close": "114.55"
     },
     {
       "name": "食品",
       "fullName": "食品類指數",
-      "pct": 0.02,
-      "close": "1903.92"
+      "pct": -0.4,
+      "close": "1896.34"
     },
     {
       "name": "塑膠",
       "fullName": "塑膠類指數",
-      "pct": -4.21,
-      "close": "323.34"
+      "pct": -2.42,
+      "close": "315.50"
     },
     {
       "name": "紡織纖維",
       "fullName": "紡織纖維類指數",
-      "pct": 0.55,
-      "close": "488.01"
+      "pct": -1.17,
+      "close": "482.29"
     },
     {
       "name": "電機",
       "fullName": "電機機械類指數",
-      "pct": 0.44,
-      "close": "475.01"
+      "pct": -4.67,
+      "close": "452.85"
     },
     {
       "name": "電器電纜",
       "fullName": "電器電纜類指數",
-      "pct": -0.17,
-      "close": "86.36"
+      "pct": -1.48,
+      "close": "85.08"
     },
     {
       "name": "化學生技醫療",
       "fullName": "化學生技醫療類指數",
-      "pct": 0.69,
-      "close": "152.08"
+      "pct": 2.57,
+      "close": "155.99"
     },
     {
       "name": "化學",
       "fullName": "化學類指數",
-      "pct": -0.23,
-      "close": "149.30"
+      "pct": -2.69,
+      "close": "145.29"
     },
     {
       "name": "生技醫療",
       "fullName": "生技醫療類指數",
-      "pct": 1.0,
-      "close": "91.84"
+      "pct": 4.36,
+      "close": "95.84"
     },
     {
       "name": "玻璃陶瓷",
       "fullName": "玻璃陶瓷類指數",
-      "pct": -1.67,
-      "close": "123.90"
+      "pct": -5.46,
+      "close": "117.13"
     },
     {
       "name": "造紙",
       "fullName": "造紙類指數",
-      "pct": -0.27,
-      "close": "226.42"
+      "pct": -1.6,
+      "close": "222.80"
     },
     {
       "name": "鋼鐵",
       "fullName": "鋼鐵類指數",
-      "pct": -0.05,
-      "close": "112.98"
+      "pct": -0.27,
+      "close": "112.67"
     },
     {
       "name": "橡膠",
       "fullName": "橡膠類指數",
-      "pct": -0.33,
-      "close": "165.95"
+      "pct": -0.92,
+      "close": "164.43"
     },
     {
       "name": "汽車",
       "fullName": "汽車類指數",
-      "pct": 1.1,
-      "close": "282.44"
+      "pct": -1.44,
+      "close": "278.38"
     },
     {
       "name": "電子工業",
       "fullName": "電子工業類指數",
-      "pct": -2.45,
-      "close": "2411.50"
+      "pct": -4.28,
+      "close": "2308.26"
     },
     {
       "name": "半導體",
       "fullName": "半導體類指數",
-      "pct": -2.23,
-      "close": "1333.76"
+      "pct": -4.15,
+      "close": "1278.45"
     },
     {
       "name": "電腦及週邊設備",
       "fullName": "電腦及週邊設備類指數",
-      "pct": -1.93,
-      "close": "375.55"
+      "pct": -2.94,
+      "close": "364.51"
     },
     {
       "name": "光電",
       "fullName": "光電類指數",
-      "pct": -1.0,
-      "close": "54.27"
+      "pct": -5.51,
+      "close": "51.28"
     },
     {
       "name": "通信網路",
       "fullName": "通信網路類指數",
-      "pct": -2.61,
-      "close": "235.41"
+      "pct": -3.57,
+      "close": "227.01"
     },
     {
       "name": "電子零組件",
       "fullName": "電子零組件類指數",
-      "pct": -5.08,
-      "close": "571.64"
+      "pct": -6.96,
+      "close": "531.88"
     },
     {
       "name": "電子通路",
       "fullName": "電子通路類指數",
-      "pct": 0.2,
-      "close": "307.72"
+      "pct": 0.19,
+      "close": "308.30"
     },
     {
       "name": "資訊服務",
       "fullName": "資訊服務類指數",
-      "pct": 1.38,
-      "close": "292.56"
+      "pct": 2.73,
+      "close": "300.54"
     },
     {
       "name": "其他電子",
       "fullName": "其他電子類指數",
-      "pct": -1.73,
-      "close": "218.35"
+      "pct": -3.7,
+      "close": "210.27"
     },
     {
       "name": "建材營造",
       "fullName": "建材營造類指數",
-      "pct": -0.59,
-      "close": "429.99"
+      "pct": -0.43,
+      "close": "428.16"
     },
     {
       "name": "航運",
       "fullName": "航運類指數",
-      "pct": -0.21,
-      "close": "212.09"
+      "pct": -1.51,
+      "close": "208.88"
     },
     {
       "name": "觀光餐旅",
       "fullName": "觀光餐旅類指數",
-      "pct": -0.12,
-      "close": "92.44"
+      "pct": -0.67,
+      "close": "91.82"
     },
     {
       "name": "金融保險",
       "fullName": "金融保險類指數",
-      "pct": -1.67,
-      "close": "2946.08"
+      "pct": -1.0,
+      "close": "2916.65"
     },
     {
       "name": "貿易百貨",
       "fullName": "貿易百貨類指數",
-      "pct": -0.14,
-      "close": "212.97"
+      "pct": -0.78,
+      "close": "211.31"
     },
     {
       "name": "油電燃氣",
       "fullName": "油電燃氣類指數",
-      "pct": 0.92,
-      "close": "100.21"
+      "pct": 1.54,
+      "close": "101.75"
     },
     {
       "name": "綠能環保",
       "fullName": "綠能環保類指數",
-      "pct": -0.76,
-      "close": "93.47"
+      "pct": -0.52,
+      "close": "92.98"
     },
     {
       "name": "數位雲端",
       "fullName": "數位雲端類指數",
-      "pct": 1.64,
-      "close": "42.24"
+      "pct": 1.92,
+      "close": "43.05"
+    },
+    {
+      "name": "運動休閒",
+      "fullName": "運動休閒類指數",
+      "pct": 0.33,
+      "close": "51.44"
     },
     {
       "name": "居家生活",
       "fullName": "居家生活類指數",
-      "pct": -1.11,
-      "close": "95.75"
+      "pct": -1.09,
+      "close": "94.71"
     },
     {
       "name": "其他",
       "fullName": "其他類指數",
-      "pct": 0.22,
-      "close": "255.24"
+      "pct": -0.93,
+      "close": "252.86"
     }
   ],
   "institutional": {
@@ -2355,9 +2320,9 @@
             "foreign_lots": 22087,
             "trust_lots": 963,
             "dealer_lots": 315,
-            "price": 93.2,
-            "change": 8.4,
-            "pct": 9.91
+            "price": 102.0,
+            "change": 8.8,
+            "pct": 9.44
           },
           {
             "code": "3596",
@@ -2366,9 +2331,9 @@
             "foreign_lots": 2040,
             "trust_lots": 3073,
             "dealer_lots": 118,
-            "price": 189.5,
-            "change": 17.0,
-            "pct": 9.86
+            "price": 208.0,
+            "change": 18.5,
+            "pct": 9.76
           },
           {
             "code": "2412",
@@ -2377,9 +2342,9 @@
             "foreign_lots": 2489,
             "trust_lots": 955,
             "dealer_lots": 137,
-            "price": 172.5,
-            "change": 0.0,
-            "pct": 0.0
+            "price": 169.5,
+            "change": -3.0,
+            "pct": -1.74
           },
           {
             "code": "3045",
@@ -2388,9 +2353,9 @@
             "foreign_lots": 4821,
             "trust_lots": -2612,
             "dealer_lots": 421,
-            "price": 126.5,
+            "price": 125.5,
             "change": -1.0,
-            "pct": -0.78
+            "pct": -0.79
           },
           {
             "code": "6285",
@@ -2399,9 +2364,9 @@
             "foreign_lots": -272,
             "trust_lots": 3923,
             "dealer_lots": -1242,
-            "price": 279.5,
+            "price": 282.0,
             "change": 2.5,
-            "pct": 0.9
+            "pct": 0.89
           }
         ],
         "topSell": [
@@ -2412,9 +2377,9 @@
             "foreign_lots": -6695,
             "trust_lots": 0,
             "dealer_lots": -89,
-            "price": 55.8,
-            "change": 5.0,
-            "pct": 9.84
+            "price": 55.9,
+            "change": 0.1,
+            "pct": 0.18
           },
           {
             "code": "2455",
@@ -2423,9 +2388,9 @@
             "foreign_lots": -2529,
             "trust_lots": -328,
             "dealer_lots": 24,
-            "price": 296.0,
-            "change": -5.0,
-            "pct": -1.66
+            "price": 266.5,
+            "change": -29.5,
+            "pct": -9.97
           },
           {
             "code": "2485",
@@ -2434,9 +2399,9 @@
             "foreign_lots": -1804,
             "trust_lots": 0,
             "dealer_lots": -995,
-            "price": 36.4,
-            "change": 2.4,
-            "pct": 7.06
+            "price": 38.0,
+            "change": 1.6,
+            "pct": 4.4
           },
           {
             "code": "3694",
@@ -2445,9 +2410,9 @@
             "foreign_lots": -1039,
             "trust_lots": 0,
             "dealer_lots": 19,
-            "price": 43.5,
-            "change": 2.1,
-            "pct": 5.07
+            "price": 44.55,
+            "change": 1.05,
+            "pct": 2.41
           },
           {
             "code": "4904",
@@ -2456,9 +2421,9 @@
             "foreign_lots": 978,
             "trust_lots": -2374,
             "dealer_lots": 384,
-            "price": 102.5,
-            "change": -1.0,
-            "pct": -0.97
+            "price": 102.0,
+            "change": -0.5,
+            "pct": -0.49
           }
         ]
       },
@@ -2471,9 +2436,9 @@
             "foreign_lots": -4963,
             "trust_lots": 14310,
             "dealer_lots": -766,
-            "price": 72.3,
-            "change": 2.6,
-            "pct": 3.73
+            "price": 73.0,
+            "change": 0.7,
+            "pct": 0.97
           },
           {
             "code": "2382",
@@ -2482,9 +2447,9 @@
             "foreign_lots": -7004,
             "trust_lots": 15450,
             "dealer_lots": -506,
-            "price": 286.5,
-            "change": 1.0,
-            "pct": 0.35
+            "price": 289.5,
+            "change": 3.0,
+            "pct": 1.05
           },
           {
             "code": "2324",
@@ -2493,9 +2458,9 @@
             "foreign_lots": 5617,
             "trust_lots": -2278,
             "dealer_lots": 891,
-            "price": 25.8,
-            "change": -0.1,
-            "pct": -0.39
+            "price": 25.95,
+            "change": 0.15,
+            "pct": 0.58
           },
           {
             "code": "2353",
@@ -2504,7 +2469,7 @@
             "foreign_lots": 2858,
             "trust_lots": -849,
             "dealer_lots": 209,
-            "price": 28.85,
+            "price": 28.7,
             "change": -0.15,
             "pct": -0.52
           },
@@ -2515,9 +2480,9 @@
             "foreign_lots": -961,
             "trust_lots": 2182,
             "dealer_lots": 107,
-            "price": 122.0,
+            "price": 123.0,
             "change": 1.0,
-            "pct": 0.83
+            "pct": 0.82
           }
         ],
         "topSell": [
@@ -2528,9 +2493,9 @@
             "foreign_lots": -252,
             "trust_lots": -21,
             "dealer_lots": -2008,
-            "price": 148.0,
+            "price": 143.5,
             "change": -4.5,
-            "pct": -2.95
+            "pct": -3.04
           },
           {
             "code": "4916",
@@ -2539,9 +2504,9 @@
             "foreign_lots": -1179,
             "trust_lots": 0,
             "dealer_lots": -57,
-            "price": 112.5,
-            "change": 1.5,
-            "pct": 1.35
+            "price": 106.5,
+            "change": -6.0,
+            "pct": -5.33
           },
           {
             "code": "2399",
@@ -2550,9 +2515,9 @@
             "foreign_lots": -301,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 28.4,
-            "change": -0.3,
-            "pct": -1.05
+            "price": 27.0,
+            "change": -1.4,
+            "pct": -4.93
           },
           {
             "code": "3701",
@@ -2561,9 +2526,9 @@
             "foreign_lots": -274,
             "trust_lots": 0,
             "dealer_lots": -24,
-            "price": 52.0,
-            "change": -2.5,
-            "pct": -4.59
+            "price": 48.0,
+            "change": -4.0,
+            "pct": -7.69
           },
           {
             "code": "2405",
@@ -2572,9 +2537,9 @@
             "foreign_lots": -105,
             "trust_lots": 0,
             "dealer_lots": -8,
-            "price": 14.35,
-            "change": -0.4,
-            "pct": -2.71
+            "price": 14.7,
+            "change": 0.35,
+            "pct": 2.44
           }
         ]
       },
@@ -2587,9 +2552,9 @@
             "foreign_lots": -7004,
             "trust_lots": 15450,
             "dealer_lots": -506,
-            "price": 286.5,
-            "change": 1.0,
-            "pct": 0.35
+            "price": 289.5,
+            "change": 3.0,
+            "pct": 1.05
           },
           {
             "code": "6669",
@@ -2598,9 +2563,9 @@
             "foreign_lots": -2473,
             "trust_lots": 3435,
             "dealer_lots": -226,
-            "price": 1625.0,
-            "change": -50.0,
-            "pct": -2.99
+            "price": 1545.0,
+            "change": -80.0,
+            "pct": -4.92
           },
           {
             "code": "2356",
@@ -2609,9 +2574,9 @@
             "foreign_lots": 1220,
             "trust_lots": -1441,
             "dealer_lots": 440,
-            "price": 40.75,
-            "change": -0.9,
-            "pct": -2.16
+            "price": 39.8,
+            "change": -0.95,
+            "pct": -2.33
           },
           {
             "code": "2317",
@@ -2620,9 +2585,9 @@
             "foreign_lots": -8561,
             "trust_lots": 8329,
             "dealer_lots": 367,
-            "price": 225.5,
-            "change": -2.5,
-            "pct": -1.1
+            "price": 219.5,
+            "change": -6.0,
+            "pct": -2.66
           },
           {
             "code": "3515",
@@ -2631,9 +2596,9 @@
             "foreign_lots": 61,
             "trust_lots": -2,
             "dealer_lots": 0,
-            "price": 181.5,
-            "change": -0.5,
-            "pct": -0.27
+            "price": 180.0,
+            "change": -1.5,
+            "pct": -0.83
           }
         ],
         "topSell": [
@@ -2644,9 +2609,9 @@
             "foreign_lots": -3411,
             "trust_lots": -67,
             "dealer_lots": 438,
-            "price": 2145.0,
-            "change": -50.0,
-            "pct": -2.28
+            "price": 2065.0,
+            "change": -80.0,
+            "pct": -3.73
           },
           {
             "code": "3231",
@@ -2655,9 +2620,9 @@
             "foreign_lots": -252,
             "trust_lots": -21,
             "dealer_lots": -2008,
-            "price": 148.0,
+            "price": 143.5,
             "change": -4.5,
-            "pct": -2.95
+            "pct": -3.04
           },
           {
             "code": "2376",
@@ -2666,9 +2631,9 @@
             "foreign_lots": -2545,
             "trust_lots": 2825,
             "dealer_lots": -368,
-            "price": 246.0,
-            "change": 8.0,
-            "pct": 3.36
+            "price": 236.5,
+            "change": -9.5,
+            "pct": -3.86
           }
         ]
       },
@@ -2681,9 +2646,9 @@
             "foreign_lots": -14400,
             "trust_lots": 20624,
             "dealer_lots": -363,
-            "price": 85.7,
-            "change": -0.4,
-            "pct": -0.46
+            "price": 87.5,
+            "change": 1.8,
+            "pct": 2.1
           },
           {
             "code": "3036",
@@ -2692,9 +2657,9 @@
             "foreign_lots": -6382,
             "trust_lots": 10864,
             "dealer_lots": -425,
-            "price": 191.5,
-            "change": 3.0,
-            "pct": 1.59
+            "price": 198.0,
+            "change": 6.5,
+            "pct": 3.39
           },
           {
             "code": "3209",
@@ -2703,9 +2668,9 @@
             "foreign_lots": 85,
             "trust_lots": 0,
             "dealer_lots": 4,
-            "price": 44.95,
-            "change": 0.85,
-            "pct": 1.93
+            "price": 44.15,
+            "change": -0.8,
+            "pct": -1.78
           },
           {
             "code": "3054",
@@ -2714,9 +2679,9 @@
             "foreign_lots": 40,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 60.0,
-            "change": 0.8,
-            "pct": 1.35
+            "price": 60.2,
+            "change": 0.2,
+            "pct": 0.33
           },
           {
             "code": "3028",
@@ -2725,9 +2690,9 @@
             "foreign_lots": 34,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 51.9,
-            "change": 0.4,
-            "pct": 0.78
+            "price": 51.5,
+            "change": -0.4,
+            "pct": -0.77
           }
         ],
         "topSell": [
@@ -2738,9 +2703,9 @@
             "foreign_lots": -1866,
             "trust_lots": 0,
             "dealer_lots": -46,
-            "price": 46.45,
-            "change": 4.2,
-            "pct": 9.94
+            "price": 41.85,
+            "change": -4.6,
+            "pct": -9.9
           },
           {
             "code": "8070",
@@ -2749,9 +2714,9 @@
             "foreign_lots": -1962,
             "trust_lots": 0,
             "dealer_lots": 114,
-            "price": 40.2,
-            "change": -0.3,
-            "pct": -0.74
+            "price": 38.5,
+            "change": -1.7,
+            "pct": -4.23
           },
           {
             "code": "2347",
@@ -2760,9 +2725,9 @@
             "foreign_lots": -1848,
             "trust_lots": 993,
             "dealer_lots": 163,
-            "price": 73.9,
-            "change": -1.0,
-            "pct": -1.34
+            "price": 73.2,
+            "change": -0.7,
+            "pct": -0.95
           },
           {
             "code": "3033",
@@ -2771,9 +2736,9 @@
             "foreign_lots": -488,
             "trust_lots": 0,
             "dealer_lots": 2,
-            "price": 35.15,
-            "change": 0.15,
-            "pct": 0.43
+            "price": 34.55,
+            "change": -0.6,
+            "pct": -1.71
           },
           {
             "code": "3055",
@@ -2782,9 +2747,9 @@
             "foreign_lots": -170,
             "trust_lots": 0,
             "dealer_lots": -29,
-            "price": 112.0,
-            "change": -5.0,
-            "pct": -4.27
+            "price": 101.0,
+            "change": -11.0,
+            "pct": -9.82
           }
         ]
       },
@@ -2797,9 +2762,9 @@
             "foreign_lots": -1312,
             "trust_lots": 6605,
             "dealer_lots": 52,
-            "price": 287.5,
-            "change": 7.0,
-            "pct": 2.5
+            "price": 291.5,
+            "change": 4.0,
+            "pct": 1.39
           },
           {
             "code": "2379",
@@ -2808,9 +2773,9 @@
             "foreign_lots": 3090,
             "trust_lots": -810,
             "dealer_lots": -27,
-            "price": 850.0,
-            "change": 77.0,
-            "pct": 9.96
+            "price": 856.0,
+            "change": 6.0,
+            "pct": 0.71
           },
           {
             "code": "6770",
@@ -2819,9 +2784,9 @@
             "foreign_lots": 3819,
             "trust_lots": 93,
             "dealer_lots": -1976,
-            "price": 47.8,
-            "change": -1.35,
-            "pct": -2.75
+            "price": 47.25,
+            "change": -0.55,
+            "pct": -1.15
           },
           {
             "code": "3189",
@@ -2830,9 +2795,9 @@
             "foreign_lots": 2631,
             "trust_lots": -2238,
             "dealer_lots": 213,
-            "price": 393.5,
-            "change": -37.5,
-            "pct": -8.7
+            "price": 354.5,
+            "change": -39.0,
+            "pct": -9.91
           },
           {
             "code": "3443",
@@ -2841,9 +2806,9 @@
             "foreign_lots": 411,
             "trust_lots": -113,
             "dealer_lots": 52,
-            "price": 6700.0,
-            "change": -100.0,
-            "pct": -1.47
+            "price": 6030.0,
+            "change": -670.0,
+            "pct": -10.0
           }
         ],
         "topSell": [
@@ -2854,9 +2819,9 @@
             "foreign_lots": -3615,
             "trust_lots": 182,
             "dealer_lots": -750,
-            "price": 104.0,
-            "change": 0.5,
-            "pct": 0.48
+            "price": 100.0,
+            "change": -4.0,
+            "pct": -3.85
           },
           {
             "code": "2408",
@@ -2865,9 +2830,9 @@
             "foreign_lots": -10913,
             "trust_lots": 7673,
             "dealer_lots": -583,
-            "price": 288.5,
-            "change": -11.0,
-            "pct": -3.67
+            "price": 276.5,
+            "change": -12.0,
+            "pct": -4.16
           },
           {
             "code": "2303",
@@ -2876,9 +2841,9 @@
             "foreign_lots": -24383,
             "trust_lots": 20448,
             "dealer_lots": 418,
-            "price": 85.9,
-            "change": -2.7,
-            "pct": -3.05
+            "price": 82.1,
+            "change": -3.8,
+            "pct": -4.42
           },
           {
             "code": "2330",
@@ -2887,9 +2852,9 @@
             "foreign_lots": -3411,
             "trust_lots": -67,
             "dealer_lots": 438,
-            "price": 2145.0,
-            "change": -50.0,
-            "pct": -2.28
+            "price": 2065.0,
+            "change": -80.0,
+            "pct": -3.73
           },
           {
             "code": "2337",
@@ -2898,9 +2863,9 @@
             "foreign_lots": -2764,
             "trust_lots": -3,
             "dealer_lots": -98,
-            "price": 61.7,
-            "change": -0.7,
-            "pct": -1.12
+            "price": 59.5,
+            "change": -2.2,
+            "pct": -3.57
           }
         ]
       },
@@ -2913,9 +2878,9 @@
             "foreign_lots": 27223,
             "trust_lots": -24195,
             "dealer_lots": 815,
-            "price": 191.0,
-            "change": -10.0,
-            "pct": -4.98
+            "price": 183.5,
+            "change": -7.5,
+            "pct": -3.93
           },
           {
             "code": "1312",
@@ -2924,9 +2889,9 @@
             "foreign_lots": -558,
             "trust_lots": 0,
             "dealer_lots": 1100,
-            "price": 10.55,
-            "change": -0.2,
-            "pct": -1.86
+            "price": 10.15,
+            "change": -0.4,
+            "pct": -3.79
           },
           {
             "code": "1301",
@@ -2935,9 +2900,9 @@
             "foreign_lots": 214,
             "trust_lots": 64,
             "dealer_lots": 8,
-            "price": 58.6,
-            "change": -2.5,
-            "pct": -4.09
+            "price": 58.2,
+            "change": -0.4,
+            "pct": -0.68
           },
           {
             "code": "1325",
@@ -2946,9 +2911,9 @@
             "foreign_lots": 100,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 25.2,
+            "price": 25.6,
             "change": 0.4,
-            "pct": 1.61
+            "pct": 1.59
           },
           {
             "code": "1337",
@@ -2957,9 +2922,9 @@
             "foreign_lots": 64,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 3.49,
-            "change": 0.07,
-            "pct": 2.05
+            "price": 3.48,
+            "change": -0.01,
+            "pct": -0.29
           }
         ],
         "topSell": [
@@ -2970,9 +2935,9 @@
             "foreign_lots": -716,
             "trust_lots": 0,
             "dealer_lots": -175,
-            "price": 6.83,
-            "change": -0.03,
-            "pct": -0.44
+            "price": 6.75,
+            "change": -0.08,
+            "pct": -1.17
           },
           {
             "code": "1308",
@@ -2981,9 +2946,9 @@
             "foreign_lots": -385,
             "trust_lots": 0,
             "dealer_lots": -2,
-            "price": 10.9,
-            "change": -0.05,
-            "pct": -0.46
+            "price": 10.65,
+            "change": -0.25,
+            "pct": -2.29
           },
           {
             "code": "1313",
@@ -2992,9 +2957,9 @@
             "foreign_lots": -362,
             "trust_lots": 0,
             "dealer_lots": -1,
-            "price": 10.3,
-            "change": 0.0,
-            "pct": 0.0
+            "price": 10.25,
+            "change": -0.05,
+            "pct": -0.49
           },
           {
             "code": "4306",
@@ -3003,9 +2968,9 @@
             "foreign_lots": -310,
             "trust_lots": 0,
             "dealer_lots": 27,
-            "price": 11.85,
-            "change": 0.1,
-            "pct": 0.85
+            "price": 11.65,
+            "change": -0.2,
+            "pct": -1.69
           },
           {
             "code": "1304",
@@ -3014,9 +2979,9 @@
             "foreign_lots": -258,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 9.92,
-            "change": -0.06,
-            "pct": -0.6
+            "price": 9.76,
+            "change": -0.16,
+            "pct": -1.61
           }
         ]
       },
@@ -3029,9 +2994,9 @@
             "foreign_lots": -776,
             "trust_lots": 4118,
             "dealer_lots": -109,
-            "price": 110.5,
-            "change": 3.5,
-            "pct": 3.27
+            "price": 115.0,
+            "change": 4.5,
+            "pct": 4.07
           },
           {
             "code": "2504",
@@ -3040,9 +3005,9 @@
             "foreign_lots": 814,
             "trust_lots": 0,
             "dealer_lots": -47,
-            "price": 32.8,
-            "change": 0.3,
-            "pct": 0.92
+            "price": 33.0,
+            "change": 0.2,
+            "pct": 0.61
           },
           {
             "code": "2515",
@@ -3051,9 +3016,9 @@
             "foreign_lots": 602,
             "trust_lots": 0,
             "dealer_lots": -103,
-            "price": 9.26,
-            "change": -0.07,
-            "pct": -0.75
+            "price": 9.15,
+            "change": -0.11,
+            "pct": -1.19
           },
           {
             "code": "2501",
@@ -3062,9 +3027,9 @@
             "foreign_lots": -1831,
             "trust_lots": 2095,
             "dealer_lots": 156,
-            "price": 22.45,
-            "change": -0.2,
-            "pct": -0.88
+            "price": 22.4,
+            "change": -0.05,
+            "pct": -0.22
           },
           {
             "code": "2520",
@@ -3073,9 +3038,9 @@
             "foreign_lots": 391,
             "trust_lots": 0,
             "dealer_lots": 16,
-            "price": 30.65,
-            "change": -0.65,
-            "pct": -2.08
+            "price": 30.1,
+            "change": -0.55,
+            "pct": -1.79
           }
         ],
         "topSell": [
@@ -3086,9 +3051,9 @@
             "foreign_lots": -1128,
             "trust_lots": 219,
             "dealer_lots": 29,
-            "price": 38.1,
+            "price": 37.6,
             "change": -0.5,
-            "pct": -1.3
+            "pct": -1.31
           },
           {
             "code": "1316",
@@ -3097,9 +3062,9 @@
             "foreign_lots": -367,
             "trust_lots": 0,
             "dealer_lots": -5,
-            "price": 8.42,
-            "change": -0.14,
-            "pct": -1.64
+            "price": 8.14,
+            "change": -0.28,
+            "pct": -3.33
           },
           {
             "code": "2543",
@@ -3108,9 +3073,9 @@
             "foreign_lots": -241,
             "trust_lots": 0,
             "dealer_lots": -6,
-            "price": 27.8,
-            "change": 0.6,
-            "pct": 2.21
+            "price": 26.75,
+            "change": -1.05,
+            "pct": -3.78
           },
           {
             "code": "5534",
@@ -3119,9 +3084,9 @@
             "foreign_lots": -114,
             "trust_lots": 0,
             "dealer_lots": -4,
-            "price": 64.3,
-            "change": 0.3,
-            "pct": 0.47
+            "price": 63.1,
+            "change": -1.2,
+            "pct": -1.87
           },
           {
             "code": "2547",
@@ -3130,9 +3095,9 @@
             "foreign_lots": -118,
             "trust_lots": 0,
             "dealer_lots": 2,
-            "price": 8.82,
-            "change": -0.09,
-            "pct": -1.01
+            "price": 8.76,
+            "change": -0.06,
+            "pct": -0.68
           }
         ]
       },
@@ -3145,9 +3110,9 @@
             "foreign_lots": 729,
             "trust_lots": 2452,
             "dealer_lots": -115,
-            "price": 60.8,
-            "change": 0.5,
-            "pct": 0.83
+            "price": 60.2,
+            "change": -0.6,
+            "pct": -0.99
           },
           {
             "code": "2645",
@@ -3156,9 +3121,9 @@
             "foreign_lots": 462,
             "trust_lots": 385,
             "dealer_lots": 38,
-            "price": 177.5,
-            "change": 4.0,
-            "pct": 2.31
+            "price": 178.0,
+            "change": 0.5,
+            "pct": 0.28
           },
           {
             "code": "6753",
@@ -3167,9 +3132,9 @@
             "foreign_lots": 3,
             "trust_lots": 650,
             "dealer_lots": -12,
-            "price": 125.0,
-            "change": 6.0,
-            "pct": 5.04
+            "price": 122.0,
+            "change": -3.0,
+            "pct": -2.4
           },
           {
             "code": "2615",
@@ -3178,9 +3143,9 @@
             "foreign_lots": 419,
             "trust_lots": 92,
             "dealer_lots": -189,
-            "price": 105.0,
-            "change": 1.0,
-            "pct": 0.96
+            "price": 102.5,
+            "change": -2.5,
+            "pct": -2.38
           },
           {
             "code": "2617",
@@ -3189,9 +3154,9 @@
             "foreign_lots": 116,
             "trust_lots": 1,
             "dealer_lots": 0,
-            "price": 29.2,
-            "change": 0.8,
-            "pct": 2.82
+            "price": 29.05,
+            "change": -0.15,
+            "pct": -0.51
           }
         ],
         "topSell": [
@@ -3202,9 +3167,9 @@
             "foreign_lots": -8127,
             "trust_lots": 2954,
             "dealer_lots": -387,
-            "price": 21.55,
-            "change": -0.35,
-            "pct": -1.6
+            "price": 21.05,
+            "change": -0.5,
+            "pct": -2.32
           },
           {
             "code": "2618",
@@ -3213,9 +3178,9 @@
             "foreign_lots": 24480,
             "trust_lots": -27076,
             "dealer_lots": 290,
-            "price": 46.75,
-            "change": -0.9,
-            "pct": -1.89
+            "price": 45.7,
+            "change": -1.05,
+            "pct": -2.25
           },
           {
             "code": "2646",
@@ -3224,9 +3189,9 @@
             "foreign_lots": -1176,
             "trust_lots": -31,
             "dealer_lots": 0,
-            "price": 17.3,
-            "change": -0.4,
-            "pct": -2.26
+            "price": 17.1,
+            "change": -0.2,
+            "pct": -1.16
           },
           {
             "code": "2634",
@@ -3235,9 +3200,9 @@
             "foreign_lots": -788,
             "trust_lots": 0,
             "dealer_lots": -297,
-            "price": 56.6,
-            "change": 1.9,
-            "pct": 3.47
+            "price": 56.9,
+            "change": 0.3,
+            "pct": 0.53
           },
           {
             "code": "2637",
@@ -3246,9 +3211,9 @@
             "foreign_lots": -749,
             "trust_lots": 400,
             "dealer_lots": -10,
-            "price": 89.5,
-            "change": 0.2,
-            "pct": 0.22
+            "price": 87.6,
+            "change": -1.9,
+            "pct": -2.12
           }
         ]
       },
@@ -3261,9 +3226,9 @@
             "foreign_lots": 3094,
             "trust_lots": 22,
             "dealer_lots": -309,
-            "price": 191.0,
-            "change": -4.5,
-            "pct": -2.3
+            "price": 176.0,
+            "change": -15.0,
+            "pct": -7.85
           },
           {
             "code": "3665",
@@ -3272,9 +3237,9 @@
             "foreign_lots": 1338,
             "trust_lots": -360,
             "dealer_lots": -12,
-            "price": 1265.0,
-            "change": -45.0,
-            "pct": -3.44
+            "price": 1145.0,
+            "change": -120.0,
+            "pct": -9.49
           },
           {
             "code": "6139",
@@ -3283,9 +3248,9 @@
             "foreign_lots": -206,
             "trust_lots": 381,
             "dealer_lots": -29,
-            "price": 598.0,
-            "change": 2.0,
-            "pct": 0.34
+            "price": 578.0,
+            "change": -20.0,
+            "pct": -3.34
           },
           {
             "code": "2317",
@@ -3294,9 +3259,9 @@
             "foreign_lots": -8561,
             "trust_lots": 8329,
             "dealer_lots": 367,
-            "price": 225.5,
-            "change": -2.5,
-            "pct": -1.1
+            "price": 219.5,
+            "change": -6.0,
+            "pct": -2.66
           },
           {
             "code": "2360",
@@ -3305,9 +3270,9 @@
             "foreign_lots": 368,
             "trust_lots": -230,
             "dealer_lots": -15,
-            "price": 952.0,
-            "change": -88.0,
-            "pct": -8.46
+            "price": 870.0,
+            "change": -82.0,
+            "pct": -8.61
           }
         ],
         "topSell": [
@@ -3318,9 +3283,9 @@
             "foreign_lots": -239,
             "trust_lots": -1500,
             "dealer_lots": 4,
-            "price": 213.0,
-            "change": -7.0,
-            "pct": -3.18
+            "price": 192.0,
+            "change": -21.0,
+            "pct": -9.86
           },
           {
             "code": "2312",
@@ -3329,9 +3294,9 @@
             "foreign_lots": -612,
             "trust_lots": -34,
             "dealer_lots": -149,
-            "price": 24.85,
-            "change": 0.05,
-            "pct": 0.2
+            "price": 24.2,
+            "change": -0.65,
+            "pct": -2.62
           },
           {
             "code": "3305",
@@ -3340,9 +3305,9 @@
             "foreign_lots": -443,
             "trust_lots": 0,
             "dealer_lots": -51,
-            "price": 109.5,
-            "change": 3.5,
-            "pct": 3.3
+            "price": 105.5,
+            "change": -4.0,
+            "pct": -3.65
           },
           {
             "code": "2359",
@@ -3351,9 +3316,9 @@
             "foreign_lots": -437,
             "trust_lots": 0,
             "dealer_lots": -57,
-            "price": 123.0,
-            "change": 3.0,
-            "pct": 2.5
+            "price": 111.0,
+            "change": -12.0,
+            "pct": -9.76
           },
           {
             "code": "6438",
@@ -3362,9 +3327,9 @@
             "foreign_lots": -302,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 130.0,
-            "change": 2.5,
-            "pct": 1.96
+            "price": 123.0,
+            "change": -7.0,
+            "pct": -5.38
           }
         ]
       },
@@ -3377,9 +3342,9 @@
             "foreign_lots": -2013,
             "trust_lots": 3850,
             "dealer_lots": 947,
-            "price": 31.3,
-            "change": -0.4,
-            "pct": -1.26
+            "price": 31.45,
+            "change": 0.15,
+            "pct": 0.48
           },
           {
             "code": "2851",
@@ -3388,9 +3353,9 @@
             "foreign_lots": -3529,
             "trust_lots": 5723,
             "dealer_lots": -7,
-            "price": 42.45,
-            "change": 0.15,
-            "pct": 0.35
+            "price": 44.0,
+            "change": 1.55,
+            "pct": 3.65
           },
           {
             "code": "2883",
@@ -3399,9 +3364,9 @@
             "foreign_lots": 7764,
             "trust_lots": -7198,
             "dealer_lots": 796,
-            "price": 28.4,
-            "change": -0.5,
-            "pct": -1.73
+            "price": 28.05,
+            "change": -0.35,
+            "pct": -1.23
           },
           {
             "code": "2880",
@@ -3410,9 +3375,9 @@
             "foreign_lots": 139802,
             "trust_lots": -139944,
             "dealer_lots": 415,
-            "price": 34.8,
-            "change": -1.2,
-            "pct": -3.33
+            "price": 35.45,
+            "change": 0.65,
+            "pct": 1.87
           },
           {
             "code": "5876",
@@ -3421,9 +3386,9 @@
             "foreign_lots": 2590,
             "trust_lots": -2689,
             "dealer_lots": 315,
-            "price": 50.1,
-            "change": -0.7,
-            "pct": -1.38
+            "price": 49.95,
+            "change": -0.15,
+            "pct": -0.3
           }
         ],
         "topSell": [
@@ -3434,9 +3399,9 @@
             "foreign_lots": 110097,
             "trust_lots": -133073,
             "dealer_lots": 1398,
-            "price": 55.1,
-            "change": -0.2,
-            "pct": -0.36
+            "price": 55.2,
+            "change": 0.1,
+            "pct": 0.18
           },
           {
             "code": "2886",
@@ -3445,9 +3410,9 @@
             "foreign_lots": 95046,
             "trust_lots": -104638,
             "dealer_lots": 594,
-            "price": 42.2,
-            "change": -2.15,
-            "pct": -4.85
+            "price": 42.7,
+            "change": 0.5,
+            "pct": 1.18
           },
           {
             "code": "2890",
@@ -3456,9 +3421,9 @@
             "foreign_lots": 28155,
             "trust_lots": -38013,
             "dealer_lots": 1198,
-            "price": 32.5,
-            "change": -1.55,
-            "pct": -4.55
+            "price": 31.95,
+            "change": -0.55,
+            "pct": -1.69
           },
           {
             "code": "2884",
@@ -3467,9 +3432,9 @@
             "foreign_lots": 4991,
             "trust_lots": -12902,
             "dealer_lots": 731,
-            "price": 38.05,
-            "change": -0.15,
-            "pct": -0.39
+            "price": 37.0,
+            "change": -1.05,
+            "pct": -2.76
           },
           {
             "code": "2845",
@@ -3478,9 +3443,9 @@
             "foreign_lots": 4682,
             "trust_lots": -10722,
             "dealer_lots": -65,
-            "price": 11.4,
-            "change": -0.1,
-            "pct": -0.87
+            "price": 11.35,
+            "change": -0.05,
+            "pct": -0.44
           }
         ]
       },
@@ -3493,9 +3458,9 @@
             "foreign_lots": 5908,
             "trust_lots": -3417,
             "dealer_lots": 180,
-            "price": 586.0,
-            "change": -65.0,
-            "pct": -9.98
+            "price": 532.0,
+            "change": -54.0,
+            "pct": -9.22
           },
           {
             "code": "2368",
@@ -3504,9 +3469,9 @@
             "foreign_lots": 1886,
             "trust_lots": -397,
             "dealer_lots": 282,
-            "price": 646.0,
-            "change": -18.0,
-            "pct": -2.71
+            "price": 587.0,
+            "change": -59.0,
+            "pct": -9.13
           }
         ],
         "topSell": [
@@ -3517,9 +3482,9 @@
             "foreign_lots": -4280,
             "trust_lots": 372,
             "dealer_lots": -1242,
-            "price": 181.0,
-            "change": 1.0,
-            "pct": 0.56
+            "price": 171.0,
+            "change": -10.0,
+            "pct": -5.52
           }
         ]
       },
@@ -3532,9 +3497,9 @@
             "foreign_lots": 5908,
             "trust_lots": -3417,
             "dealer_lots": 180,
-            "price": 586.0,
-            "change": -65.0,
-            "pct": -9.98
+            "price": 532.0,
+            "change": -54.0,
+            "pct": -9.22
           },
           {
             "code": "6213",
@@ -3543,9 +3508,9 @@
             "foreign_lots": 2002,
             "trust_lots": 630,
             "dealer_lots": -25,
-            "price": 435.5,
-            "change": -23.0,
-            "pct": -5.02
+            "price": 392.0,
+            "change": -43.5,
+            "pct": -9.99
           },
           {
             "code": "4958",
@@ -3554,9 +3519,9 @@
             "foreign_lots": 3586,
             "trust_lots": -1096,
             "dealer_lots": -88,
-            "price": 278.5,
-            "change": -16.5,
-            "pct": -5.59
+            "price": 260.5,
+            "change": -18.0,
+            "pct": -6.46
           },
           {
             "code": "2368",
@@ -3565,9 +3530,9 @@
             "foreign_lots": 1886,
             "trust_lots": -397,
             "dealer_lots": 282,
-            "price": 646.0,
-            "change": -18.0,
-            "pct": -2.71
+            "price": 587.0,
+            "change": -59.0,
+            "pct": -9.13
           },
           {
             "code": "2355",
@@ -3576,9 +3541,9 @@
             "foreign_lots": 1675,
             "trust_lots": 330,
             "dealer_lots": -285,
-            "price": 59.6,
-            "change": 0.1,
-            "pct": 0.17
+            "price": 58.5,
+            "change": -1.1,
+            "pct": -1.85
           }
         ],
         "topSell": [
@@ -3589,9 +3554,9 @@
             "foreign_lots": -4753,
             "trust_lots": 0,
             "dealer_lots": -404,
-            "price": 46.45,
-            "change": 1.85,
-            "pct": 4.15
+            "price": 43.4,
+            "change": -3.05,
+            "pct": -6.57
           },
           {
             "code": "2313",
@@ -3600,9 +3565,9 @@
             "foreign_lots": -4280,
             "trust_lots": 372,
             "dealer_lots": -1242,
-            "price": 181.0,
-            "change": 1.0,
-            "pct": 0.56
+            "price": 171.0,
+            "change": -10.0,
+            "pct": -5.52
           },
           {
             "code": "2367",
@@ -3611,9 +3576,9 @@
             "foreign_lots": -1726,
             "trust_lots": 0,
             "dealer_lots": -100,
-            "price": 36.8,
-            "change": 0.75,
-            "pct": 2.08
+            "price": 35.65,
+            "change": -1.15,
+            "pct": -3.12
           },
           {
             "code": "2413",
@@ -3622,9 +3587,9 @@
             "foreign_lots": -1769,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 55.2,
-            "change": 3.8,
-            "pct": 7.39
+            "price": 49.7,
+            "change": -5.5,
+            "pct": -9.96
           },
           {
             "code": "2327",
@@ -3633,9 +3598,9 @@
             "foreign_lots": 236,
             "trust_lots": -1535,
             "dealer_lots": -114,
-            "price": 339.5,
-            "change": -15.5,
-            "pct": -4.37
+            "price": 319.0,
+            "change": -20.5,
+            "pct": -6.04
           }
         ]
       },
@@ -3648,7 +3613,7 @@
             "foreign_lots": 4093,
             "trust_lots": -2578,
             "dealer_lots": 752,
-            "price": 77.2,
+            "price": 77.0,
             "change": -0.2,
             "pct": -0.26
           },
@@ -3659,9 +3624,9 @@
             "foreign_lots": -3003,
             "trust_lots": 3501,
             "dealer_lots": -54,
-            "price": 42.05,
-            "change": 0.4,
-            "pct": 0.96
+            "price": 41.95,
+            "change": -0.1,
+            "pct": -0.24
           },
           {
             "code": "7780",
@@ -3670,9 +3635,9 @@
             "foreign_lots": 105,
             "trust_lots": 0,
             "dealer_lots": -9,
-            "price": 13.5,
-            "change": -0.05,
-            "pct": -0.37
+            "price": 13.4,
+            "change": -0.1,
+            "pct": -0.74
           },
           {
             "code": "1215",
@@ -3682,8 +3647,8 @@
             "trust_lots": -294,
             "dealer_lots": 42,
             "price": 107.5,
-            "change": 3.0,
-            "pct": 2.87
+            "change": 0.0,
+            "pct": 0.0
           },
           {
             "code": "1702",
@@ -3692,9 +3657,9 @@
             "foreign_lots": 5,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 25.9,
-            "change": 0.0,
-            "pct": 0.0
+            "price": 25.95,
+            "change": 0.05,
+            "pct": 0.19
           }
         ],
         "topSell": [
@@ -3705,9 +3670,9 @@
             "foreign_lots": -105,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 23.25,
-            "change": -0.25,
-            "pct": -1.06
+            "price": 23.05,
+            "change": -0.2,
+            "pct": -0.86
           },
           {
             "code": "1210",
@@ -3716,9 +3681,9 @@
             "foreign_lots": -242,
             "trust_lots": 200,
             "dealer_lots": -28,
-            "price": 52.6,
-            "change": 0.6,
-            "pct": 1.15
+            "price": 52.4,
+            "change": -0.2,
+            "pct": -0.38
           },
           {
             "code": "1217",
@@ -3727,9 +3692,9 @@
             "foreign_lots": -36,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 9.04,
-            "change": 0.04,
-            "pct": 0.44
+            "price": 9.03,
+            "change": -0.01,
+            "pct": -0.11
           },
           {
             "code": "1218",
@@ -3739,8 +3704,8 @@
             "trust_lots": 0,
             "dealer_lots": 0,
             "price": 11.15,
-            "change": -0.25,
-            "pct": -2.19
+            "change": 0.0,
+            "pct": 0.0
           },
           {
             "code": "1201",
@@ -3749,9 +3714,9 @@
             "foreign_lots": -24,
             "trust_lots": 0,
             "dealer_lots": 4,
-            "price": 10.6,
-            "change": 0.05,
-            "pct": 0.47
+            "price": 10.5,
+            "change": -0.1,
+            "pct": -0.94
           }
         ]
       },
@@ -3764,9 +3729,9 @@
             "foreign_lots": -27021,
             "trust_lots": 28485,
             "dealer_lots": 354,
-            "price": 73.7,
-            "change": 0.7,
-            "pct": 0.96
+            "price": 75.0,
+            "change": 1.3,
+            "pct": 1.76
           },
           {
             "code": "8926",
@@ -3775,9 +3740,9 @@
             "foreign_lots": -1810,
             "trust_lots": 3269,
             "dealer_lots": -10,
-            "price": 56.0,
-            "change": 1.1,
-            "pct": 2.0
+            "price": 56.3,
+            "change": 0.3,
+            "pct": 0.54
           },
           {
             "code": "9908",
@@ -3786,9 +3751,9 @@
             "foreign_lots": 12,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 28.55,
+            "price": 28.5,
             "change": -0.05,
-            "pct": -0.17
+            "pct": -0.18
           },
           {
             "code": "2616",
@@ -3797,9 +3762,9 @@
             "foreign_lots": 5,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 10.5,
-            "change": 0.0,
-            "pct": 0.0
+            "price": 10.4,
+            "change": -0.1,
+            "pct": -0.95
           }
         ],
         "topSell": [
@@ -3810,9 +3775,9 @@
             "foreign_lots": -9,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 52.7,
-            "change": 0.0,
-            "pct": 0.0
+            "price": 52.6,
+            "change": -0.1,
+            "pct": -0.19
           },
           {
             "code": "9931",
@@ -3821,9 +3786,9 @@
             "foreign_lots": -1,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 35.1,
-            "change": -0.05,
-            "pct": -0.14
+            "price": 34.85,
+            "change": -0.25,
+            "pct": -0.71
           },
           {
             "code": "9926",
@@ -3832,9 +3797,9 @@
             "foreign_lots": -1,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 49.05,
-            "change": -0.35,
-            "pct": -0.71
+            "price": 48.9,
+            "change": -0.15,
+            "pct": -0.31
           },
           {
             "code": "8908",
@@ -3858,9 +3823,9 @@
             "foreign_lots": 998,
             "trust_lots": 771,
             "dealer_lots": 33,
-            "price": 1325.0,
-            "change": 35.0,
-            "pct": 2.71
+            "price": 1445.0,
+            "change": 120.0,
+            "pct": 9.06
           },
           {
             "code": "6550",
@@ -3869,9 +3834,9 @@
             "foreign_lots": 485,
             "trust_lots": 0,
             "dealer_lots": -3,
-            "price": 19.0,
-            "change": 1.7,
-            "pct": 9.83
+            "price": 20.9,
+            "change": 1.9,
+            "pct": 10.0
           },
           {
             "code": "7799",
@@ -3880,9 +3845,9 @@
             "foreign_lots": 337,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 492.5,
-            "change": -6.0,
-            "pct": -1.2
+            "price": 509.0,
+            "change": 16.5,
+            "pct": 3.35
           },
           {
             "code": "1795",
@@ -3891,9 +3856,9 @@
             "foreign_lots": 237,
             "trust_lots": 97,
             "dealer_lots": 2,
-            "price": 180.5,
-            "change": 8.5,
-            "pct": 4.94
+            "price": 183.0,
+            "change": 2.5,
+            "pct": 1.39
           },
           {
             "code": "6782",
@@ -3902,9 +3867,9 @@
             "foreign_lots": 61,
             "trust_lots": 178,
             "dealer_lots": 14,
-            "price": 345.5,
-            "change": 7.5,
-            "pct": 2.22
+            "price": 359.0,
+            "change": 13.5,
+            "pct": 3.91
           }
         ],
         "topSell": [
@@ -3915,9 +3880,9 @@
             "foreign_lots": -1301,
             "trust_lots": 0,
             "dealer_lots": 3,
-            "price": 39.05,
-            "change": -3.45,
-            "pct": -8.12
+            "price": 36.6,
+            "change": -2.45,
+            "pct": -6.27
           },
           {
             "code": "6919",
@@ -3926,9 +3891,9 @@
             "foreign_lots": -612,
             "trust_lots": 0,
             "dealer_lots": 35,
-            "price": 82.6,
-            "change": -1.7,
-            "pct": -2.02
+            "price": 80.6,
+            "change": -2.0,
+            "pct": -2.42
           },
           {
             "code": "4108",
@@ -3937,9 +3902,9 @@
             "foreign_lots": -151,
             "trust_lots": 0,
             "dealer_lots": 1,
-            "price": 11.3,
-            "change": 0.85,
-            "pct": 8.13
+            "price": 11.05,
+            "change": -0.25,
+            "pct": -2.21
           },
           {
             "code": "6885",
@@ -3948,9 +3913,9 @@
             "foreign_lots": -122,
             "trust_lots": 0,
             "dealer_lots": -5,
-            "price": 25.55,
-            "change": -0.55,
-            "pct": -2.11
+            "price": 24.3,
+            "change": -1.25,
+            "pct": -4.89
           },
           {
             "code": "4736",
@@ -3959,9 +3924,9 @@
             "foreign_lots": -54,
             "trust_lots": 0,
             "dealer_lots": -3,
-            "price": 122.0,
-            "change": 2.5,
-            "pct": 2.09
+            "price": 123.5,
+            "change": 1.5,
+            "pct": 1.23
           }
         ]
       },
@@ -3974,9 +3939,9 @@
             "foreign_lots": 4073,
             "trust_lots": -2227,
             "dealer_lots": -178,
-            "price": 26.4,
-            "change": 0.0,
-            "pct": 0.0
+            "price": 26.55,
+            "change": 0.15,
+            "pct": 0.57
           },
           {
             "code": "1476",
@@ -3985,9 +3950,9 @@
             "foreign_lots": 82,
             "trust_lots": 143,
             "dealer_lots": 9,
-            "price": 396.5,
-            "change": 6.0,
-            "pct": 1.54
+            "price": 386.5,
+            "change": -10.0,
+            "pct": -2.52
           },
           {
             "code": "1409",
@@ -3996,9 +3961,9 @@
             "foreign_lots": 194,
             "trust_lots": 0,
             "dealer_lots": -55,
-            "price": 22.0,
-            "change": 0.0,
-            "pct": 0.0
+            "price": 21.5,
+            "change": -0.5,
+            "pct": -2.27
           },
           {
             "code": "1449",
@@ -4007,9 +3972,9 @@
             "foreign_lots": 56,
             "trust_lots": 0,
             "dealer_lots": 2,
-            "price": 10.2,
-            "change": -0.05,
-            "pct": -0.49
+            "price": 10.0,
+            "change": -0.2,
+            "pct": -1.96
           },
           {
             "code": "4441",
@@ -4018,9 +3983,9 @@
             "foreign_lots": 28,
             "trust_lots": 0,
             "dealer_lots": 1,
-            "price": 181.0,
-            "change": 4.0,
-            "pct": 2.26
+            "price": 181.5,
+            "change": 0.5,
+            "pct": 0.28
           }
         ],
         "topSell": [
@@ -4031,9 +3996,9 @@
             "foreign_lots": -552,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 15.45,
-            "change": 0.05,
-            "pct": 0.32
+            "price": 15.2,
+            "change": -0.25,
+            "pct": -1.62
           },
           {
             "code": "1440",
@@ -4042,9 +4007,9 @@
             "foreign_lots": -260,
             "trust_lots": 0,
             "dealer_lots": -14,
-            "price": 10.8,
-            "change": -0.05,
-            "pct": -0.46
+            "price": 10.7,
+            "change": -0.1,
+            "pct": -0.93
           },
           {
             "code": "1444",
@@ -4054,8 +4019,8 @@
             "trust_lots": 0,
             "dealer_lots": 0,
             "price": 5.93,
-            "change": -0.07,
-            "pct": -1.17
+            "change": 0.0,
+            "pct": 0.0
           },
           {
             "code": "1455",
@@ -4064,9 +4029,9 @@
             "foreign_lots": -113,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 7.87,
-            "change": -0.03,
-            "pct": -0.38
+            "price": 7.8,
+            "change": -0.07,
+            "pct": -0.89
           },
           {
             "code": "1460",
@@ -4075,9 +4040,9 @@
             "foreign_lots": -78,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 5.99,
-            "change": -0.01,
-            "pct": -0.17
+            "price": 5.9,
+            "change": -0.09,
+            "pct": -1.5
           }
         ]
       },
@@ -4090,9 +4055,9 @@
             "foreign_lots": 892,
             "trust_lots": 166,
             "dealer_lots": 25,
-            "price": 88.7,
+            "price": 89.5,
             "change": 0.8,
-            "pct": 0.91
+            "pct": 0.9
           },
           {
             "code": "2023",
@@ -4112,9 +4077,9 @@
             "foreign_lots": 1414,
             "trust_lots": -1207,
             "dealer_lots": -18,
-            "price": 78.1,
-            "change": 1.7,
-            "pct": 2.23
+            "price": 78.0,
+            "change": -0.1,
+            "pct": -0.13
           },
           {
             "code": "2027",
@@ -4123,9 +4088,9 @@
             "foreign_lots": -2685,
             "trust_lots": 2734,
             "dealer_lots": 112,
-            "price": 47.25,
-            "change": 0.2,
-            "pct": 0.43
+            "price": 46.9,
+            "change": -0.35,
+            "pct": -0.74
           },
           {
             "code": "2034",
@@ -4134,9 +4099,9 @@
             "foreign_lots": 55,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 19.7,
-            "change": -0.05,
-            "pct": -0.25
+            "price": 19.6,
+            "change": -0.1,
+            "pct": -0.51
           }
         ],
         "topSell": [
@@ -4147,9 +4112,9 @@
             "foreign_lots": -1033,
             "trust_lots": 40,
             "dealer_lots": -416,
-            "price": 17.4,
-            "change": -0.15,
-            "pct": -0.85
+            "price": 17.35,
+            "change": -0.05,
+            "pct": -0.29
           },
           {
             "code": "9958",
@@ -4158,9 +4123,9 @@
             "foreign_lots": -292,
             "trust_lots": 0,
             "dealer_lots": 59,
-            "price": 60.6,
-            "change": -0.1,
-            "pct": -0.16
+            "price": 64.4,
+            "change": 3.8,
+            "pct": 6.27
           },
           {
             "code": "2014",
@@ -4169,9 +4134,9 @@
             "foreign_lots": -201,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 12.95,
-            "change": -0.05,
-            "pct": -0.38
+            "price": 12.65,
+            "change": -0.3,
+            "pct": -2.32
           },
           {
             "code": "2009",
@@ -4180,9 +4145,9 @@
             "foreign_lots": -128,
             "trust_lots": 0,
             "dealer_lots": 1,
-            "price": 29.25,
-            "change": 0.35,
-            "pct": 1.21
+            "price": 28.35,
+            "change": -0.9,
+            "pct": -3.08
           },
           {
             "code": "2033",
@@ -4192,8 +4157,8 @@
             "trust_lots": 0,
             "dealer_lots": 0,
             "price": 67.6,
-            "change": -1.2,
-            "pct": -1.74
+            "change": 0.0,
+            "pct": 0.0
           }
         ]
       },
@@ -4206,9 +4171,9 @@
             "foreign_lots": 927,
             "trust_lots": 0,
             "dealer_lots": -129,
-            "price": 64.0,
-            "change": 5.8,
-            "pct": 9.97
+            "price": 59.5,
+            "change": -4.5,
+            "pct": -7.03
           },
           {
             "code": "3673",
@@ -4217,9 +4182,9 @@
             "foreign_lots": 285,
             "trust_lots": 0,
             "dealer_lots": -33,
-            "price": 55.5,
-            "change": 0.7,
-            "pct": 1.28
+            "price": 53.9,
+            "change": -1.6,
+            "pct": -2.88
           },
           {
             "code": "3019",
@@ -4228,9 +4193,9 @@
             "foreign_lots": 346,
             "trust_lots": 0,
             "dealer_lots": -111,
-            "price": 127.5,
-            "change": 4.0,
-            "pct": 3.24
+            "price": 123.0,
+            "change": -4.5,
+            "pct": -3.53
           },
           {
             "code": "6278",
@@ -4239,9 +4204,9 @@
             "foreign_lots": 435,
             "trust_lots": -1,
             "dealer_lots": -247,
-            "price": 173.0,
-            "change": 3.0,
-            "pct": 1.76
+            "price": 161.0,
+            "change": -12.0,
+            "pct": -6.94
           },
           {
             "code": "2349",
@@ -4250,9 +4215,9 @@
             "foreign_lots": 150,
             "trust_lots": 0,
             "dealer_lots": 3,
-            "price": 8.65,
-            "change": 0.13,
-            "pct": 1.53
+            "price": 9.51,
+            "change": 0.86,
+            "pct": 9.94
           }
         ],
         "topSell": [
@@ -4263,9 +4228,9 @@
             "foreign_lots": -3727,
             "trust_lots": -5,
             "dealer_lots": -2416,
-            "price": 32.1,
-            "change": -0.35,
-            "pct": -1.08
+            "price": 30.7,
+            "change": -1.4,
+            "pct": -4.36
           },
           {
             "code": "2409",
@@ -4274,9 +4239,9 @@
             "foreign_lots": -3254,
             "trust_lots": 0,
             "dealer_lots": -1826,
-            "price": 22.5,
-            "change": -0.3,
-            "pct": -1.32
+            "price": 21.5,
+            "change": -1.0,
+            "pct": -4.44
           },
           {
             "code": "6116",
@@ -4285,9 +4250,9 @@
             "foreign_lots": -4258,
             "trust_lots": 0,
             "dealer_lots": -358,
-            "price": 11.2,
-            "change": -0.1,
-            "pct": -0.88
+            "price": 10.8,
+            "change": -0.4,
+            "pct": -3.57
           },
           {
             "code": "3576",
@@ -4296,9 +4261,9 @@
             "foreign_lots": -1389,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 14.3,
-            "change": 0.15,
-            "pct": 1.06
+            "price": 13.8,
+            "change": -0.5,
+            "pct": -3.5
           },
           {
             "code": "6456",
@@ -4307,9 +4272,9 @@
             "foreign_lots": -712,
             "trust_lots": 0,
             "dealer_lots": -55,
-            "price": 61.3,
-            "change": -2.2,
-            "pct": -3.46
+            "price": 57.2,
+            "change": -4.1,
+            "pct": -6.69
           }
         ]
       },
@@ -4322,9 +4287,9 @@
             "foreign_lots": 743,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 65.4,
-            "change": -1.6,
-            "pct": -2.39
+            "price": 71.9,
+            "change": 6.5,
+            "pct": 9.94
           },
           {
             "code": "2453",
@@ -4333,9 +4298,9 @@
             "foreign_lots": 529,
             "trust_lots": 0,
             "dealer_lots": -1,
-            "price": 66.1,
-            "change": 0.1,
-            "pct": 0.15
+            "price": 64.8,
+            "change": -1.3,
+            "pct": -1.97
           },
           {
             "code": "3029",
@@ -4344,9 +4309,9 @@
             "foreign_lots": 97,
             "trust_lots": 92,
             "dealer_lots": -48,
-            "price": 172.5,
-            "change": 1.0,
-            "pct": 0.58
+            "price": 164.5,
+            "change": -8.0,
+            "pct": -4.64
           },
           {
             "code": "2468",
@@ -4355,9 +4320,9 @@
             "foreign_lots": 84,
             "trust_lots": 0,
             "dealer_lots": 12,
-            "price": 70.7,
-            "change": -1.0,
-            "pct": -1.39
+            "price": 70.0,
+            "change": -0.7,
+            "pct": -0.99
           },
           {
             "code": "2427",
@@ -4366,9 +4331,9 @@
             "foreign_lots": 25,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 20.2,
-            "change": 0.35,
-            "pct": 1.76
+            "price": 20.1,
+            "change": -0.1,
+            "pct": -0.5
           }
         ],
         "topSell": [
@@ -4379,9 +4344,9 @@
             "foreign_lots": -717,
             "trust_lots": 0,
             "dealer_lots": 18,
-            "price": 48.25,
-            "change": 0.0,
-            "pct": 0.0
+            "price": 48.05,
+            "change": -0.2,
+            "pct": -0.41
           },
           {
             "code": "6214",
@@ -4390,9 +4355,9 @@
             "foreign_lots": -810,
             "trust_lots": 471,
             "dealer_lots": 9,
-            "price": 214.0,
-            "change": 3.0,
-            "pct": 1.42
+            "price": 235.0,
+            "change": 21.0,
+            "pct": 9.81
           },
           {
             "code": "6183",
@@ -4401,9 +4366,9 @@
             "foreign_lots": -256,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 127.0,
-            "change": 11.5,
-            "pct": 9.96
+            "price": 128.0,
+            "change": 1.0,
+            "pct": 0.79
           },
           {
             "code": "2471",
@@ -4412,9 +4377,9 @@
             "foreign_lots": -90,
             "trust_lots": 0,
             "dealer_lots": -69,
-            "price": 101.0,
-            "change": 2.7,
-            "pct": 2.75
+            "price": 102.0,
+            "change": 1.0,
+            "pct": 0.99
           },
           {
             "code": "2480",
@@ -4423,9 +4388,9 @@
             "foreign_lots": -74,
             "trust_lots": -1,
             "dealer_lots": -10,
-            "price": 206.0,
-            "change": -3.5,
-            "pct": -1.67
+            "price": 200.5,
+            "change": -5.5,
+            "pct": -2.67
           }
         ]
       },
@@ -4438,9 +4403,9 @@
             "foreign_lots": 376,
             "trust_lots": 165,
             "dealer_lots": -3,
-            "price": 136.0,
-            "change": 1.0,
-            "pct": 0.74
+            "price": 136.5,
+            "change": 0.5,
+            "pct": 0.37
           },
           {
             "code": "9907",
@@ -4449,9 +4414,9 @@
             "foreign_lots": 202,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 12.7,
-            "change": 0.0,
-            "pct": 0.0
+            "price": 12.75,
+            "change": 0.05,
+            "pct": 0.39
           },
           {
             "code": "9933",
@@ -4460,9 +4425,9 @@
             "foreign_lots": -86,
             "trust_lots": 0,
             "dealer_lots": 149,
-            "price": 58.8,
-            "change": -0.9,
-            "pct": -1.51
+            "price": 59.0,
+            "change": 0.2,
+            "pct": 0.34
           },
           {
             "code": "2614",
@@ -4471,9 +4436,9 @@
             "foreign_lots": 41,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 11.05,
-            "change": 0.05,
-            "pct": 0.45
+            "price": 11.0,
+            "change": -0.05,
+            "pct": -0.45
           },
           {
             "code": "7855",
@@ -4482,9 +4447,9 @@
             "foreign_lots": 40,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 38.9,
-            "change": -0.05,
-            "pct": -0.13
+            "price": 38.95,
+            "change": 0.05,
+            "pct": 0.13
           }
         ],
         "topSell": [
@@ -4495,9 +4460,9 @@
             "foreign_lots": -1705,
             "trust_lots": 184,
             "dealer_lots": 3,
-            "price": 95.0,
-            "change": -0.7,
-            "pct": -0.73
+            "price": 93.4,
+            "change": -1.6,
+            "pct": -1.68
           },
           {
             "code": "1416",
@@ -4506,9 +4471,9 @@
             "foreign_lots": -1054,
             "trust_lots": 0,
             "dealer_lots": 25,
-            "price": 14.45,
-            "change": -0.05,
-            "pct": -0.34
+            "price": 13.7,
+            "change": -0.75,
+            "pct": -5.19
           },
           {
             "code": "6901",
@@ -4517,9 +4482,9 @@
             "foreign_lots": -792,
             "trust_lots": 0,
             "dealer_lots": 1,
-            "price": 13.75,
-            "change": 0.4,
-            "pct": 3.0
+            "price": 14.35,
+            "change": 0.6,
+            "pct": 4.36
           },
           {
             "code": "8033",
@@ -4528,9 +4493,9 @@
             "foreign_lots": -753,
             "trust_lots": 0,
             "dealer_lots": 199,
-            "price": 144.5,
-            "change": 13.0,
-            "pct": 9.89
+            "price": 136.5,
+            "change": -8.0,
+            "pct": -5.54
           },
           {
             "code": "9941",
@@ -4539,9 +4504,9 @@
             "foreign_lots": -301,
             "trust_lots": 100,
             "dealer_lots": -3,
-            "price": 68.2,
-            "change": 0.0,
-            "pct": 0.0
+            "price": 67.4,
+            "change": -0.8,
+            "pct": -1.17
           }
         ]
       },
@@ -4554,9 +4519,9 @@
             "foreign_lots": 4492,
             "trust_lots": -4080,
             "dealer_lots": 9,
-            "price": 33.05,
-            "change": 0.35,
-            "pct": 1.07
+            "price": 33.45,
+            "change": 0.4,
+            "pct": 1.21
           },
           {
             "code": "1717",
@@ -4565,9 +4530,9 @@
             "foreign_lots": 239,
             "trust_lots": -100,
             "dealer_lots": -36,
-            "price": 48.25,
-            "change": -0.4,
-            "pct": -0.82
+            "price": 46.2,
+            "change": -2.05,
+            "pct": -4.25
           },
           {
             "code": "1723",
@@ -4576,9 +4541,9 @@
             "foreign_lots": 53,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 69.3,
-            "change": -0.7,
-            "pct": -1.0
+            "price": 69.4,
+            "change": 0.1,
+            "pct": 0.14
           },
           {
             "code": "1708",
@@ -4587,9 +4552,9 @@
             "foreign_lots": 46,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 45.85,
-            "change": 0.6,
-            "pct": 1.33
+            "price": 45.4,
+            "change": -0.45,
+            "pct": -0.98
           },
           {
             "code": "4755",
@@ -4598,9 +4563,9 @@
             "foreign_lots": 12,
             "trust_lots": 0,
             "dealer_lots": -2,
-            "price": 113.0,
-            "change": 5.5,
-            "pct": 5.12
+            "price": 108.0,
+            "change": -5.0,
+            "pct": -4.42
           }
         ],
         "topSell": [
@@ -4611,9 +4576,9 @@
             "foreign_lots": -627,
             "trust_lots": 0,
             "dealer_lots": -21,
-            "price": 7.76,
-            "change": 0.01,
-            "pct": 0.13
+            "price": 7.55,
+            "change": -0.21,
+            "pct": -2.71
           },
           {
             "code": "1709",
@@ -4622,9 +4587,9 @@
             "foreign_lots": -580,
             "trust_lots": 0,
             "dealer_lots": -18,
-            "price": 35.1,
-            "change": -0.05,
-            "pct": -0.14
+            "price": 32.1,
+            "change": -3.0,
+            "pct": -8.55
           },
           {
             "code": "1711",
@@ -4633,9 +4598,9 @@
             "foreign_lots": -330,
             "trust_lots": 0,
             "dealer_lots": -58,
-            "price": 31.5,
-            "change": -0.35,
-            "pct": -1.1
+            "price": 30.05,
+            "change": -1.45,
+            "pct": -4.6
           },
           {
             "code": "1710",
@@ -4644,9 +4609,9 @@
             "foreign_lots": -225,
             "trust_lots": 0,
             "dealer_lots": 1,
-            "price": 14.6,
-            "change": 0.0,
-            "pct": 0.0
+            "price": 14.15,
+            "change": -0.45,
+            "pct": -3.08
           },
           {
             "code": "1727",
@@ -4655,9 +4620,9 @@
             "foreign_lots": -188,
             "trust_lots": 0,
             "dealer_lots": 8,
-            "price": 60.1,
-            "change": 0.0,
-            "pct": 0.0
+            "price": 54.4,
+            "change": -5.7,
+            "pct": -9.48
           }
         ]
       },
@@ -4670,9 +4635,9 @@
             "foreign_lots": 432,
             "trust_lots": 0,
             "dealer_lots": -41,
-            "price": 204.0,
-            "change": 3.5,
-            "pct": 1.75
+            "price": 197.0,
+            "change": -7.0,
+            "pct": -3.43
           },
           {
             "code": "8996",
@@ -4681,9 +4646,9 @@
             "foreign_lots": 293,
             "trust_lots": 3,
             "dealer_lots": 5,
-            "price": 1260.0,
-            "change": -135.0,
-            "pct": -9.68
+            "price": 1135.0,
+            "change": -125.0,
+            "pct": -9.92
           },
           {
             "code": "1504",
@@ -4692,9 +4657,9 @@
             "foreign_lots": 402,
             "trust_lots": -34,
             "dealer_lots": -77,
-            "price": 60.3,
-            "change": 0.3,
-            "pct": 0.5
+            "price": 59.3,
+            "change": -1.0,
+            "pct": -1.66
           },
           {
             "code": "1513",
@@ -4703,9 +4668,9 @@
             "foreign_lots": 402,
             "trust_lots": -221,
             "dealer_lots": -6,
-            "price": 140.0,
-            "change": 0.0,
-            "pct": 0.0
+            "price": 139.0,
+            "change": -1.0,
+            "pct": -0.71
           },
           {
             "code": "1514",
@@ -4714,9 +4679,9 @@
             "foreign_lots": 151,
             "trust_lots": -5,
             "dealer_lots": 0,
-            "price": 76.5,
-            "change": -0.7,
-            "pct": -0.91
+            "price": 75.3,
+            "change": -1.2,
+            "pct": -1.57
           }
         ],
         "topSell": [
@@ -4727,9 +4692,9 @@
             "foreign_lots": -1304,
             "trust_lots": 0,
             "dealer_lots": -24,
-            "price": 35.2,
-            "change": -1.45,
-            "pct": -3.96
+            "price": 32.2,
+            "change": -3.0,
+            "pct": -8.52
           },
           {
             "code": "2371",
@@ -4738,9 +4703,9 @@
             "foreign_lots": -915,
             "trust_lots": 0,
             "dealer_lots": -346,
-            "price": 25.85,
-            "change": 0.5,
-            "pct": 1.97
+            "price": 25.25,
+            "change": -0.6,
+            "pct": -2.32
           },
           {
             "code": "1528",
@@ -4749,9 +4714,9 @@
             "foreign_lots": -789,
             "trust_lots": 0,
             "dealer_lots": -2,
-            "price": 19.95,
-            "change": 0.05,
-            "pct": 0.25
+            "price": 18.7,
+            "change": -1.25,
+            "pct": -6.27
           },
           {
             "code": "2049",
@@ -4760,9 +4725,9 @@
             "foreign_lots": 274,
             "trust_lots": -434,
             "dealer_lots": -385,
-            "price": 411.0,
-            "change": 28.5,
-            "pct": 7.45
+            "price": 379.0,
+            "change": -32.0,
+            "pct": -7.79
           },
           {
             "code": "4532",
@@ -4771,9 +4736,9 @@
             "foreign_lots": -359,
             "trust_lots": 0,
             "dealer_lots": 4,
-            "price": 19.6,
-            "change": -0.1,
-            "pct": -0.51
+            "price": 19.25,
+            "change": -0.35,
+            "pct": -1.79
           }
         ]
       },
@@ -4786,9 +4751,9 @@
             "foreign_lots": 402,
             "trust_lots": -34,
             "dealer_lots": -77,
-            "price": 60.3,
-            "change": 0.3,
-            "pct": 0.5
+            "price": 59.3,
+            "change": -1.0,
+            "pct": -1.66
           },
           {
             "code": "1513",
@@ -4797,9 +4762,9 @@
             "foreign_lots": 402,
             "trust_lots": -221,
             "dealer_lots": -6,
-            "price": 140.0,
-            "change": 0.0,
-            "pct": 0.0
+            "price": 139.0,
+            "change": -1.0,
+            "pct": -0.71
           },
           {
             "code": "1514",
@@ -4808,9 +4773,9 @@
             "foreign_lots": 151,
             "trust_lots": -5,
             "dealer_lots": 0,
-            "price": 76.5,
-            "change": -0.7,
-            "pct": -0.91
+            "price": 75.3,
+            "change": -1.2,
+            "pct": -1.57
           },
           {
             "code": "1519",
@@ -4819,9 +4784,9 @@
             "foreign_lots": 158,
             "trust_lots": -1,
             "dealer_lots": -18,
-            "price": 603.0,
-            "change": -16.0,
-            "pct": -2.58
+            "price": 590.0,
+            "change": -13.0,
+            "pct": -2.16
           },
           {
             "code": "1503",
@@ -4830,9 +4795,9 @@
             "foreign_lots": 110,
             "trust_lots": -5,
             "dealer_lots": 0,
-            "price": 169.0,
-            "change": -0.5,
-            "pct": -0.29
+            "price": 168.0,
+            "change": -1.0,
+            "pct": -0.59
           }
         ],
         "topSell": [
@@ -4843,9 +4808,9 @@
             "foreign_lots": -275,
             "trust_lots": 0,
             "dealer_lots": -1,
-            "price": 25.55,
-            "change": -0.1,
-            "pct": -0.39
+            "price": 25.35,
+            "change": -0.2,
+            "pct": -0.78
           },
           {
             "code": "1609",
@@ -4854,9 +4819,9 @@
             "foreign_lots": 4,
             "trust_lots": 0,
             "dealer_lots": -11,
-            "price": 27.6,
-            "change": 0.0,
-            "pct": 0.0
+            "price": 27.4,
+            "change": -0.2,
+            "pct": -0.72
           }
         ]
       },
@@ -4869,9 +4834,9 @@
             "foreign_lots": 257,
             "trust_lots": 0,
             "dealer_lots": 30,
-            "price": 93.7,
-            "change": 2.6,
-            "pct": 2.85
+            "price": 94.7,
+            "change": 1.0,
+            "pct": 1.07
           },
           {
             "code": "9914",
@@ -4880,9 +4845,9 @@
             "foreign_lots": 75,
             "trust_lots": 0,
             "dealer_lots": -5,
-            "price": 65.4,
-            "change": 0.9,
-            "pct": 1.4
+            "price": 64.1,
+            "change": -1.3,
+            "pct": -1.99
           },
           {
             "code": "8478",
@@ -4891,9 +4856,9 @@
             "foreign_lots": 53,
             "trust_lots": 0,
             "dealer_lots": 3,
-            "price": 114.5,
-            "change": -2.0,
-            "pct": -1.72
+            "price": 125.5,
+            "change": 11.0,
+            "pct": 9.61
           },
           {
             "code": "6670",
@@ -4903,8 +4868,8 @@
             "trust_lots": 0,
             "dealer_lots": 14,
             "price": 294.5,
-            "change": 2.5,
-            "pct": 0.86
+            "change": 0.0,
+            "pct": 0.0
           },
           {
             "code": "6768",
@@ -4913,9 +4878,9 @@
             "foreign_lots": 41,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 59.2,
-            "change": 0.2,
-            "pct": 0.34
+            "price": 59.6,
+            "change": 0.4,
+            "pct": 0.68
           }
         ],
         "topSell": [
@@ -4926,9 +4891,9 @@
             "foreign_lots": -162,
             "trust_lots": -764,
             "dealer_lots": 240,
-            "price": 24.2,
-            "change": 0.05,
-            "pct": 0.21
+            "price": 23.95,
+            "change": -0.25,
+            "pct": -1.03
           },
           {
             "code": "6890",
@@ -4937,9 +4902,9 @@
             "foreign_lots": 1147,
             "trust_lots": -1470,
             "dealer_lots": 3,
-            "price": 115.5,
-            "change": 2.0,
-            "pct": 1.76
+            "price": 112.5,
+            "change": -3.0,
+            "pct": -2.6
           },
           {
             "code": "9802",
@@ -4948,9 +4913,9 @@
             "foreign_lots": -108,
             "trust_lots": 0,
             "dealer_lots": 46,
-            "price": 59.8,
-            "change": 1.2,
-            "pct": 2.05
+            "price": 64.8,
+            "change": 5.0,
+            "pct": 8.36
           },
           {
             "code": "6965",
@@ -4959,9 +4924,9 @@
             "foreign_lots": -8,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 57.4,
-            "change": -2.0,
-            "pct": -3.37
+            "price": 56.2,
+            "change": -1.2,
+            "pct": -2.09
           },
           {
             "code": "9910",
@@ -4970,9 +4935,9 @@
             "foreign_lots": 25,
             "trust_lots": 0,
             "dealer_lots": -33,
-            "price": 54.0,
-            "change": -2.1,
-            "pct": -3.74
+            "price": 53.8,
+            "change": -0.2,
+            "pct": -0.37
           }
         ]
       },
@@ -4985,9 +4950,9 @@
             "foreign_lots": 402,
             "trust_lots": -221,
             "dealer_lots": -6,
-            "price": 140.0,
-            "change": 0.0,
-            "pct": 0.0
+            "price": 139.0,
+            "change": -1.0,
+            "pct": -0.71
           },
           {
             "code": "7786",
@@ -4996,9 +4961,9 @@
             "foreign_lots": 63,
             "trust_lots": 0,
             "dealer_lots": -1,
-            "price": 100.0,
-            "change": -0.5,
-            "pct": -0.5
+            "price": 109.0,
+            "change": 9.0,
+            "pct": 9.0
           },
           {
             "code": "2072",
@@ -5007,9 +4972,9 @@
             "foreign_lots": 55,
             "trust_lots": 0,
             "dealer_lots": -1,
-            "price": 79.7,
-            "change": -2.1,
-            "pct": -2.57
+            "price": 81.7,
+            "change": 2.0,
+            "pct": 2.51
           },
           {
             "code": "8422",
@@ -5018,9 +4983,9 @@
             "foreign_lots": 95,
             "trust_lots": 0,
             "dealer_lots": -47,
-            "price": 22.85,
-            "change": -0.2,
-            "pct": -0.87
+            "price": 22.7,
+            "change": -0.15,
+            "pct": -0.66
           },
           {
             "code": "6869",
@@ -5029,9 +4994,9 @@
             "foreign_lots": 25,
             "trust_lots": 0,
             "dealer_lots": 2,
-            "price": 56.1,
-            "change": 0.0,
-            "pct": 0.0
+            "price": 55.0,
+            "change": -1.1,
+            "pct": -1.96
           }
         ],
         "topSell": [
@@ -5042,9 +5007,9 @@
             "foreign_lots": -513,
             "trust_lots": 0,
             "dealer_lots": 4,
-            "price": 24.35,
-            "change": 0.3,
-            "pct": 1.25
+            "price": 23.15,
+            "change": -1.2,
+            "pct": -4.93
           },
           {
             "code": "6994",
@@ -5053,9 +5018,9 @@
             "foreign_lots": -275,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 13.75,
-            "change": 0.4,
-            "pct": 3.0
+            "price": 13.65,
+            "change": -0.1,
+            "pct": -0.73
           },
           {
             "code": "8473",
@@ -5064,9 +5029,9 @@
             "foreign_lots": -216,
             "trust_lots": 0,
             "dealer_lots": 5,
-            "price": 36.05,
-            "change": 1.8,
-            "pct": 5.26
+            "price": 35.6,
+            "change": -0.45,
+            "pct": -1.25
           },
           {
             "code": "9941",
@@ -5075,9 +5040,9 @@
             "foreign_lots": -301,
             "trust_lots": 100,
             "dealer_lots": -3,
-            "price": 68.2,
-            "change": 0.0,
-            "pct": 0.0
+            "price": 67.4,
+            "change": -0.8,
+            "pct": -1.17
           },
           {
             "code": "6873",
@@ -5086,9 +5051,9 @@
             "foreign_lots": -186,
             "trust_lots": -2,
             "dealer_lots": 0,
-            "price": 37.5,
-            "change": -0.3,
-            "pct": -0.79
+            "price": 35.85,
+            "change": -1.65,
+            "pct": -4.4
           }
         ]
       },
@@ -5112,9 +5077,9 @@
             "foreign_lots": 101,
             "trust_lots": 0,
             "dealer_lots": -1,
-            "price": 83.5,
-            "change": -0.4,
-            "pct": -0.48
+            "price": 85.4,
+            "change": 1.9,
+            "pct": 2.28
           },
           {
             "code": "3130",
@@ -5123,9 +5088,9 @@
             "foreign_lots": 20,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 218.0,
-            "change": -0.5,
-            "pct": -0.23
+            "price": 218.5,
+            "change": 0.5,
+            "pct": 0.23
           },
           {
             "code": "6906",
@@ -5134,9 +5099,9 @@
             "foreign_lots": 16,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 63.4,
-            "change": 1.5,
-            "pct": 2.42
+            "price": 66.6,
+            "change": 3.2,
+            "pct": 5.05
           },
           {
             "code": "7721",
@@ -5145,9 +5110,9 @@
             "foreign_lots": 13,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 55.2,
-            "change": -1.6,
-            "pct": -2.82
+            "price": 56.5,
+            "change": 1.3,
+            "pct": 2.36
           }
         ],
         "topSell": [
@@ -5158,9 +5123,9 @@
             "foreign_lots": -314,
             "trust_lots": 0,
             "dealer_lots": 27,
-            "price": 614.0,
-            "change": 47.0,
-            "pct": 8.29
+            "price": 675.0,
+            "change": 61.0,
+            "pct": 9.93
           },
           {
             "code": "6902",
@@ -5169,9 +5134,9 @@
             "foreign_lots": -274,
             "trust_lots": 0,
             "dealer_lots": 14,
-            "price": 141.0,
-            "change": 12.5,
-            "pct": 9.73
+            "price": 136.0,
+            "change": -5.0,
+            "pct": -3.55
           },
           {
             "code": "7823",
@@ -5180,9 +5145,9 @@
             "foreign_lots": -31,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 121.0,
-            "change": 11.0,
-            "pct": 10.0
+            "price": 133.0,
+            "change": 12.0,
+            "pct": 9.92
           },
           {
             "code": "6689",
@@ -5191,9 +5156,9 @@
             "foreign_lots": -31,
             "trust_lots": 0,
             "dealer_lots": 1,
-            "price": 63.4,
-            "change": -1.6,
-            "pct": -2.46
+            "price": 64.2,
+            "change": 0.8,
+            "pct": 1.26
           },
           {
             "code": "7722",
@@ -5202,9 +5167,9 @@
             "foreign_lots": -6,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 206.0,
-            "change": -3.0,
-            "pct": -1.44
+            "price": 200.0,
+            "change": -6.0,
+            "pct": -2.91
           }
         ]
       },
@@ -5217,9 +5182,9 @@
             "foreign_lots": 168,
             "trust_lots": 0,
             "dealer_lots": -7,
-            "price": 24.3,
-            "change": 0.65,
-            "pct": 2.75
+            "price": 23.8,
+            "change": -0.5,
+            "pct": -2.06
           },
           {
             "code": "2207",
@@ -5228,9 +5193,9 @@
             "foreign_lots": -24,
             "trust_lots": 76,
             "dealer_lots": -3,
-            "price": 569.0,
-            "change": 6.0,
-            "pct": 1.07
+            "price": 564.0,
+            "change": -5.0,
+            "pct": -0.88
           },
           {
             "code": "3346",
@@ -5239,9 +5204,9 @@
             "foreign_lots": 10,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 15.65,
-            "change": -0.4,
-            "pct": -2.49
+            "price": 15.3,
+            "change": -0.35,
+            "pct": -2.24
           },
           {
             "code": "1521",
@@ -5250,9 +5215,9 @@
             "foreign_lots": 10,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 24.2,
-            "change": 0.0,
-            "pct": 0.0
+            "price": 23.8,
+            "change": -0.4,
+            "pct": -1.65
           },
           {
             "code": "6605",
@@ -5261,9 +5226,9 @@
             "foreign_lots": 11,
             "trust_lots": 0,
             "dealer_lots": -2,
-            "price": 135.5,
-            "change": 4.5,
-            "pct": 3.44
+            "price": 134.5,
+            "change": -1.0,
+            "pct": -0.74
           }
         ],
         "topSell": [
@@ -5274,9 +5239,9 @@
             "foreign_lots": -708,
             "trust_lots": 0,
             "dealer_lots": -53,
-            "price": 19.1,
-            "change": -0.3,
-            "pct": -1.55
+            "price": 18.15,
+            "change": -0.95,
+            "pct": -4.97
           },
           {
             "code": "2233",
@@ -5285,9 +5250,9 @@
             "foreign_lots": -700,
             "trust_lots": 0,
             "dealer_lots": -11,
-            "price": 123.0,
-            "change": 11.0,
-            "pct": 9.82
+            "price": 112.0,
+            "change": -11.0,
+            "pct": -8.94
           },
           {
             "code": "1319",
@@ -5296,9 +5261,9 @@
             "foreign_lots": -834,
             "trust_lots": 300,
             "dealer_lots": 21,
-            "price": 77.6,
-            "change": 2.5,
-            "pct": 3.33
+            "price": 76.1,
+            "change": -1.5,
+            "pct": -1.93
           },
           {
             "code": "2206",
@@ -5307,9 +5272,9 @@
             "foreign_lots": -247,
             "trust_lots": 0,
             "dealer_lots": 3,
-            "price": 60.5,
-            "change": 0.5,
-            "pct": 0.83
+            "price": 60.4,
+            "change": -0.1,
+            "pct": -0.17
           },
           {
             "code": "2254",
@@ -5318,9 +5283,9 @@
             "foreign_lots": -231,
             "trust_lots": 0,
             "dealer_lots": -2,
-            "price": 136.5,
-            "change": 1.0,
-            "pct": 0.74
+            "price": 137.0,
+            "change": 0.5,
+            "pct": 0.37
           }
         ]
       },
@@ -5333,9 +5298,9 @@
             "foreign_lots": 52,
             "trust_lots": 0,
             "dealer_lots": 2,
-            "price": 14.4,
-            "change": 0.25,
-            "pct": 1.77
+            "price": 14.2,
+            "change": -0.2,
+            "pct": -1.39
           },
           {
             "code": "1615",
@@ -5344,9 +5309,9 @@
             "foreign_lots": 20,
             "trust_lots": 0,
             "dealer_lots": -1,
-            "price": 41.4,
-            "change": 0.1,
-            "pct": 0.24
+            "price": 41.3,
+            "change": -0.1,
+            "pct": -0.24
           },
           {
             "code": "1604",
@@ -5356,8 +5321,8 @@
             "trust_lots": 0,
             "dealer_lots": 0,
             "price": 20.95,
-            "change": -0.1,
-            "pct": -0.48
+            "change": 0.0,
+            "pct": 0.0
           },
           {
             "code": "1626",
@@ -5366,9 +5331,9 @@
             "foreign_lots": 1,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 9.18,
-            "change": 0.02,
-            "pct": 0.22
+            "price": 9.0,
+            "change": -0.18,
+            "pct": -1.96
           }
         ],
         "topSell": [
@@ -5379,9 +5344,9 @@
             "foreign_lots": -1352,
             "trust_lots": 0,
             "dealer_lots": -95,
-            "price": 29.4,
-            "change": -0.2,
-            "pct": -0.68
+            "price": 28.8,
+            "change": -0.6,
+            "pct": -2.04
           },
           {
             "code": "1608",
@@ -5390,9 +5355,9 @@
             "foreign_lots": -275,
             "trust_lots": 0,
             "dealer_lots": -1,
-            "price": 25.55,
-            "change": -0.1,
-            "pct": -0.39
+            "price": 25.35,
+            "change": -0.2,
+            "pct": -0.78
           },
           {
             "code": "1612",
@@ -5401,9 +5366,9 @@
             "foreign_lots": -194,
             "trust_lots": 0,
             "dealer_lots": -9,
-            "price": 28.05,
-            "change": -0.05,
-            "pct": -0.18
+            "price": 27.7,
+            "change": -0.35,
+            "pct": -1.25
           },
           {
             "code": "1617",
@@ -5412,9 +5377,9 @@
             "foreign_lots": -54,
             "trust_lots": 0,
             "dealer_lots": 1,
-            "price": 14.8,
-            "change": -0.25,
-            "pct": -1.66
+            "price": 14.15,
+            "change": -0.65,
+            "pct": -4.39
           },
           {
             "code": "1611",
@@ -5423,9 +5388,9 @@
             "foreign_lots": -42,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 9.19,
-            "change": 0.0,
-            "pct": 0.0
+            "price": 9.17,
+            "change": -0.02,
+            "pct": -0.22
           }
         ]
       },
@@ -5438,7 +5403,7 @@
             "foreign_lots": 51,
             "trust_lots": 0,
             "dealer_lots": -5,
-            "price": 79.5,
+            "price": 79.6,
             "change": 0.1,
             "pct": 0.13
           },
@@ -5449,9 +5414,9 @@
             "foreign_lots": 7,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 38.05,
-            "change": 0.15,
-            "pct": 0.4
+            "price": 37.7,
+            "change": -0.35,
+            "pct": -0.92
           },
           {
             "code": "6754",
@@ -5460,9 +5425,9 @@
             "foreign_lots": 5,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 40.75,
-            "change": 1.1,
-            "pct": 2.77
+            "price": 40.65,
+            "change": -0.1,
+            "pct": -0.25
           },
           {
             "code": "7867",
@@ -5471,9 +5436,9 @@
             "foreign_lots": 26,
             "trust_lots": 0,
             "dealer_lots": -23,
-            "price": 48.2,
-            "change": 1.0,
-            "pct": 2.12
+            "price": 49.05,
+            "change": 0.85,
+            "pct": 1.76
           },
           {
             "code": "6671",
@@ -5482,9 +5447,9 @@
             "foreign_lots": 2,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 22.9,
-            "change": -0.05,
-            "pct": -0.22
+            "price": 22.6,
+            "change": -0.3,
+            "pct": -1.31
           }
         ],
         "topSell": [
@@ -5495,9 +5460,9 @@
             "foreign_lots": -215,
             "trust_lots": 140,
             "dealer_lots": 10,
-            "price": 353.0,
-            "change": -7.5,
-            "pct": -2.08
+            "price": 347.5,
+            "change": -5.5,
+            "pct": -1.56
           },
           {
             "code": "9934",
@@ -5506,9 +5471,9 @@
             "foreign_lots": -57,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 8.38,
-            "change": 0.0,
-            "pct": 0.0
+            "price": 8.3,
+            "change": -0.08,
+            "pct": -0.95
           },
           {
             "code": "2062",
@@ -5517,9 +5482,9 @@
             "foreign_lots": -41,
             "trust_lots": 0,
             "dealer_lots": 1,
-            "price": 16.4,
-            "change": -0.05,
-            "pct": -0.3
+            "price": 16.45,
+            "change": 0.05,
+            "pct": 0.3
           },
           {
             "code": "9935",
@@ -5528,9 +5493,9 @@
             "foreign_lots": -17,
             "trust_lots": 0,
             "dealer_lots": 3,
-            "price": 20.4,
-            "change": -0.05,
-            "pct": -0.24
+            "price": 20.0,
+            "change": -0.4,
+            "pct": -1.96
           }
         ]
       },
@@ -5544,8 +5509,8 @@
             "trust_lots": 0,
             "dealer_lots": 0,
             "price": 10.5,
-            "change": 0.1,
-            "pct": 0.96
+            "change": 0.0,
+            "pct": 0.0
           }
         ],
         "topSell": [
@@ -5556,9 +5521,9 @@
             "foreign_lots": -1234,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 12.0,
-            "change": -0.25,
-            "pct": -2.04
+            "price": 12.25,
+            "change": 0.25,
+            "pct": 2.08
           },
           {
             "code": "1101",
@@ -5567,9 +5532,9 @@
             "foreign_lots": -1290,
             "trust_lots": 24,
             "dealer_lots": 314,
-            "price": 23.65,
-            "change": -0.3,
-            "pct": -1.25
+            "price": 23.45,
+            "change": -0.2,
+            "pct": -0.85
           },
           {
             "code": "1102",
@@ -5578,9 +5543,9 @@
             "foreign_lots": 147,
             "trust_lots": -1356,
             "dealer_lots": 267,
-            "price": 32.1,
-            "change": -0.05,
-            "pct": -0.16
+            "price": 31.85,
+            "change": -0.25,
+            "pct": -0.78
           },
           {
             "code": "1104",
@@ -5589,9 +5554,9 @@
             "foreign_lots": -23,
             "trust_lots": 0,
             "dealer_lots": -5,
-            "price": 25.55,
-            "change": -0.4,
-            "pct": -1.54
+            "price": 25.2,
+            "change": -0.35,
+            "pct": -1.37
           },
           {
             "code": "1110",
@@ -5615,9 +5580,9 @@
             "foreign_lots": 40,
             "trust_lots": 0,
             "dealer_lots": 1,
-            "price": 3.65,
-            "change": 0.25,
-            "pct": 7.35
+            "price": 3.51,
+            "change": -0.14,
+            "pct": -3.84
           },
           {
             "code": "2929",
@@ -5626,9 +5591,9 @@
             "foreign_lots": 21,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 5.73,
-            "change": 0.09,
-            "pct": 1.6
+            "price": 5.63,
+            "change": -0.1,
+            "pct": -1.75
           },
           {
             "code": "2945",
@@ -5637,9 +5602,9 @@
             "foreign_lots": 6,
             "trust_lots": 0,
             "dealer_lots": 10,
-            "price": 34.65,
-            "change": -0.05,
-            "pct": -0.14
+            "price": 34.75,
+            "change": 0.1,
+            "pct": 0.29
           },
           {
             "code": "2911",
@@ -5648,9 +5613,9 @@
             "foreign_lots": 12,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 4.6,
-            "change": 0.05,
-            "pct": 1.1
+            "price": 4.63,
+            "change": 0.03,
+            "pct": 0.65
           },
           {
             "code": "8443",
@@ -5659,9 +5624,9 @@
             "foreign_lots": 2,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 9.68,
-            "change": -0.03,
-            "pct": -0.31
+            "price": 9.5,
+            "change": -0.18,
+            "pct": -1.86
           }
         ],
         "topSell": [
@@ -5672,9 +5637,9 @@
             "foreign_lots": 1905,
             "trust_lots": -3152,
             "dealer_lots": 0,
-            "price": 19.15,
-            "change": -0.1,
-            "pct": -0.52
+            "price": 18.95,
+            "change": -0.2,
+            "pct": -1.04
           },
           {
             "code": "2915",
@@ -5683,9 +5648,9 @@
             "foreign_lots": -380,
             "trust_lots": 0,
             "dealer_lots": -40,
-            "price": 49.6,
-            "change": 0.55,
-            "pct": 1.12
+            "price": 48.75,
+            "change": -0.85,
+            "pct": -1.71
           },
           {
             "code": "2912",
@@ -5694,7 +5659,7 @@
             "foreign_lots": 446,
             "trust_lots": -661,
             "dealer_lots": 11,
-            "price": 201.0,
+            "price": 200.0,
             "change": -1.0,
             "pct": -0.5
           },
@@ -5705,9 +5670,9 @@
             "foreign_lots": -155,
             "trust_lots": 0,
             "dealer_lots": -15,
-            "price": 12.95,
-            "change": -0.05,
-            "pct": -0.38
+            "price": 12.7,
+            "change": -0.25,
+            "pct": -1.93
           },
           {
             "code": "4807",
@@ -5716,9 +5681,9 @@
             "foreign_lots": -38,
             "trust_lots": 0,
             "dealer_lots": -2,
-            "price": 26.95,
-            "change": 0.4,
-            "pct": 1.51
+            "price": 28.4,
+            "change": 1.45,
+            "pct": 5.38
           }
         ]
       },
@@ -5731,9 +5696,9 @@
             "foreign_lots": 22,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 27.7,
-            "change": 0.2,
-            "pct": 0.73
+            "price": 27.5,
+            "change": -0.2,
+            "pct": -0.72
           },
           {
             "code": "2114",
@@ -5742,9 +5707,9 @@
             "foreign_lots": 5,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 87.1,
-            "change": 0.4,
-            "pct": 0.46
+            "price": 87.0,
+            "change": -0.1,
+            "pct": -0.11
           }
         ],
         "topSell": [
@@ -5755,9 +5720,9 @@
             "foreign_lots": 17831,
             "trust_lots": -22443,
             "dealer_lots": 0,
-            "price": 27.9,
+            "price": 27.7,
             "change": -0.2,
-            "pct": -0.71
+            "pct": -0.72
           },
           {
             "code": "2104",
@@ -5766,9 +5731,9 @@
             "foreign_lots": -989,
             "trust_lots": 0,
             "dealer_lots": -5,
-            "price": 8.05,
-            "change": -0.02,
-            "pct": -0.25
+            "price": 7.89,
+            "change": -0.16,
+            "pct": -1.99
           },
           {
             "code": "2101",
@@ -5777,9 +5742,9 @@
             "foreign_lots": -518,
             "trust_lots": 0,
             "dealer_lots": 6,
-            "price": 25.15,
-            "change": -0.1,
-            "pct": -0.4
+            "price": 24.9,
+            "change": -0.25,
+            "pct": -0.99
           },
           {
             "code": "2103",
@@ -5788,9 +5753,9 @@
             "foreign_lots": -461,
             "trust_lots": 0,
             "dealer_lots": 30,
-            "price": 20.25,
-            "change": 0.0,
-            "pct": 0.0
+            "price": 20.0,
+            "change": -0.25,
+            "pct": -1.23
           },
           {
             "code": "2106",
@@ -5799,9 +5764,9 @@
             "foreign_lots": -344,
             "trust_lots": 0,
             "dealer_lots": -15,
-            "price": 13.35,
-            "change": 0.05,
-            "pct": 0.38
+            "price": 13.25,
+            "change": -0.1,
+            "pct": -0.75
           }
         ]
       },
@@ -5814,9 +5779,9 @@
             "foreign_lots": 12,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 39.7,
-            "change": -0.15,
-            "pct": -0.38
+            "price": 39.45,
+            "change": -0.25,
+            "pct": -0.63
           },
           {
             "code": "8940",
@@ -5825,9 +5790,9 @@
             "foreign_lots": 6,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 13.4,
-            "change": 0.0,
-            "pct": 0.0
+            "price": 13.3,
+            "change": -0.1,
+            "pct": -0.75
           },
           {
             "code": "2705",
@@ -5836,9 +5801,9 @@
             "foreign_lots": -4,
             "trust_lots": 0,
             "dealer_lots": 5,
-            "price": 14.45,
-            "change": -0.05,
-            "pct": -0.34
+            "price": 14.2,
+            "change": -0.25,
+            "pct": -1.73
           },
           {
             "code": "2706",
@@ -5847,9 +5812,9 @@
             "foreign_lots": 1,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 11.6,
-            "change": -0.15,
-            "pct": -1.28
+            "price": 11.55,
+            "change": -0.05,
+            "pct": -0.43
           }
         ],
         "topSell": [
@@ -5860,9 +5825,9 @@
             "foreign_lots": -79,
             "trust_lots": 0,
             "dealer_lots": -5,
-            "price": 175.5,
-            "change": 1.0,
-            "pct": 0.57
+            "price": 169.5,
+            "change": 0.0,
+            "pct": 0.0
           },
           {
             "code": "2723",
@@ -5871,9 +5836,9 @@
             "foreign_lots": -51,
             "trust_lots": 0,
             "dealer_lots": -1,
-            "price": 61.8,
-            "change": 0.0,
-            "pct": 0.0
+            "price": 60.9,
+            "change": -0.9,
+            "pct": -1.46
           },
           {
             "code": "2727",
@@ -5882,9 +5847,9 @@
             "foreign_lots": -50,
             "trust_lots": 0,
             "dealer_lots": -1,
-            "price": 223.5,
-            "change": 0.0,
-            "pct": 0.0
+            "price": 221.5,
+            "change": -2.0,
+            "pct": -0.89
           },
           {
             "code": "2707",
@@ -5893,9 +5858,9 @@
             "foreign_lots": -21,
             "trust_lots": 0,
             "dealer_lots": -5,
-            "price": 163.5,
+            "price": 163.0,
             "change": -0.5,
-            "pct": -0.3
+            "pct": -0.31
           },
           {
             "code": "2731",
@@ -5904,9 +5869,9 @@
             "foreign_lots": -14,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 132.0,
-            "change": -1.5,
-            "pct": -1.12
+            "price": 134.0,
+            "change": 2.0,
+            "pct": 1.52
           }
         ]
       },
@@ -5919,9 +5884,9 @@
             "foreign_lots": 4,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 35.75,
-            "change": 0.15,
-            "pct": 0.42
+            "price": 35.65,
+            "change": -0.1,
+            "pct": -0.28
           },
           {
             "code": "1903",
@@ -5930,9 +5895,9 @@
             "foreign_lots": 2,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 40.8,
-            "change": 0.3,
-            "pct": 0.74
+            "price": 40.2,
+            "change": -0.6,
+            "pct": -1.47
           },
           {
             "code": "1906",
@@ -5941,9 +5906,9 @@
             "foreign_lots": 1,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 9.15,
-            "change": -0.03,
-            "pct": -0.33
+            "price": 9.14,
+            "change": -0.01,
+            "pct": -0.11
           }
         ],
         "topSell": [
@@ -5954,9 +5919,9 @@
             "foreign_lots": -931,
             "trust_lots": 0,
             "dealer_lots": 63,
-            "price": 8.16,
-            "change": 0.01,
-            "pct": 0.12
+            "price": 8.02,
+            "change": -0.14,
+            "pct": -1.72
           },
           {
             "code": "1904",
@@ -5965,9 +5930,9 @@
             "foreign_lots": -737,
             "trust_lots": 0,
             "dealer_lots": -16,
-            "price": 19.05,
-            "change": -0.05,
-            "pct": -0.26
+            "price": 18.85,
+            "change": -0.2,
+            "pct": -1.05
           },
           {
             "code": "1905",
@@ -5976,9 +5941,9 @@
             "foreign_lots": -167,
             "trust_lots": 0,
             "dealer_lots": 7,
-            "price": 9.54,
-            "change": -0.02,
-            "pct": -0.21
+            "price": 9.31,
+            "change": -0.23,
+            "pct": -2.41
           },
           {
             "code": "1907",
@@ -5987,9 +5952,9 @@
             "foreign_lots": 1,
             "trust_lots": 0,
             "dealer_lots": -29,
-            "price": 24.5,
-            "change": -0.2,
-            "pct": -0.81
+            "price": 24.0,
+            "change": -0.5,
+            "pct": -2.04
           }
         ]
       },
@@ -6003,9 +5968,9 @@
             "foreign_lots": -3009,
             "trust_lots": -211,
             "dealer_lots": -3254,
-            "price": 53.0,
-            "change": -1.0,
-            "pct": -1.85
+            "price": 50.0,
+            "change": -3.0,
+            "pct": -5.66
           },
           {
             "code": "1810",
@@ -6014,9 +5979,9 @@
             "foreign_lots": -270,
             "trust_lots": 0,
             "dealer_lots": -3,
-            "price": 18.4,
-            "change": 0.3,
-            "pct": 1.66
+            "price": 17.8,
+            "change": -0.6,
+            "pct": -3.26
           },
           {
             "code": "1809",
@@ -6025,9 +5990,9 @@
             "foreign_lots": -131,
             "trust_lots": 0,
             "dealer_lots": -1,
-            "price": 29.2,
-            "change": -0.3,
-            "pct": -1.02
+            "price": 27.2,
+            "change": -2.0,
+            "pct": -6.85
           },
           {
             "code": "1806",
@@ -6036,9 +6001,9 @@
             "foreign_lots": -20,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 6.12,
-            "change": -0.07,
-            "pct": -1.13
+            "price": 6.04,
+            "change": -0.08,
+            "pct": -1.31
           },
           {
             "code": "1817",
@@ -6047,9 +6012,9 @@
             "foreign_lots": -3,
             "trust_lots": 0,
             "dealer_lots": 0,
-            "price": 39.2,
+            "price": 39.1,
             "change": -0.1,
-            "pct": -0.25
+            "pct": -0.26
           }
         ]
       }
@@ -6064,52 +6029,48 @@
   },
   "channels": [
     {
-      "videoId": "vuKev1H6jSA",
-      "videoTitle": "2026/12/23(三)賣壓又來了 反彈盡頭?AI爆發 資源大短缺 誰能破瓶頸?【早晨財經速解讀】",
-      "publishedAt": "2026-12-23T01:10:00+00:00",
-      "date": "2026-12-23",
-      "videoUrl": "https://www.youtube.com/watch?v=vuKev1H6jSA",
+      "videoId": "PCE88SNb_r8",
+      "videoTitle": "2026/12/24(四)年底聖誕劫 多頭能翻身?月線連三黑 美股到底了?【早晨財經速解讀】",
+      "publishedAt": "2026-12-24T01:08:09+00:00",
+      "date": "2026-12-24",
+      "videoUrl": "https://www.youtube.com/watch?v=PCE88SNb_r8",
       "name": "游庭皓的財經皓角",
       "avatar": "游",
       "market": "us",
       "analysisStatus": "pending",
       "stance": "neutral",
       "stanceText": "待分析",
-      "summary": "標題線索：AI 基建與投資需求。尚未完成逐字稿分析，不代表講者的多空建議。",
+      "summary": "標題線索：市場觀察。尚未完成逐字稿分析，不代表講者的多空建議。",
       "summaryType": "title_only",
       "analysisProvider": null,
       "transcriptLanguage": null,
-      "titleTopics": [
-        "AI 基建與投資需求"
-      ],
+      "titleTopics": [],
       "keyPoints": [],
       "mentionedStocks": [],
       "riskWarnings": [],
-      "loadedAt": "2026-12-23T01:56:23.597873+00:00"
+      "loadedAt": "2026-12-24T02:11:34.781752+00:00"
     },
     {
-      "videoId": "LsgJdlzlk8U",
-      "videoTitle": "2026/12/23(三) 費半再崩，輝達被降評，CUDA 護城河鬆動了嗎？",
-      "publishedAt": "2026-12-23T01:01:39+00:00",
-      "date": "2026-12-23",
-      "videoUrl": "https://www.youtube.com/watch?v=LsgJdlzlk8U",
+      "videoId": "76a7tjQ8hRU",
+      "videoTitle": "2026/12/24(四)  中美休戰延長，SpaceX下大單力挺輝達(NVDA)",
+      "publishedAt": "2026-12-24T01:03:07+00:00",
+      "date": "2026-12-24",
+      "videoUrl": "https://www.youtube.com/watch?v=76a7tjQ8hRU",
       "name": "財女珍妮",
       "avatar": "財",
       "market": "us",
       "analysisStatus": "pending",
       "stance": "neutral",
       "stanceText": "待分析",
-      "summary": "標題線索：半導體走勢。尚未完成逐字稿分析，不代表講者的多空建議。",
+      "summary": "標題線索：市場觀察。尚未完成逐字稿分析，不代表講者的多空建議。",
       "summaryType": "title_only",
       "analysisProvider": null,
       "transcriptLanguage": null,
-      "titleTopics": [
-        "半導體走勢"
-      ],
+      "titleTopics": [],
       "keyPoints": [],
       "mentionedStocks": [],
       "riskWarnings": [],
-      "loadedAt": "2026-12-23T01:56:24.368217+00:00"
+      "loadedAt": "2026-12-24T02:11:35.639164+00:00"
     }
   ],
   "strategy": {
@@ -6121,15 +6082,15 @@
         "metrics": [
           {
             "label": "TAIEX",
-            "value": "39,520.69"
+            "value": "37,954.56"
           },
           {
             "label": "漲跌幅",
-            "value": "+2.82%"
+            "value": "-1.84%"
           },
           {
             "label": "有效技術指標",
-            "value": "4 / 6"
+            "value": "3 / 6"
           }
         ],
         "dataSummary": "行情與技術指標已整理；尚未接入 EPS、營收成長與毛利率，不能視為完整基本面分析。",
@@ -6145,11 +6106,11 @@
         ],
         "scope": "台美股資料快照",
         "horizon": "資料快照；非預測",
-        "asOf": "2026-12-24T01:02:43.231180+08:00",
+        "asOf": "2026-12-24T10:11:46.689020+08:00",
         "comment": "",
         "recommendation": "",
         "rationale": "",
-        "observation": "加權指數位於 20 日均線上方 1.06%，RSI(14) 為 41.3，短線動能位於中間區間。這是技術面快照；尚無 EPS、毛利率與營收成長資料，因此無法確認基本面估值。",
+        "observation": "加權指數位於 20 日均線下方 2.73%，RSI(14) 為 33.0，短線動能位於中間區間。這是技術面快照；尚無 EPS、毛利率與營收成長資料，因此無法確認基本面估值。",
         "watchpoints": "觀察能否站回並守住 20 日均線，以及成交量是否同步增加；RSI 偏低本身不代表趨勢已反轉。"
       },
       "expert": {
@@ -6173,71 +6134,67 @@
         "dataSummary": "已載入官方頻道節目；標題線索與逐字稿分析分開標示，影片日期以發布時間為準。",
         "sources": [
           {
-            "title": "游庭皓的財經皓角 · 2026/12/23(三)賣壓又來了 反彈盡頭?AI爆發 資源大短缺 誰能破瓶頸?【早晨財經速解讀】",
-            "url": "https://www.youtube.com/watch?v=vuKev1H6jSA"
+            "title": "游庭皓的財經皓角 · 2026/12/24(四)年底聖誕劫 多頭能翻身?月線連三黑 美股到底了?【早晨財經速解讀】",
+            "url": "https://www.youtube.com/watch?v=PCE88SNb_r8"
           },
           {
-            "title": "財女珍妮 · 2026/12/23(三) 費半再崩，輝達被降評，CUDA 護城河鬆動了嗎？",
-            "url": "https://www.youtube.com/watch?v=LsgJdlzlk8U"
+            "title": "財女珍妮 · 2026/12/24(四)  中美休戰延長，SpaceX下大單力挺輝達(NVDA)",
+            "url": "https://www.youtube.com/watch?v=76a7tjQ8hRU"
           }
         ],
         "scope": "專家節目來源與觀點",
         "horizon": "資料快照；非預測",
-        "asOf": "2026-12-23T01:56:24.368217+00:00",
+        "asOf": "2026-12-24T02:11:35.639164+00:00",
         "comment": "",
         "recommendation": "",
         "rationale": "",
         "episodes": [
           {
-            "videoId": "vuKev1H6jSA",
-            "videoTitle": "2026/12/23(三)賣壓又來了 反彈盡頭?AI爆發 資源大短缺 誰能破瓶頸?【早晨財經速解讀】",
-            "publishedAt": "2026-12-23T01:10:00+00:00",
-            "date": "2026-12-23",
-            "videoUrl": "https://www.youtube.com/watch?v=vuKev1H6jSA",
+            "videoId": "PCE88SNb_r8",
+            "videoTitle": "2026/12/24(四)年底聖誕劫 多頭能翻身?月線連三黑 美股到底了?【早晨財經速解讀】",
+            "publishedAt": "2026-12-24T01:08:09+00:00",
+            "date": "2026-12-24",
+            "videoUrl": "https://www.youtube.com/watch?v=PCE88SNb_r8",
             "name": "游庭皓的財經皓角",
             "avatar": "游",
             "market": "us",
             "analysisStatus": "pending",
             "stance": "neutral",
             "stanceText": "待分析",
-            "summary": "標題線索：AI 基建與投資需求。尚未完成逐字稿分析，不代表講者的多空建議。",
+            "summary": "標題線索：市場觀察。尚未完成逐字稿分析，不代表講者的多空建議。",
             "summaryType": "title_only",
             "analysisProvider": null,
             "transcriptLanguage": null,
-            "titleTopics": [
-              "AI 基建與投資需求"
-            ],
+            "titleTopics": [],
             "keyPoints": [],
             "mentionedStocks": [],
             "riskWarnings": [],
-            "loadedAt": "2026-12-23T01:56:23.597873+00:00"
+            "loadedAt": "2026-12-24T02:11:34.781752+00:00"
           },
           {
-            "videoId": "LsgJdlzlk8U",
-            "videoTitle": "2026/12/23(三) 費半再崩，輝達被降評，CUDA 護城河鬆動了嗎？",
-            "publishedAt": "2026-12-23T01:01:39+00:00",
-            "date": "2026-12-23",
-            "videoUrl": "https://www.youtube.com/watch?v=LsgJdlzlk8U",
+            "videoId": "76a7tjQ8hRU",
+            "videoTitle": "2026/12/24(四)  中美休戰延長，SpaceX下大單力挺輝達(NVDA)",
+            "publishedAt": "2026-12-24T01:03:07+00:00",
+            "date": "2026-12-24",
+            "videoUrl": "https://www.youtube.com/watch?v=76a7tjQ8hRU",
             "name": "財女珍妮",
             "avatar": "財",
             "market": "us",
             "analysisStatus": "pending",
             "stance": "neutral",
             "stanceText": "待分析",
-            "summary": "標題線索：半導體走勢。尚未完成逐字稿分析，不代表講者的多空建議。",
+            "summary": "標題線索：市場觀察。尚未完成逐字稿分析，不代表講者的多空建議。",
             "summaryType": "title_only",
             "analysisProvider": null,
             "transcriptLanguage": null,
-            "titleTopics": [
-              "半導體走勢"
-            ],
+            "titleTopics": [],
             "keyPoints": [],
             "mentionedStocks": [],
             "riskWarnings": [],
-            "loadedAt": "2026-12-23T01:56:24.368217+00:00"
+            "loadedAt": "2026-12-24T02:11:35.639164+00:00"
           }
         ],
-        "observation": "已載入：游庭皓的財經皓角（2026-12-23）、財女珍妮（2026-12-23）。其中 0 則已完成逐字稿分析；其餘僅整理節目標題主題，不推定講者立場。",
+        "observation": "已載入：游庭皓的財經皓角（2026-12-24）、財女珍妮（2026-12-24）。其中 0 則已完成逐字稿分析；其餘僅整理節目標題主題，不推定講者立場。",
         "watchpoints": "對照原始節目脈絡，追蹤資料中心政策、建設時程與實際訂單；講者觀點不等於本系統的交易訊號。"
       },
       "sentiment": {
@@ -6247,7 +6204,7 @@
         "metrics": [
           {
             "label": "VIX（市場指標）",
-            "value": "16.38"
+            "value": "15.68"
           },
           {
             "label": "新聞／社群來源",
@@ -6257,36 +6214,36 @@
         "dataSummary": "以 VIX 與近期新聞標題作觀察；尚未接通社群資料與逐篇情緒模型。",
         "sources": [
           {
-            "title": "U.S. Crude Oil Supplies Post Weekly Increase",
-            "url": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-supplies-post-weekly-increase-c4ad62f8?mod=rss_markets_main"
+            "title": "Oil Mixed as U.S. Signals No Immediate Action on Iran",
+            "url": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main"
           },
           {
-            "title": "Treasury, European Bond Yields Climb After U.S. PCE Data",
-            "url": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a?mod=rss_markets_main"
+            "title": "Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill",
+            "url": "https://www.wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7?mod=rss_markets_main"
           },
           {
-            "title": "Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill",
-            "url": "https://www.wsj.com/finance/stocks/stock-futures-largely-steady-ahead-of-u-s-inflation-data-4beba572?mod=rss_markets_main"
+            "title": "Asian Currencies Consolidate, But Fed-Rate Hike Prospects May Weigh",
+            "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main"
           },
           {
-            "title": "Oil Returns Gains as Trump Says No Imminent Plans to Attack Iran",
+            "title": "Nikkei Rises 1.1%, Led by Chip-Related Stocks",
+            "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-1-led-by-chip-related-stocks-d43a1f8a?mod=rss_markets_main"
+          },
+          {
+            "title": "Basic Materials Roundup: Market Talk",
+            "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-26f0a423?mod=rss_markets_main"
+          },
+          {
+            "title": "U.S. Stocks Rise as AI Optimism Returns",
+            "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd?mod=rss_markets_main"
+          },
+          {
+            "title": "Chip Stocks Swing On Trump Question",
+            "url": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main"
+          },
+          {
+            "title": "Oil Futures Retreat on Trump Comments, U.S. Stock Build",
             "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-supply-surplus-likely-to-limit-gains-in-2027-d4f9f77a?mod=rss_markets_main"
-          },
-          {
-            "title": "Dollar Rises After U.S. Inflation Data",
-            "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a?mod=rss_markets_main"
-          },
-          {
-            "title": "Gold Slips as PCE Inflation Lands Above Expectations",
-            "url": "https://www.wsj.com/finance/commodities-futures/gold-ticks-higher-as-key-u-s-data-loom-bcade0ae?mod=rss_markets_main"
-          },
-          {
-            "title": "U.S. Natural Gas Futures Lower Ahead of Storage Data",
-            "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-ahead-of-storage-data-bc93c82e?mod=rss_markets_main"
-          },
-          {
-            "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
-            "url": "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors?mod=rss_markets_main"
           },
           {
             "title": "Yahoo Finance · VIX",
@@ -6295,11 +6252,11 @@
         ],
         "scope": "美股波動與市場新聞",
         "horizon": "資料快照；非預測",
-        "asOf": "2026-12-23T17:02:31.978428+00:00",
+        "asOf": "2026-12-24T02:11:39.355654+00:00",
         "comment": "",
         "recommendation": "",
         "rationale": "",
-        "observation": "VIX 為 16.38，較前一交易日 -3.65%，依本頁規則屬於波動預期相對低（20 以下／20–30／30 以上）。目前有 8 則近期市場新聞標題；尚未進行逐篇情緒評分。VIX 只反映波動預期，不能直接推導股市漲跌。",
+        "observation": "VIX 為 15.68，較前一交易日 -9.63%，依本頁規則屬於波動預期相對低（20 以下／20–30／30 以上）。目前有 8 則近期市場新聞標題；尚未進行逐篇情緒評分。VIX 只反映波動預期，不能直接推導股市漲跌。",
         "watchpoints": "比較 VIX 是否持續上升、主要指數是否同步轉弱；選舉相關新聞需區分盤前、盤中與收盤，避免把短暫波動當成全天結論。"
       }
     },
@@ -6321,7 +6278,7 @@
       "sources": [],
       "scope": "跨來源整合",
       "horizon": "資料快照；非預測",
-      "asOf": "2026-12-24T01:02:43.231180+08:00",
+      "asOf": "2026-12-24T10:11:46.689020+08:00",
       "comment": "",
       "recommendation": "",
       "rationale": "",
